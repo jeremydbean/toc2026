@@ -58591,3 +58591,16 @@
 1798733275	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=9 secs=900
 1798733277	cmd	Astarti	43	40043	dungeon.are	fighting	55	0	fight	cast	'dust devil'	Your shrieking wind injures The sailor.	-	-
 1798733280	cmd	Astarti	43	40043	dungeon.are	fighting	54	0	fight	cast	'dust devil'	Your shrieking wind grazes The sailor.	-	-
+1798733283	cmd	Astarti	43	40043	dungeon.are	fighting	54	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS The sailor!	-	-
+1798733286	cmd	Astarti	43	40043	dungeon.are	fighting	53	0	fight	time		It is 5 o'clock pm, Day of Deception, 23rd the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 16:08:06 2026	-	+
+1798733287	got	Astarti	43	40043	dungeon.are	39827	Sturdy gauntlets	armor	43	658158	autoloot	corpse of The sailor
+1798733287	coin	Astarti	43	40043	dungeon.are	+2	loot	autoloot	corpse of The sailor	3350100548
+1798733287	coin	Astarti	43	40043	dungeon.are	+80	loot	cast	corpse of The sailor	3350100628
+1798733287	cmd	Astarti	43	40043	dungeon.are	fighting	53	1	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS The sailor! // The sailor is DEAD!! // You receive 100 experience points.	-	+
+1798733290	cmd	Astarti	43	40043	dungeon.are	standing	53	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 43 (10/20 cleared), 168 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3623 experience, 116 quest points.	-	+
+1798733290	cmd	Astarti	43	40043	dungeon.are	standing	53	0	-	wear	'sturdy gauntlets'	You wear Sturdy gauntlets on your hands.	-	-
+1798733290	cmd	Astarti	43	40043	dungeon.are	standing	53	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798733290	cmd	Astarti	43	40033	dungeon.are	standing	87	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A cellar of stolen crates	-	+
+1798733291	cmd	Astarti	43	40033	dungeon.are	standing	86	0	-	quaff	healing	You do not have that potion.	-	-
+1798733292	cmd	Astarti	43	40034	dungeon.are	standing	86	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798733293	cmd	Astarti	43	40035	dungeon.are	standing	86	0	-	east		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
