@@ -47411,3 +47411,8 @@
 1798683363	cmd	Astarti	31	40176	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.	-	+
 1798683364	cmd	Astarti	31	40175	dungeon.are	standing	100	0	-	south		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
 1798683365	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=10 secs=900
+1798683366	cmd	Astarti	31	40175	dungeon.are	standing	100	0	-	kill	foe	Your stab decimates the giant zombie! // The giant zombie parries your attack. // The giant zombie parries your attack.	-	-
+1798683368	cmd	Astarti	31	40175	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798683369	cmd	Astarti	31	40175	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES the giant zombie!	-	-
+1798683372	cmd	Astarti	31	40175	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind devastates the giant zombie!	-	-
+1798683375	cmd	Astarti	31	40175	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind hits the giant zombie.	-	-
