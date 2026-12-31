@@ -47587,3 +47587,17 @@
 1798684226	cmd	Astarti	31	40171	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
 1798684229	cmd	Astarti	31	40171	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch maims the Skeleton Warrior!	-	-
 1798684232	cmd	Astarti	31	40171	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch hits the Skeleton Warrior.	-	-
+1798684235	cmd	Astarti	31	40171	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798684238	cmd	Astarti	31	40171	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch maims the Skeleton Warrior!	-	-
+1798684242	cmd	Astarti	31	40171	dungeon.are	fighting	99	0	fight	time		It is 12 o'clock pm, Day of Thunder, 24th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 02:30:42 2026	-	+
+1798684242	cmd	Astarti	31	40171	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'		-	-
+1798684245	cmd	Astarti	31	40171	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798684248	cmd	Astarti	31	40171	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch hits the Skeleton Warrior.	-	-
+1798684251	cmd	Astarti	31	40171	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'		-	-
+1798684255	cmd	Astarti	31	40171	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch hits the Skeleton Warrior.	-	-
+1798684258	cmd	Astarti	31	40171	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch hits the Skeleton Warrior.	-	-
+1798684261	cmd	Astarti	31	40171	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch grazes the Skeleton Warrior.	-	-
+1798684264	coin	Astarti	31	40171	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	3299325138
+1798684264	coin	Astarti	31	40171	dungeon.are	+58	loot	cast	corpse of the Skeleton Warrior	3299325196
+1798684264	cmd	Astarti	31	40171	dungeon.are	fighting	91	1	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch injures the Skeleton Warrior. // The Skeleton Warrior is DEAD!!	-	+
+1798684265	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=5 secs=900
