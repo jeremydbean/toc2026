@@ -33341,3 +33341,26 @@
 1798755383	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	wear	'lucky torc breas'	You wear a Lucky torc of Breas around your neck.	-	-
 1798755385	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798755385	area	Astarti	47	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3438	walkto
+1798755388	spotted	Astarti	47	2429	dresden_xmas.are	1065	herb	45	a sarsaparilla vine	36796	2	scatter	arrive
+1798755389	passed	Astarti	47	2430	dresden_xmas.are	1065	herb	45	a sarsaparilla vine	36797	1	2	scatter	2429	left
+1798755391	area	Astarti	47	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798755392	area	Astarti	47	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798755394	cmd	Astarti	47	4702	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 24 training sessions and 45 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798755396	cmd	Astarti	47	4702	dresden_xmas.are	standing	98	0	-	practice		dodge               99%  meditation          85%  staves              75%   // You have 45 practice sessions left.	-	-
+1798755398	cmd	Astarti	47	4702	dresden_xmas.are	standing	98	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798755400	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798755401	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	gain	life & undeath	The Soul Trapper trains you in the art of life & undeath	-	-
+1798755402	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	practice		create skeleton      1%  create wraith        1%  create vampire       1%   // energy drain         1%  raise dead           1%  shield              75%   // shroud              75%  sanctuary           77%  major globe         75%  	-	+
+1798755404	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	practice	create wraith max	You are now learned at create wraith.	-	-
+1798755405	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	practice	create skeleton max	You are now learned at create skeleton.	-	-
+1798755407	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	practice	ghostly presence max	You are now learned at ghostly presence.	-	-
+1798755408	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	practice	energy drain max	You are now learned at energy drain.	-	-
+1798755409	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	practice	create vampire max	You are now learned at create vampire.	-	-
+1798755410	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	practice	raise dead max	You are now learned at raise dead.	-	-
+1798755412	cmd	Astarti	47	4710	dresden_xmas.are	standing	98	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798755414	cmd	Astarti	47	4721	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 17 training sessions and 21 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798755416	cmd	Astarti	47	4721	dresden_xmas.are	standing	98	0	-	practice		armor               77%  embalm              75%  skeletal hands      75%   // vampiric touch     100%  evil eye            75%  animate parts       75%   // curse               75%  poison              75%  tentacles           75%  	-	+
+1798755418	cmd	Astarti	47	4721	dresden_xmas.are	standing	98	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798755419	spotted	Astarti	47	4709	dresden_xmas.are	1124	component	57	a trolls fingernail	35290	2	scatter	arrive
+1798755420	passed	Astarti	47	4707	dresden_xmas.are	1124	component	57	a trolls fingernail	35291	1	2	scatter	4709	left
+1798755424	cmd	Astarti	47	4720	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 17 training sessions and 21 practices (GAIN CONVERT: 10 practices for one 	-	+
