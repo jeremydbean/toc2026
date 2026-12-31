@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798688826
+LogO 1798688904
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 187057
+Plyd 187135
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,12 +98,12 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 196 358 32
-MeleeRatio 984 354
+SkillDamage 183 359 32
+MeleeRatio 1019 355
 Scro 22
 Room 39800
 Dungeon 260 1798689660 20817 779 455
-DRenown 958 958 0 20818 4 20817 8 0 0 20818 2974 8 9 4 3 8 1 0 6 1 0 2 150 150 -
+DRenown 988 988 0 20818 4 20817 9 0 0 20818 2974 9 9 4 4 8 1 0 6 1 0 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  592 794 2367 2813 377 632
+HMV  437 794 2000 2813 393 632
 NewGold 81
 NewPlat 3307
-NewCopp 369
+NewCopp 432
 NewSilv 40
 BankCP 0
 IntTime 1798673374
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3217
+AchKills 3218
 AchQuests 0
 AchDeaths 13
 AchExplore 0
@@ -217,12 +217,12 @@ AchCount dungeon-bosses 55
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 5
 AchCount gems-combined 41
-AchCount dungeon-bounties 8
+AchCount dungeon-bounties 9
 AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 1674073230 1721251547 ~
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798688826
+LastOut  1798688904
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -233,8 +233,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6702
-Exp  65323
+QuestPnts 6712
+Exp  65433
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -355,10 +355,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'sanctuary'  30  54   0   0        128          0
-AffD 'haste'  29  54   4   2    2097152          0
-AffD 'shield'  30  31 -20  17          0          0
-AffD 'armor'  31  15 -20  17          0          0
+AffD 'sanctuary'  29  53   0   0        128          0
+AffD 'haste'  29  53   4   2    2097152          0
+AffD 'shield'  30  30 -20  17          0          0
+AffD 'armor'  30  14 -20  17          0          0
 End
 
 #O
@@ -453,7 +453,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 85
+Cond 84
 Repd 15
 End
 
@@ -1921,6 +1921,16 @@ Cond 100
 Repd 0
 Val  32 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39953
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
