@@ -33303,3 +33303,41 @@
 1798755356	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       96%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
 1798755357	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 8534/5000 quest points (100%). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1798755357	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'sound buckler'	A) a Sound buckler -- Common, item level 47 // B) a Sturdy kite shield -- Common, item level 45 (worn) //                        A            B	-	+
+1798755359	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'frayed amulet'	A) a Frayed amulet -- Junk, item level 47 // B) a Lucky torc of Breas -- Magic, item level 45 (worn) //                        A            B	-	+
+1798755360	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'fine stiletto'	A) a Fine stiletto -- Common, item level 47 // B) a Plain stiletto -- Common, item level 45 (worn) //                        A            B	-	+
+1798755362	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'arcane ring breas'	A) an Arcane ring of Breas -- Magic, item level 47 // B) a Stout band of Branani -- Magic, item level 43 (worn) //                        A            B	-	+
+1798755363	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'cinderweave hood'	A) the Cinderweave hood -- Epic, item level 47 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798755365	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 46 // B) a Superior cloak of the Sage -- Magic, item level 46 (worn) //                        A            B	-	+
+1798755367	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'cracked stiletto'	A) a Cracked stiletto -- Junk, item level 46 // B) a Plain stiletto -- Common, item level 45 (worn) //                        A            B	-	+
+1798755368	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'rusted sabatons'	A) Rusted sabatons -- Junk, item level 45 // B) Stout sabatons of the Sage -- Magic, item level 43 (worn) //                        A            B	-	+
+1798755370	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'plain breastplate'	A) a Plain breastplate -- Common, item level 46 // B) a Sturdy robe -- Common, item level 46 (worn) //                        A            B	-	+
+1798755371	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'moth-eaten kite shield'	A) a Moth-eaten kite shield -- Junk, item level 45 // B) a Sturdy kite shield -- Common, item level 45 (worn) //                        A            B	-	+
+1798755373	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'belt devota'	A) a belt of Devota -- Magic, item level 44 // B) a girdle of the Ox -- Magic, item level 47 (worn) //                        A            B	-	+
+1798755374	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'sound cloak'	A) a Sound cloak -- Common, item level 43 // B) a Superior cloak of the Sage -- Magic, item level 46 (worn) //                        A            B	-	+
+1798755376	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'sound pendant'	A) a Sound pendant -- Common, item level 43 // B) a Lucky torc of Breas -- Magic, item level 45 (worn) //                        A            B	-	+
+1798755377	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'sturdy kite shield'	A) a Sturdy kite shield -- Common, item level 42 // B) a Sturdy kite shield -- Common, item level 45 (worn) //                        A            B	-	+
+1798755379	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'moth-eaten breastplate'	A) a Moth-eaten breastplate -- Junk, item level 42 // B) a Sturdy robe -- Common, item level 46 (worn) //                        A            B	-	+
+1798755380	cmd	Astarti	47	39800	dungeon.are	standing	97	0	-	compare	'rimecrown coif'	A) Rimecrown, a coif -- Rare, item level 42 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798755382	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	wear	upgrade	You stop using a Stout coif of Devota. // You wear Rimecrown, a coif on your head. // You stop using Rimecrown, a coif.	-	+
+1798755382	item	Astarti	47	39800	dungeon.are	39829	a Sound buckler	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39834	a Frayed amulet	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39820	a Fine stiletto	type=weapon level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39833	an Arcane ring of Breas	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39830	a Fine cape	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39820	a Cracked stiletto	type=weapon level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39826	Rusted sabatons	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39823	a Plain breastplate	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39829	a Moth-eaten kite shield	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39831	a belt of Devota	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39830	a Sound cloak	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39834	a Sound pendant	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39829	a Sturdy kite shield	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	item	Astarti	47	39800	dungeon.are	39823	a Moth-eaten breastplate	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798755382	coin	Astarti	47	39800	dungeon.are	+10836648	other	salvage	-	3377249074
+1798755382	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 14 pieces: 10p 83g 66s 48c.	-	-
+1798755382	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	remove	'lucky torc breas'	You stop using a Lucky torc of Breas.	-	-
+1798755382	item	Astarti	47	39800	dungeon.are	39935	a perfect topaz	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798755382	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	socket	'perfect topaz' 'lucky torc breas'	Mirabel sets a perfect topaz with a few quick turns of her pliers. // A Lucky torc of Breas has 1 socket: //   1) a perfect topaz	-	-
+1798755383	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	wear	'lucky torc breas'	You wear a Lucky torc of Breas around your neck.	-	-
+1798755385	cmd	Astarti	47	39800	dungeon.are	standing	98	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798755385	area	Astarti	47	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3438	walkto
