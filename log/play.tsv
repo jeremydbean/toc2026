@@ -30770,3 +30770,11 @@
 1798744084	cmd	Astarti	45	40003	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
 1798744089	cmd	Astarti	45	40003	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798744089	cmd	Astarti	45	40004	dungeon.are	standing	100	0	-	east		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
+1798744090	cmd	Astarti	45	40005	dungeon.are	standing	100	0	-	east		A smoking fissure //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1798744092	cmd	Astarti	45	40006	dungeon.are	standing	100	0	-	south		A sulphur-choked passage //   Every so often the floor trembles, and dust sifts down.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1798744093	cmd	Astarti	45	40006	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798744093	cmd	Astarti	45	40006	dungeon.are	standing	100	0	-	kill	foe	An Efreet parries your attack. // An Efreet parries your attack. // Your stab misses an Efreet.	-	-
+1798744096	cmd	Astarti	45	40006	dungeon.are	fighting	100	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798744096	cmd	Astarti	45	40006	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind maims an Efreet!	-	-
+1798744100	cmd	Astarti	45	40006	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind scratches an Efreet.	-	-
+1798744103	cmd	Astarti	45	40006	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES an Efreet!	-	-
