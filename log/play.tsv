@@ -53311,3 +53311,17 @@
 1798707040	cmd	Astarti	37	40045	dungeon.are	fighting	84	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch hits The flaming beast from hell.	-	-
 1798707043	cmd	Astarti	37	40045	dungeon.are	fighting	82	0	fight	time		It is 11 o'clock am, Day of the Great Gods, 5th the Month of the Spring. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 08:50:43 2026	-	+
 1798707043	cmd	Astarti	37	40045	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'		-	-
+1798707046	got	Astarti	37	40045	dungeon.are	39837	a strong healing draught	potion	37	283161	autoloot	corpse of The flaming beast from hell
+1798707046	coin	Astarti	37	40045	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	3325800095
+1798707046	coin	Astarti	37	40045	dungeon.are	+70	loot	cast	corpse of The flaming beast from hell	3325800165
+1798707046	cmd	Astarti	37	40045	dungeon.are	fighting	82	1	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch maims The flaming beast from hell! // The flaming beast from hell is DEAD!!	-	+
+1798707049	cmd	Astarti	37	40045	dungeon.are	standing	84	0	-	dungeon		The Burning Below, floor 2 of 4 at level 36 (11/27 cleared), 173 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798707049	cmd	Astarti	37	40045	dungeon.are	standing	84	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798707050	cmd	Astarti	37	40040	dungeon.are	standing	84	0	-	north		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1798707051	cmd	Astarti	37	40046	dungeon.are	standing	84	0	-	north		A sulphur-choked passage //   Embers drift past on a hot wind from somewhere deeper.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1798707052	cmd	Astarti	37	40048	dungeon.are	standing	84	0	-	north		A ledge above glowing rock //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.	-	+
+1798707054	cmd	Astarti	37	40050	dungeon.are	standing	84	0	-	north		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.	-	+
+1798707055	cmd	Astarti	37	40050	dungeon.are	standing	84	0	-	cast	'cause serious' foe	Your spell injures a lacedon.	-	-
+1798707058	cmd	Astarti	37	40050	dungeon.are	fighting	84	0	fight	cast	'cause serious'	Your spell decimates a lacedon!	-	-
+1798707061	cmd	Astarti	37	40050	dungeon.are	fighting	82	0	fight	cast	'cause serious'	Your spell hits a lacedon.	-	-
+1798707063	cmd	Astarti	37	40050	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind devastates a lacedon!	-	-
