@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798734793
+LogO 1798734858
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 232560
+Plyd 232625
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -116,7 +116,7 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  844 1037 2908 3750 728 728
+HMV  617 1037 2577 3750 728 728
 NewGold 207
 NewPlat 3348
 NewCopp 1822
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798734793
+LastOut  1798734858
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -357,12 +357,12 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'shield'  42  38 -20  17          0          0
-AffD 'armor'  40  10 -20  17          0          0
-AffD 'haste'  28  18   4   2    2097152          0
-AffD 'sanctuary'  30  18   0   0        128          0
-AffD 'haste'  19  18   4   2    2097152          0
-AffD 'sanctuary'  12  18   0   0        128          0
+AffD 'shield'  42  37 -20  17          0          0
+AffD 'armor'  40   9 -20  17          0          0
+AffD 'haste'  28  17   4   2    2097152          0
+AffD 'sanctuary'  30  17   0   0        128          0
+AffD 'haste'  19  17   4   2    2097152          0
+AffD 'sanctuary'  11  17   0   0        128          0
 End
 
 #O
