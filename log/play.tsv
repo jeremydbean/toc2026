@@ -52014,3 +52014,28 @@
 1798701119	cmd	Astarti	36	40093	dungeon.are	standing	13	0	-	east		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1798701121	cmd	Astarti	36	40096	dungeon.are	standing	13	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.  This is	-	+
 1798701122	cmd	Astarti	36	40096	dungeon.are	standing	13	0	-	sleep		You go to sleep.	-	-
+1798701252	cmd	Astarti	36	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798701253	cmd	Astarti	36	40096	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798701255	cmd	Astarti	36	40093	dungeon.are	standing	100	0	-	west		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798701256	cmd	Astarti	36	40090	dungeon.are	standing	100	0	-	west		The foot of the hidden stair //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798701258	cmd	Astarti	36	40092	dungeon.are	standing	100	0	-	south		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798701259	cmd	Astarti	36	40095	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798701260	cmd	Astarti	36	40099	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
+1798701262	cmd	Astarti	36	40103	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798701263	cmd	Astarti	36	40109	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798701264	cmd	Astarti	36	40111	dungeon.are	standing	100	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  A faint draught stirs	-	+
+1798701266	cmd	Astarti	36	40113	dungeon.are	standing	100	0	-	east		A fortified gate //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798701267	cmd	Astarti	36	40114	dungeon.are	standing	100	0	-	east		The bandit lord's hall //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  A throne	-	+
+1798701269	cmd	Astarti	36	40114	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch mauls Ironjaw Brask the Ransom-Taker.	-	-
+1798701272	cmd	Astarti	36	40114	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch hits Ironjaw Brask the Ransom-Taker.	-	-
+1798701276	cmd	Astarti	36	40114	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch scratches Ironjaw Brask the Ransom-Taker.	-	-
+1798701279	cmd	Astarti	36	40114	dungeon.are	fighting	85	0	fight	cast	'chill touch'	Your chilling touch scratches Ironjaw Brask the Ransom-Taker.	-	-
+1798701282	cmd	Astarti	36	40114	dungeon.are	fighting	79	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch MUTILATES Ironjaw Brask the Ransom-Taker!	-	-
+1798701285	cmd	Astarti	36	40114	dungeon.are	fighting	72	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch maims Ironjaw Brask the Ransom-Taker!	-	-
+1798701288	cmd	Astarti	36	40114	dungeon.are	fighting	66	0	fight	cast	'chill touch'	Your chilling touch wounds Ironjaw Brask the Ransom-Taker.	-	-
+1798701291	cmd	Astarti	36	40114	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch injures Ironjaw Brask the Ransom-Taker.	-	-
+1798701294	cmd	Astarti	36	40114	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch injures Ironjaw Brask the Ransom-Taker.	-	-
+1798701297	cmd	Astarti	36	40114	dungeon.are	fighting	57	0	fight	cast	'chill touch'	Your chilling touch scratches Ironjaw Brask the Ransom-Taker.	-	-
+1798701301	cmd	Astarti	36	40114	dungeon.are	fighting	58	0	fight	time		It is 11 o'clock am, Day of the Bull, 1st the Month of the Spring. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 07:15:01 2026	-	+
+1798701301	cmd	Astarti	36	40114	dungeon.are	fighting	58	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch hits Ironjaw Brask the Ransom-Taker.	-	-
+1798701304	cmd	Astarti	36	40114	dungeon.are	fighting	56	0	fight	cast	'chill touch'	Your chilling touch hits Ironjaw Brask the Ransom-Taker.	-	-
