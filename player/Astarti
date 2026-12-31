@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798732775
+LogO 1798732848
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 230542
+Plyd 230615
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,7 +100,7 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 342 551 43
+SkillDamage 354 552 43
 MeleeRatio 1106 522
 Scro 22
 Room 39800
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  436 969 2246 3641 720 720
+HMV  578 996 2543 3641 720 720
 NewGold 207
 NewPlat 3348
-NewCopp 1000
+NewCopp 1086
 NewSilv 293
 BankCP 0
 IntTime 1798673374
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3410
+AchKills 3411
 AchQuests 0
 AchDeaths 14
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798732775
+LastOut  1798732848
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8114
-Exp  87307
+Exp  87457
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -268,17 +268,17 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 38
 Trai 20
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -18
+Save  -21
 Alig  0
 Hit   39
 Dam   45
-ACs -64 -64 -64 -64
+ACs -78 -78 -78 -78
 Attr 13 13 13 13 13 9
 AMod 19 15 15 19 15 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -360,46 +360,46 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'empower'  40  10  50  16          0          0
-AffD 'empower'  39  10 -100  17          0          0
-AffD 'empower'  38  10  20  19          0          0
-AffD 'empower'  39  10  20  18          0          0
-AffD 'empower'  38  10  15   5          0          0
-AffD 'empower'  38  10  11   2          0          0
-AffD 'empower'  37  10  15   4          0          0
-AffD 'empower'  38  10  15   3          0          0
-AffD 'giant strength'  36  10  15   1          0          0
-AffD 'divine protection'  37  10   0   0          0       4096
-AffD 'fire shield'  39  10   0   0          0          8
-AffD 'protection evil'  38  10   0   0       8192          0
-AffD 'pass door'  38  10   0   0    1048576          0
-AffD 'fly'  38  10   0   0     524288          0
-AffD 'haste'  36  51   4   2    2097152          0
-AffD 'sanctuary'  37  51   0   0        128          0
-AffD 'empower'  40  10   0   0          0          0
-AffD 'shroud'  66  10 -35  17          0          0
-AffD 'power gloves'  66  10  14  19          0          0
-AffD 'detect evil'  67  10   0   0          4          0
-AffD 'detect good'  65  10   0   0          0          2
-AffD 'detect magic'  68  10   0   0         16          0
-AffD 'detect hidden'  68  10   0   0         32          0
-AffD 'detect invis'  68  10   0   0          8          0
-AffD 'infravision'  68  10   0   0        512          0
-AffD 'frenzy'  68  10 110  17          0          0
-AffD 'frenzy'  62  10  11  19          0          0
-AffD 'frenzy'  65  10  11  18          0          0
-AffD 'giant strength'  62  10   4   1          0          0
-AffD 'divine protection'  68  10   0   0          0       4096
-AffD 'fire shield'  69  10   0   0          0          8
-AffD 'protection evil'  67  10   0   0       8192          0
-AffD 'pass door'  66  10   0   0    1048576          0
-AffD 'fly'  63  10   0   0     524288          0
-AffD 'bless'  67  10  -8  24          0          0
-AffD 'bless'  66  10   8  18          0          0
-AffD 'armor'  34  10 -20  17          0          0
-AffD 'shield'  31  10 -20  17          0          0
-AffD 'haste'  22  51   4   2    2097152          0
-AffD 'sanctuary'  18  51   0   0        128          0
+AffD 'empower'  40   9  50  16          0          0
+AffD 'empower'  39   9 -100  17          0          0
+AffD 'empower'  38   9  20  19          0          0
+AffD 'empower'  39   9  20  18          0          0
+AffD 'empower'  38   9  15   5          0          0
+AffD 'empower'  38   9  11   2          0          0
+AffD 'empower'  37   9  15   4          0          0
+AffD 'empower'  38   9  15   3          0          0
+AffD 'giant strength'  36   9  15   1          0          0
+AffD 'divine protection'  37   9   0   0          0       4096
+AffD 'fire shield'  39   9   0   0          0          8
+AffD 'protection evil'  38   9   0   0       8192          0
+AffD 'pass door'  38   9   0   0    1048576          0
+AffD 'fly'  38   9   0   0     524288          0
+AffD 'haste'  36  50   4   2    2097152          0
+AffD 'sanctuary'  37  50   0   0        128          0
+AffD 'empower'  40   9   0   0          0          0
+AffD 'shroud'  66   9 -35  17          0          0
+AffD 'power gloves'  66   9  14  19          0          0
+AffD 'detect evil'  67   9   0   0          4          0
+AffD 'detect good'  65   9   0   0          0          2
+AffD 'detect magic'  68   9   0   0         16          0
+AffD 'detect hidden'  68   9   0   0         32          0
+AffD 'detect invis'  68   9   0   0          8          0
+AffD 'infravision'  68   9   0   0        512          0
+AffD 'frenzy'  68   9 110  17          0          0
+AffD 'frenzy'  62   9  11  19          0          0
+AffD 'frenzy'  65   9  11  18          0          0
+AffD 'giant strength'  62   9   4   1          0          0
+AffD 'divine protection'  68   9   0   0          0       4096
+AffD 'fire shield'  69   9   0   0          0          8
+AffD 'protection evil'  67   9   0   0       8192          0
+AffD 'pass door'  65   9   0   0    1048576          0
+AffD 'fly'  63   9   0   0     524288          0
+AffD 'bless'  67   9  -8  24          0          0
+AffD 'bless'  65   9   8  18          0          0
+AffD 'armor'  33   9 -20  17          0          0
+AffD 'shield'  31   9 -20  17          0          0
+AffD 'haste'  22  50   4   2    2097152          0
+AffD 'sanctuary'  18  50   0   0        128          0
 End
 
 #O
@@ -658,6 +658,27 @@ Val  10 10 10 10 0
 ExDe sound cloak common provenance~ a Sound cloak, item level 43.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798732694000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name lucky pendant oak magic~
+ShD  a Lucky pendant of the Oak~
+Desc A Lucky pendant of the Oak lies here.~
+ExtF 64
+Wear 4
+Lev  43
+Cost 1316316
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 43 -1 -3 24 0 0
+Affect -1 43 -1 27 13 0 0
+ExDe lucky pendant oak magic provenance~ a Lucky pendant of the Oak, item level 43.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798732782000.
 ~
 End
 
