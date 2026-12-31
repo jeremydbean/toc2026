@@ -30766,3 +30766,7 @@
 1798743793	cmd	Astarti	45	40003	dungeon.are	standing	39	0	-	west		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.  This is a healing	-	+
 1798743794	cmd	Astarti	45	40003	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
 1798744075	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=1 spotted=0 picked=0 passed=0 cleared=1 rare=0 mobs_seen=8 mobs_fought=7 secs=900
+1798744083	cmd	Astarti	45	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798744084	cmd	Astarti	45	40003	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798744089	cmd	Astarti	45	40003	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798744089	cmd	Astarti	45	40004	dungeon.are	standing	100	0	-	east		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
