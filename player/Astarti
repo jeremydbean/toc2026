@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798684533
+LogO 1798684578
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 182764
+Plyd 182809
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,12 +98,12 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 126 337 31
-MeleeRatio 962 336
+SkillDamage 125 338 31
+MeleeRatio 972 337
 Scro 22
 Room 39800
 Dungeon 259 1798683483 20817 779 455
-DRenown 954 954 0 20818 0 20817 8 0 0 20818 2974 8 9 4 2 8 1 0 6 1 0 2 150 150 -
+DRenown 958 958 0 20818 4 20817 8 0 0 20818 2974 8 9 4 2 8 1 0 6 1 0 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  291 811 1871 2723 624 624
+HMV  759 811 2648 2723 624 624
 NewGold 32
 NewPlat 3299
-NewCopp 996
+NewCopp 1057
 NewSilv 42
 BankCP 0
 IntTime 1798673374
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3196
+AchKills 3197
 AchQuests 0
 AchDeaths 11
 AchExplore 0
@@ -212,7 +212,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 63
 AchCount dungeon-runs 55
-AchCount dungeon-floors 113
+AchCount dungeon-floors 114
 AchCount dungeon-bosses 55
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 5
@@ -222,7 +222,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798684533
+LastOut  1798684578
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -233,8 +233,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6574
-Exp  63245
+QuestPnts 6702
+Exp  63455
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -263,7 +263,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 11
 Trai 8
 Tutorial 1 1828799
@@ -273,9 +273,9 @@ Save  -10
 Alig  0
 Hit   3
 Dam   10
-ACs 16 16 16 16
+ACs 9 9 9 9
 Attr 13 13 13 13 13 9
-AMod 6 15 12 5 10 0
+AMod 6 16 12 5 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Night Stalker~
 Pnts 5080
@@ -355,10 +355,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'shield'  30  33 -20  17          0          0
-AffD 'armor'  29   4 -20  17          0          0
-AffD 'sanctuary'  24  22   0   0        128          0
-AffD 'haste'  22  22   3   2    2097152          0
+AffD 'shield'  30  32 -20  17          0          0
+AffD 'armor'  29   3 -20  17          0          0
+AffD 'sanctuary'  24  59   0   0        128          0
+AffD 'haste'  21  59   3   2    2097152          0
 End
 
 #O
@@ -1980,6 +1980,27 @@ Val  4 4 4 4 0
 ExDe rusted sandals junk provenance~ Rusted sandals, item level 31.
 Quality: junk; made for a necromancer.
 Found by Astarti on floor 1 of Sunken Crypt (run 259), 2026-12-31; serial 1798683588000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name champions ring sage magic~
+ShD  a Champion's ring of the Sage~
+Desc A Champion's ring of the Sage lies here.~
+ExtF 64
+Wear 2
+Lev  31
+Cost 948972
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 31 -1 1 3 0 0
+ExDe champions ring sage magic provenance~ a Champion's ring of the Sage, item level 31.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 1 of Sunken Crypt (run 259), 2026-12-31; serial 1798684561000.
 ~
 End
 
