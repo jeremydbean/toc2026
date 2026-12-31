@@ -33672,3 +33672,20 @@
 1798756764	cmd	Astarti	48	40165	dungeon.are	standing	26	0	-	south		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1798756765	cmd	Astarti	48	40161	dungeon.are	standing	26	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.  This is	-	+
 1798756766	cmd	Astarti	48	40161	dungeon.are	standing	26	0	-	sleep		You go to sleep.	-	-
+1798757257	cmd	Astarti	48	40161	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798757258	cmd	Astarti	48	40161	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798757260	cmd	Astarti	48	40165	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798757261	cmd	Astarti	48	40166	dungeon.are	standing	100	0	-	north		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798757262	cmd	Astarti	48	40168	dungeon.are	standing	100	0	-	east		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798757264	cmd	Astarti	48	40171	dungeon.are	standing	100	0	-	north		A stair going down //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.  A narrow stair winds	-	+
+1798757265	cmd	Astarti	48	40190	dungeon.are	standing	100	1	-	down		Found for you: a Cracked armband. // About the same as an empty slot. // Found for you: Hollowgrip gloves.	-	+
+1798757266	cmd	Astarti	48	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798757268	cmd	Astarti	48	40191	dungeon.are	standing	100	0	-	east		A Healing Room //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.  This is a	-	+
+1798757269	cmd	Astarti	48	40191	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798757270	cmd	Astarti	48	40192	dungeon.are	standing	100	0	-	east		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1798757272	cmd	Astarti	48	40192	dungeon.are	standing	100	0	-	cast	'shock sphere' foe	You lost your concentration. // You dodge An ominous mummy's attack.	-	-
+1798757274	cmd	Astarti	48	40192	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798757275	cmd	Astarti	48	40192	dungeon.are	fighting	100	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798757275	cmd	Astarti	48	40192	dungeon.are	fighting	100	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798757275	cmd	Astarti	48	40192	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS An ominous mummy! [-42]	-	-
+1798757278	cmd	Astarti	48	40192	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** An ominous mummy! [-80]	-	-
