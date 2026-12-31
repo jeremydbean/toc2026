@@ -34536,3 +34536,5 @@
 1798760568	cmd	Astarti	49	40220	dungeon.are	standing	28	0	-	south		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1798760569	cmd	Astarti	49	40221	dungeon.are	standing	28	0	-	east		A Healing Room //   The air is cold and smells of wet stone and old incense.  A draught moves // along the floor, though there is no door to let it in.  This is a healing	-	+
 1798760570	cmd	Astarti	49	40221	dungeon.are	standing	28	0	-	sleep		You go to sleep.	-	-
+1798761154	cmd	Astarti	49	40221	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798761155	cmd	Astarti	49	40221	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
