@@ -53760,3 +53760,9 @@
 1798708960	cmd	Astarti	38	40041	dungeon.are	standing	21	0	-	east		A smoking fissure //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
 1798708961	cmd	Astarti	38	40036	dungeon.are	standing	21	0	-	east		A Healing Room //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.  This is a healing room.  Nothing is placed	-	+
 1798708963	cmd	Astarti	38	40036	dungeon.are	standing	21	0	-	sleep		You go to sleep.	-	-
+1798709164	cmd	Astarti	38	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798709165	cmd	Astarti	38	40036	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798709172	cmd	Astarti	38	40036	dungeon.are	standing	100	0	-	cast	'sanctuary'	Your not skilled enough yet, best go practice some more.	-	-
+1798709172	cmd	Astarti	38	40036	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798709172	cmd	Astarti	38	40041	dungeon.are	standing	100	0	-	west		A smoking fissure //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
+1798709174	cmd	Astarti	38	40043	dungeon.are	standing	100	0	-	west		A scorched tunnel //   Embers drift past on a hot wind from somewhere deeper.  Old chains hang // from the walls, their links fused together by heat.	-	+
