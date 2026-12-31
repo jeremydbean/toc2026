@@ -52197,3 +52197,26 @@
 1798702083	cmd	Astarti	36	40096	dungeon.are	standing	17	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.  This is	-	+
 1798702085	cmd	Astarti	36	40096	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
 1798702265	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798702268	cmd	Astarti	36	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798702269	cmd	Astarti	36	40096	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798702271	cmd	Astarti	36	40093	dungeon.are	standing	100	0	-	west		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798702272	cmd	Astarti	36	40090	dungeon.are	standing	100	0	-	west		The foot of the hidden stair //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798702274	cmd	Astarti	36	40092	dungeon.are	standing	100	0	-	south		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798702275	cmd	Astarti	36	40095	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798702277	cmd	Astarti	36	40099	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
+1798702278	cmd	Astarti	36	40103	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798702279	cmd	Astarti	36	40109	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798702281	cmd	Astarti	36	40111	dungeon.are	standing	100	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  A faint draught stirs	-	+
+1798702282	cmd	Astarti	36	40113	dungeon.are	standing	100	0	-	east		A fortified gate //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798702283	cmd	Astarti	36	40114	dungeon.are	standing	100	0	-	east		The bandit lord's hall //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  A throne	-	+
+1798702285	cmd	Astarti	36	40114	dungeon.are	fighting	94	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798702285	cmd	Astarti	36	40114	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind grazes Ironjaw Brask the Ransom-Taker.	-	-
+1798702288	cmd	Astarti	36	40114	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind hits Ironjaw Brask the Ransom-Taker.	-	-
+1798702291	cmd	Astarti	36	40114	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS Ironjaw Brask the Ransom-Taker!	-	-
+1798702295	cmd	Astarti	36	40114	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind grazes Ironjaw Brask the Ransom-Taker.	-	-
+1798702298	skill	Astarti	36	40114	dungeon.are	dust devil	98	99	mistake	cast
+1798702298	cmd	Astarti	36	40114	dungeon.are	fighting	80	0	fight	cast	'dust devil'	You lost your concentration. // You learn from your mistakes, and your dust devil skill improves.	-	-
+1798702301	cmd	Astarti	36	40114	dungeon.are	fighting	78	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798702304	cmd	Astarti	36	40114	dungeon.are	fighting	72	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Ironjaw Brask the Ransom-Taker!	-	-
+1798702307	cmd	Astarti	36	40114	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Ironjaw Brask the Ransom-Taker!	-	-
+1798702311	cmd	Astarti	36	40114	dungeon.are	fighting	62	0	fight	cast	'dust devil'	Your shrieking wind wounds Ironjaw Brask the Ransom-Taker.	-	-
