@@ -45931,3 +45931,22 @@
 1798676268	cmd	Astarti	30	40092	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch The lich-queen and devour his life force. // Your touch devastates The lich-queen!	-	-
 1798676268	coin	Astarti	30	40092	dungeon.are	+1	loot	autoloot	corpse of The lich-queen	3289275695
 1798676268	coin	Astarti	30	40092	dungeon.are	+54	loot	(violence)	corpse of The lich-queen	3289275749
+1798676308	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798676308	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798676311	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	time		It is 3 o'clock am, Day of the Great Gods, 19th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 00:18:31 2026	-	+
+1798676312	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798676315	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798676318	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798676321	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798676324	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798676326	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 30 (1/20 cleared), 149 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +2.6 levels (cap 0), 5276 experience, 339 quest points.	-	+
+1798676328	cmd	Astarti	30	40092	dungeon.are	standing	94	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798676334	cmd	Astarti	30	40092	dungeon.are	standing	95	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798676334	cmd	Astarti	30	40092	dungeon.are	standing	95	0	-	unlock	east	*Click*	-	-
+1798676335	cmd	Astarti	30	40092	dungeon.are	standing	95	0	-	open	east	Ok.	-	-
+1798676335	cmd	Astarti	30	40113	dungeon.are	standing	95	0	-	east		A sealed starvault //   Something vast moves in the black beyond the edge, and is gone.  Beyond // the edge of the floor there is nothing at all, not even darkness.  An	-	+
+1798676336	cmd	Astarti	30	40113	dungeon.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1798676336	cmd	Astarti	30	40113	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1798676337	got	Astarti	30	40113	dungeon.are	39826	Sound sandals	armor	30	459180	get	an iron-bound chest
+1798676337	coin	Astarti	30	40113	dungeon.are	+1370000	loot	get	an iron-bound chest	3290645749
+1798676337	cmd	Astarti	30	40113	dungeon.are	standing	95	0	-	get	all chest	You get Sound sandals from an iron-bound chest. // About the same as Lucky sabatons. // You get 137 gold coins from an iron-bound chest.	-	-
