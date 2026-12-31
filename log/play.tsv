@@ -52319,3 +52319,47 @@
 1798702881	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'mirecrown circlet'	A) Mirecrown, a circlet -- Rare, item level 36 (+1 hidden) // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
 1798702881	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'plain bracer'	A) a Plain bracer -- Common, item level 35 // B) Ironcuff, a bracer -- Rare, item level 16 (worn) //                        A            B	-	+
 1798702883	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 35 // B) Hollowguard vambraces -- Rare, item level 28 (worn) //                        A            B	-	+
+1798702884	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'lucky boots owl'	A) Lucky boots of the Owl -- Magic, item level 35 // B) Dusktread boots -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798702886	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'sturdy armband'	A) a Sturdy armband -- Common, item level 35 // B) Ironcuff, a bracer -- Rare, item level 16 (worn) //                        A            B	-	+
+1798702888	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'shield elestair'	A) a shield of Elestair -- Magic, item level 34 // B) Runeward, a tower shield -- Rare, item level 9 (worn) //                        A            B	-	+
+1798702889	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'sound stiletto'	A) a Sound stiletto -- Common, item level 34 // B) a Champion's stiletto of Devota -- Magic, item level 18 (worn) //                        A            B	-	+
+1798702891	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'rusted breastplate'	A) a Rusted breastplate -- Junk, item level 34 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798702893	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'moth-eaten stiletto'	A) a Moth-eaten stiletto -- Junk, item level 34 // B) a Champion's stiletto of Devota -- Magic, item level 18 (worn) //                        A            B	-	+
+1798702895	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'stout gloves branani'	A) Stout gloves of Branani -- Magic, item level 33 // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798702896	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'fine breastplate'	A) a Fine breastplate -- Common, item level 34 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798702898	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'sound belt'	A) a Sound belt -- Common, item level 33 // B) a Superior belt of Branani -- Magic, item level 21 (worn) //                        A            B	-	+
+1798702900	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'sturdy amulet'	A) a Sturdy amulet -- Common, item level 33 // B) an amulet -- Magic, item level 17 (worn) //                        A            B	-	+
+1798702902	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'plain kite shield'	A) a Plain kite shield -- Common, item level 33 // B) Runeward, a tower shield -- Rare, item level 9 (worn) //                        A            B	-	+
+1798702903	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'rusted armband'	A) a Rusted armband -- Junk, item level 33 // B) Ironcuff, a bracer -- Rare, item level 16 (worn) //                        A            B	-	+
+1798702905	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'bloodgrip gauntlets'	A) Bloodgrip gauntlets -- Rare, item level 33 (+1 hidden) // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798702907	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'moth-eaten cape'	A) a Moth-eaten cape -- Junk, item level 33 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798702909	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'battleworn gloves'	A) Battleworn gloves -- Junk, item level 32 // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798702911	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'sound bracer'	A) a Sound bracer -- Common, item level 32 // B) Ironcuff, a bracer -- Rare, item level 16 (worn) //                        A            B	-	+
+1798702912	cmd	Astarti	36	39800	dungeon.are	standing	76	2	-	wear	upgrade	You stop using an amulet. // You wear Runecharm of Dresden around your neck. // You stop using Runecharm of Dresden.	-	+
+1798702912	item	Astarti	36	39800	dungeon.are	39832	a Plain bracer	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39828	Frayed sleeves	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39826	Lucky boots of the Owl	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39832	a Sturdy armband	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39825	Fine legguards	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39829	a shield of Elestair	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39820	a Sound stiletto	type=weapon level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39823	a Rusted breastplate	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39820	a Moth-eaten stiletto	type=weapon level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39827	Stout gloves of Branani	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39823	a Fine breastplate	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39831	a Sound belt	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39829	a Plain kite shield	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39832	a Rusted armband	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39830	a Moth-eaten cape	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39827	Battleworn gloves	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	item	Astarti	36	39800	dungeon.are	39832	a Sound bracer	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798702912	coin	Astarti	36	39800	dungeon.are	+10851954	other	salvage	-	3325798308
+1798702912	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 18 pieces: 10p 85g 19s 54c.	-	-
+1798702913	state	Astarti	36	39800	dungeon.are	lvl=36 hp=650/851 mana=3060/3148 mv=664/664 align=0 exp=72139 coin=3325798308 bank=0 qp=7261 prac=29 train=13 stash=2/50 remorts=2
+1798702913	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	score		| Name:      Astarti | Level:           36 | Class:     Necromancer | // | Played:   55 hours | Sex:           Male | Guild:           Necro | // | Age:      19 years | Race:         Human | Castle:           None |	-	+
+1798702913	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         85%  cause serious       92%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798702915	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798702915	area	Astarti	36	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	14458	walkto
+1798702921	area	Astarti	36	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798702923	area	Astarti	36	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	walkto
