@@ -51141,3 +51141,13 @@
 1798697197	cmd	Astarti	35	40091	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
 1798697198	skill	Astarti	35	40091	dungeon.are	armor	75	76	success	cast
 1798697198	cmd	Astarti	35	40091	dungeon.are	standing	96	0	-	cast	'armor'	You are clothed in mystical armor. // You have become better at armor!	-	-
+1798697203	cmd	Astarti	35	40091	dungeon.are	standing	96	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798697208	cmd	Astarti	35	40091	dungeon.are	standing	96	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798697208	cmd	Astarti	35	40094	dungeon.are	standing	96	0	-	west		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798697209	cmd	Astarti	35	40094	dungeon.are	standing	96	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798697209	cmd	Astarti	35	40094	dungeon.are	standing	96	0	-	kill	foe	A rogue noble dodges your attack. // Your stab misses a rogue noble. // A rogue noble dodges your attack.	-	-
+1798697212	cmd	Astarti	35	40094	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch mauls a rogue noble.	-	-
+1798697215	cmd	Astarti	35	40094	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch grazes a rogue noble.	-	-
+1798697218	cmd	Astarti	35	40094	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'		-	-
+1798697221	cmd	Astarti	35	40094	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch grazes a rogue noble.	-	-
+1798697224	cmd	Astarti	35	40094	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch wounds a rogue noble.	-	-
