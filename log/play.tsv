@@ -54746,3 +54746,12 @@
 1798713960	cmd	Astarti	39	39800	dungeon.are	standing	99	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 5 pieces: 4p 16g 32s 32c.	-	-
 1798713961	cmd	Astarti	39	39800	dungeon.are	standing	99	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798713961	area	Astarti	39	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1798713967	area	Astarti	39	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798713967	laid	-	0	0	-	874	herb	46	a juniper berry	12003	froboz.are	scatter
+1798713967	laid	-	0	0	-	875	herb	34	an amaranth plant	12019	froboz.are	scatter
+1798713967	laid	-	0	0	-	876	component	77	a vial of medusa eye fluid	4429	dresden_xmas.are	scatter
+1798713968	area	Astarti	39	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798713972	cmd	Astarti	39	4702	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 16 training sessions and 39 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798713973	cmd	Astarti	39	4702	dresden_xmas.are	standing	100	0	-	practice		dodge               90%  meditation          78%  staves              75%   // You have 39 practice sessions left.	-	-
+1798713976	cmd	Astarti	39	4702	dresden_xmas.are	standing	100	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798713978	cmd	Astarti	39	4710	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
