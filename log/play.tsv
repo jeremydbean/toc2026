@@ -34102,3 +34102,36 @@
 1798758782	skill	Astarti	48	40209	dungeon.are	shock sphere	75	77	mistake	cast
 1798758782	cmd	Astarti	48	40209	dungeon.are	fighting	54	0	fight	cast	'shock sphere'	You lost your concentration. // You learn from your mistakes, and your shock sphere skill improves.	-	-
 1798758785	cmd	Astarti	48	40209	dungeon.are	fighting	53	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the wraith! [-187]	-	-
+1798758788	cmd	Astarti	48	40209	dungeon.are	fighting	51	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798758790	cmd	Astarti	48	40209	dungeon.are	fighting	51	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the wraith! [-104]	-	-
+1798758793	got	Astarti	48	40209	dungeon.are	39837	a draught of deep healing	potion	48	367344	autoloot	corpse of the wraith
+1798758793	coin	Astarti	48	40209	dungeon.are	+2	loot	autoloot	corpse of the wraith	3377240172
+1798758793	coin	Astarti	48	40209	dungeon.are	+88	loot	cast	corpse of the wraith	3377240260
+1798758793	cmd	Astarti	48	40209	dungeon.are	fighting	50	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere === OBLITERATES === the wraith! [-136]	-	+
+1798758796	cmd	Astarti	48	40209	dungeon.are	standing	50	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 48 (12/20 cleared), 186 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1990 experience, 51 quest points.	-	+
+1798758797	cmd	Astarti	48	40209	dungeon.are	standing	50	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798758797	cmd	Astarti	48	40207	dungeon.are	standing	89	0	-	north		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798758797	cmd	Astarti	48	40207	dungeon.are	standing	89	0	-	north		The door is closed.	-	-
+1798758798	cmd	Astarti	48	40209	dungeon.are	standing	89	0	-	south		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798758800	cmd	Astarti	48	40210	dungeon.are	standing	89	0	-	south		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.  A faint draught stirs along	-	+
+1798758801	cmd	Astarti	48	40210	dungeon.are	standing	89	0	-	kill	foe	The Death knight dodges your attack. // Your stab scratches the Death knight. [-1] // The Death knight parries your attack.	-	-
+1798758804	cmd	Astarti	48	40210	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere === OBLITERATES === the Death knight! [-122]	-	-
+1798758807	cmd	Astarti	48	40210	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the Death knight! [-190]	-	-
+1798758810	cmd	Astarti	48	40210	dungeon.are	fighting	86	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the Death knight! [-190]	-	-
+1798758812	cmd	Astarti	48	40210	dungeon.are	fighting	84	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798758815	cmd	Astarti	48	40210	dungeon.are	fighting	84	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the Death knight! [-109]	-	-
+1798758818	got	Astarti	48	40210	dungeon.are	39837	a draught of deep healing	potion	48	367344	autoloot	corpse of the Death knight
+1798758818	coin	Astarti	48	40210	dungeon.are	+2	loot	autoloot	corpse of the Death knight	3377240262
+1798758818	coin	Astarti	48	40210	dungeon.are	+88	loot	cast	corpse of the Death knight	3377240350
+1798758818	cmd	Astarti	48	40210	dungeon.are	fighting	84	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the Death knight! [-165]	-	+
+1798758821	cmd	Astarti	48	40210	dungeon.are	standing	84	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 48 (13/20 cleared), 185 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2090 experience, 51 quest points.	-	+
+1798758821	cmd	Astarti	48	40210	dungeon.are	standing	84	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798758821	cmd	Astarti	48	40211	dungeon.are	standing	84	0	-	south		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.  A	-	+
+1798758823	cmd	Astarti	48	40211	dungeon.are	standing	84	0	-	kill	foe	Your stab misses A Death Knight. [-0] // Your stab misses A Death Knight. [-0] // A Death Knight dodges your attack.	-	-
+1798758825	cmd	Astarti	48	40211	dungeon.are	fighting	84	0	fight	cast	'cause serious'	Your spell wounds A Death Knight. [-18]	-	-
+1798758828	cmd	Astarti	48	40211	dungeon.are	fighting	84	0	fight	cast	'cause serious'	Your spell devastates A Death Knight! [-30]	-	-
+1798758831	cmd	Astarti	48	40211	dungeon.are	fighting	81	0	fight	cast	'cause serious'	Your spell devastates A Death Knight! [-29]	-	-
+1798758834	cmd	Astarti	48	40211	dungeon.are	fighting	81	0	fight	cast	'cause serious'	Your spell decimates A Death Knight! [-25]	-	-
+1798758836	cmd	Astarti	48	40211	dungeon.are	fighting	79	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-8]	-	-
+1798758839	cmd	Astarti	48	40211	dungeon.are	fighting	77	0	fight	cast	'cause serious'	Your spell scratches A Death Knight. [-3]	-	-
+1798758842	cmd	Astarti	48	40211	dungeon.are	fighting	77	0	fight	cast	'cause serious'	You lost your concentration.	-	-
