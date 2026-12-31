@@ -49754,3 +49754,38 @@
 1798691596	cmd	Ravagger	23	2485	dresden_xmas.are	standing	98	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1798691597	cmd	Ravagger	23	2482	dresden_xmas.are	standing	98	0	-	north		Nomads Tent. //   You enter a large tent where many nomads are selling goods fashioned from the // desert peoples.	-	+
 1798691598	cmd	Astarti	33	40033	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'		-	-
+1798691599	cmd	Ravagger	23	2482	dresden_xmas.are	standing	98	0	-	list		[Lv Price] Item // [ 1        66g] a rabbit roast. // [ 7    23g 10s] a suit of splintmail.	-	+
+1798691601	cmd	Astarti	33	40033	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch devastates The sailor!	-	-
+1798691604	cmd	Astarti	33	40033	dungeon.are	fighting	84	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch hits The sailor.	-	-
+1798691607	cmd	Astarti	33	40033	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch decimates The sailor!	-	-
+1798691609	cmd	Ravagger	23	2483	dresden_xmas.are	standing	98	0	-	east		Fountain of Market Plaza. //   In the center of the plaza is a fountain with a statue of a woman sitting on a // rock surrounded by dolphins facing in all directions.  The water seems to	-	+
+1798691610	cmd	Astarti	33	40033	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'		-	-
+1798691612	cmd	Ravagger	23	2483	dresden_xmas.are	standing	98	0	-	list		You can't do that here -- there is no shopkeeper.	-	-
+1798691614	cmd	Astarti	33	40033	dungeon.are	fighting	87	0	fight	time		It is 4 o'clock pm, Day of the Bull, 29th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 04:33:34 2026	-	+
+1798691614	cmd	Astarti	33	40033	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch scratches The sailor.	-	-
+1798691615	coin	Astarti	33	40033	dungeon.are	+1	loot	autoloot	corpse of The sailor	3310309977
+1798691615	coin	Astarti	33	40033	dungeon.are	+60	loot	(violence)	corpse of The sailor	3310310037
+1798691617	cmd	Astarti	33	40033	dungeon.are	standing	85	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (8/18 cleared), 188 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798691617	cmd	Astarti	33	40033	dungeon.are	standing	85	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798691619	cmd	Ravagger	23	2483	dresden_xmas.are	standing	98	0	-	look		Fountain of Market Plaza. //   In the center of the plaza is a fountain with a statue of a woman sitting on a // rock surrounded by dolphins facing in all directions.  The water seems to	-	+
+1798691619	cmd	Astarti	33	40051	dungeon.are	standing	85	0	-	west		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798691620	cmd	Astarti	33	40051	dungeon.are	standing	85	0	-	cast	'cause serious' foe	Your spell injures a champion midshipman.	-	-
+1798691622	cmd	Ravagger	23	2483	dresden_xmas.are	standing	98	0	-	consider	elf	The elf is far below your level. // The elf has a fraction of your hit points. // The elf could barely scratch you; you would need about 7 rounds to bring him down.	-	+
+1798691623	cmd	Astarti	33	40051	dungeon.are	fighting	85	0	fight	cast	'cause serious'	Your spell scratches a champion midshipman.	-	-
+1798691624	coin	Ravagger	23	2483	dresden_xmas.are	-1000000	spent	stolen	Santa's elf	15618763
+1798691626	cmd	Ravagger	23	2483	dresden_xmas.are	standing	98	0	-	consider	rud	Rudolph is far above your level. // Rudolph has many times your hit points. // Blow for blow, you would need over a hundred rounds to bring Rudolph down; he would need about 5 rounds for you.	-	+
+1798691626	cmd	Astarti	33	40051	dungeon.are	fighting	83	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798691628	cmd	Ravagger	23	2483	dresden_xmas.are	standing	98	0	-	look		Fountain of Market Plaza. //   In the center of the plaza is a fountain with a statue of a woman sitting on a // rock surrounded by dolphins facing in all directions.  The water seems to	-	+
+1798691629	cmd	Astarti	33	40051	dungeon.are	fighting	81	0	fight	cast	'cause serious'	Your spell wounds a champion midshipman.	-	-
+1798691631	cmd	Ravagger	23	2483	dresden_xmas.are	standing	98	0	-	scan		Santa's elf                        -to the North. // Jazair the merchant                -to the West.	-	-
+1798691632	cmd	Astarti	33	40051	dungeon.are	fighting	80	0	fight	cast	'cause serious'	Your spell hits a champion midshipman.	-	-
+1798691632	cmd	Ravagger	23	2480	dresden_xmas.are	standing	98	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798691635	cmd	Astarti	33	40051	dungeon.are	fighting	77	0	fight	cast	'cause serious'	Your spell grazes a champion midshipman.	-	-
+1798691636	cmd	Ravagger	23	2489	dresden_xmas.are	standing	98	0	-	north		Trinket Shop. //   You enter a small shop that is crammed with all sorts of strange things. // Exotic weapons, toys from far away lands, and all sorts of interesting	-	+
+1798691638	cmd	Astarti	33	40051	dungeon.are	fighting	75	0	fight	cast	'cause serious'	Your spell scratches a champion midshipman.	-	-
+1798691638	cmd	Ravagger	23	2489	dresden_xmas.are	standing	98	0	-	list		[Lv Price] Item // [10     7p 50g] an old scroll. // [ 0     1g 38s] an oil lamp.	-	+
+1798691641	cmd	Astarti	33	40051	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS a champion midshipman!	-	-
+1798691644	coin	Ravagger	23	2489	dresden_xmas.are	-13800	spent	buy	Fingers the shopkeeper	15604963
+1798691644	got	Ravagger	23	2489	dresden_xmas.are	9535	an oil lamp	light	0	9200	buy	Fingers the shopkeeper
+1798691644	cmd	Ravagger	23	2489	dresden_xmas.are	standing	98	0	-	buy	lamp	You buy an oil lamp.	-	-
+1798691645	cmd	Astarti	33	40051	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** a champion midshipman!	-	-
