@@ -32460,3 +32460,12 @@
 1798751704	cmd	Astarti	47	40035	dungeon.are	standing	50	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1798751704	cmd	Astarti	47	40034	dungeon.are	standing	89	0	-	south		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.	-	+
 1798751704	cmd	Astarti	47	40048	dungeon.are	standing	89	0	-	south		A sulphur-choked passage //   The walls are streaked with soot in the shape of reaching hands.  A // channel of molten rock glows sullen red along one wall.	-	+
+1798751705	cmd	Astarti	47	40048	dungeon.are	standing	89	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798751707	cmd	Astarti	47	40056	dungeon.are	standing	89	0	-	south		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1798751709	cmd	Astarti	47	40056	dungeon.are	standing	89	0	-	kill	foe	The hellhound parries your attack. // The hellhound dodges your attack. // The hellhound parries your attack.	-	-
+1798751711	cmd	Astarti	47	40056	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch grazes the hellhound.	-	-
+1798751714	cmd	Astarti	47	40056	dungeon.are	fighting	85	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch hits the hellhound.	-	-
+1798751717	cmd	Astarti	47	40056	dungeon.are	fighting	85	0	fight	cast	'chill touch'	Your chilling touch hits the hellhound.	-	-
+1798751720	cmd	Astarti	47	40056	dungeon.are	fighting	85	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch decimates the hellhound!	-	-
+1798751723	cmd	Astarti	47	40056	dungeon.are	fighting	85	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch injures the hellhound.	-	-
+1798751726	cmd	Astarti	47	40056	dungeon.are	fighting	85	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch wounds the hellhound.	-	-
