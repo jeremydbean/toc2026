@@ -58887,3 +58887,34 @@
 1798734602	cmd	Astarti	44	40043	dungeon.are	standing	100	0	-	south		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
 1798734603	cmd	Astarti	44	40044	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A torchlit tunnel	-	+
 1798734604	cmd	Astarti	44	40044	dungeon.are	standing	99	0	-	kill	foe	Your punch misses The sailor. // The sailor parries your attack. // The sailor parries your attack.	-	-
+1798734607	cmd	Astarti	44	40044	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798734607	cmd	Astarti	44	40044	dungeon.are	fighting	99	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798734608	cmd	Astarti	44	40044	dungeon.are	fighting	99	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS The sailor!	-	-
+1798734611	cmd	Astarti	44	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind maims The sailor!	-	-
+1798734614	cmd	Astarti	44	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind scratches The sailor.	-	-
+1798734617	cmd	Astarti	44	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind devastates The sailor!	-	-
+1798734621	cmd	Astarti	44	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The sailor!	-	-
+1798734624	cmd	Astarti	44	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sailor!	-	-
+1798734627	cmd	Astarti	44	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind decimates The sailor!	-	-
+1798734629	skill	Astarti	44	40044	dungeon.are	dodge	94	95	success	(violence)
+1798734630	cmd	Astarti	44	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind devastates The sailor!	-	-
+1798734633	cmd	Astarti	44	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind injures The sailor.	-	-
+1798734636	cmd	Astarti	44	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sailor!	-	-
+1798734639	cmd	Astarti	44	40044	dungeon.are	fighting	92	0	fight	time		It is 3 o'clock pm, Day of Thunder, 24th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 16:30:39 2026	-	+
+1798734640	cmd	Astarti	44	40044	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sailor!	-	-
+1798734643	cmd	Astarti	44	40044	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sailor!	-	-
+1798734646	got	Astarti	44	40044	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of The sailor
+1798734646	coin	Astarti	44	40044	dungeon.are	+2	loot	autoloot	corpse of The sailor	3350100958
+1798734646	coin	Astarti	44	40044	dungeon.are	+84	loot	cast	corpse of The sailor	3350101042
+1798734646	cmd	Astarti	44	40044	dungeon.are	fighting	89	1	fight	cast	'dust devil'	Your shrieking wind MASSACRES The sailor! // The sailor is DEAD!! // You receive 100 experience points.	-	+
+1798734649	cmd	Astarti	44	40044	dungeon.are	standing	89	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 43 (15/20 cleared), 145 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 4223 experience, 116 quest points.	-	+
+1798734649	cmd	Astarti	44	40044	dungeon.are	standing	89	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798734649	cmd	Astarti	44	40043	dungeon.are	standing	89	0	-	east		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1798734651	cmd	Astarti	44	40033	dungeon.are	standing	89	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A cellar of stolen crates	-	+
+1798734652	cmd	Astarti	44	40034	dungeon.are	standing	88	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798734653	cmd	Astarti	44	40035	dungeon.are	standing	88	0	-	east		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798734654	cmd	Astarti	44	40049	dungeon.are	standing	88	0	-	south		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.  A faint	-	+
+1798734656	cmd	Astarti	44	40049	dungeon.are	standing	88	0	-	cast	'vampiric touch' foe	You dodge The midshipman's attack.	-	-
+1798734658	cmd	Astarti	44	40049	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch DISEMBOWELS The midshipman!	-	-
+1798734661	cmd	Astarti	44	40049	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch hits The midshipman.	-	-
+1798734664	cmd	Astarti	44	40049	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch decimates The midshipman!	-	-
