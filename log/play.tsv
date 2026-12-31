@@ -59981,3 +59981,17 @@
 1798741209	cmd	Astarti	44	40062	dungeon.are	standing	8	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798741210	cmd	Astarti	44	40062	dungeon.are	standing	8	0	-	sleep		You go to sleep.	-	-
 1798741375	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=2 secs=900
+1798741422	cmd	Astarti	44	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798741423	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798741428	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798741428	cmd	Astarti	44	40063	dungeon.are	standing	100	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798741430	cmd	Astarti	44	40064	dungeon.are	standing	100	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798741431	cmd	Astarti	44	40065	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. // A kennel of iron cages	-	+
+1798741432	cmd	Astarti	44	40066	dungeon.are	standing	98	0	-	south		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798741434	cmd	Astarti	44	40076	dungeon.are	standing	98	0	-	east		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798741435	cmd	Astarti	44	40076	dungeon.are	standing	98	0	-	kill	foe	A goblin captain parries your attack. // A goblin captain parries your attack.	-	-
+1798741438	cmd	Astarti	44	40076	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798741438	cmd	Astarti	44	40076	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798741438	cmd	Astarti	44	40076	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch mauls a goblin captain.	-	-
+1798741441	cmd	Astarti	44	40076	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch maims a goblin captain!	-	-
+1798741444	cmd	Astarti	44	40076	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch injures a goblin captain.	-	-
