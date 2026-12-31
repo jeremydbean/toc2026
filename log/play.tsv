@@ -50061,3 +50061,12 @@
 1798692057	cmd	Astarti	33	40049	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS The drunk pirate!	-	-
 1798692060	cmd	Astarti	33	40049	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES The drunk pirate!	-	-
 1798692063	cmd	Astarti	33	40049	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind devastates The drunk pirate!	-	-
+1798692065	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	compare	ofcol	You do not have that item.	-	-
+1798692066	cmd	Astarti	33	40049	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind injures The drunk pirate.	-	-
+1798692069	cmd	Astarti	33	40049	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The drunk pirate!	-	-
+1798692073	cmd	Astarti	33	40049	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS The drunk pirate!	-	-
+1798692075	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	compare	signe	A) an Ofcol signet ring, item level 17 // B) a Fine band -- Common, item level 11 (worn) //                        A            B	-	+
+1798692076	level	Astarti	34	40049	dungeon.are	33	34	Necro	2	68073	2288	cast
+1798692076	coin	Astarti	34	40049	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	3311820235
+1798692076	coin	Astarti	34	40049	dungeon.are	+58	loot	cast	corpse of The drunk pirate	3311820293
+1798692076	cmd	Astarti	34	40049	dungeon.are	fighting	90	39	fight	cast	'dust devil'	Your shrieking wind hits The drunk pirate. // The drunk pirate is DEAD!! // You receive 100 experience points.	-	+
