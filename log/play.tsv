@@ -50729,3 +50729,26 @@
 1798693317	cmd	Astarti	34	40079	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch hits the captain.	-	-
 1798693320	cmd	Astarti	34	40079	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch injures the captain.	-	-
 1798693324	cmd	Astarti	34	40079	dungeon.are	fighting	61	0	fight	cast	'chill touch'	Your chilling touch grazes the captain.	-	-
+1798693327	cmd	Astarti	34	40079	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch scratches the captain.	-	-
+1798693330	cmd	Astarti	34	40079	dungeon.are	fighting	58	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch hits the captain.	-	-
+1798693333	coin	Astarti	34	40079	dungeon.are	+1	loot	autoloot	corpse of the captain	3313330745
+1798693333	coin	Astarti	34	40079	dungeon.are	+64	loot	(violence)	corpse of the captain	3313330809
+1798693333	cmd	Astarti	34	40079	dungeon.are	standing	57	0	-	cast	'chill touch'	Cast the spell on whom?	-	-
+1798693334	cmd	Astarti	34	40079	dungeon.are	standing	57	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 34 (2/18 cleared), 159 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4198 experience, 262 quest points.	-	+
+1798693334	cmd	Astarti	34	40079	dungeon.are	standing	57	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798693337	cmd	Astarti	34	40077	dungeon.are	standing	57	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A watch post	-	+
+1798693338	cmd	Astarti	34	40077	dungeon.are	standing	57	0	-	kill	foe	The captain dodges your attack. // Your stab misses the captain. // The captain dodges your attack.	-	-
+1798693341	cmd	Astarti	34	40077	dungeon.are	fighting	55	0	fight	cast	'cause serious'	Your spell grazes the captain.	-	-
+1798693343	cmd	Astarti	34	40077	dungeon.are	fighting	55	0	fight	cast	'cause serious'	Your spell hits the captain.	-	-
+1798693346	cmd	Astarti	34	40077	dungeon.are	fighting	52	0	fight	cast	'cause serious'	Your spell injures the captain.	-	-
+1798693349	cmd	Astarti	34	40077	dungeon.are	fighting	50	0	fight	cast	'cause serious'	Your spell hits the captain.	-	-
+1798693353	cmd	Astarti	34	40077	dungeon.are	fighting	48	0	fight	cast	'cause serious'	Your spell mauls the captain.	-	-
+1798693356	cmd	Astarti	34	40077	dungeon.are	fighting	48	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798693359	cmd	Astarti	34	40077	dungeon.are	fighting	48	0	fight	cast	'cause serious'	Your spell hits the captain.	-	-
+1798693363	cmd	Astarti	34	40077	dungeon.are	fighting	48	0	fight	cast	'cause serious'	Your spell mauls the captain.	-	-
+1798693366	cmd	Astarti	34	40077	dungeon.are	fighting	46	0	fight	cast	'cause serious'	Your spell scratches the captain.	-	-
+1798693369	skill	Astarti	34	40077	dungeon.are	cause serious	89	90	success	cast
+1798693369	cmd	Astarti	34	40077	dungeon.are	fighting	44	0	fight	cast	'cause serious'	Your spell hits the captain. // You have become better at cause serious!	-	-
+1798693372	cmd	Astarti	34	40077	dungeon.are	fighting	41	0	fight	time		It is 9 o'clock pm, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 05:02:52 2026	-	+
+1798693372	cmd	Astarti	34	40077	dungeon.are	fighting	41	0	fight	cast	'cause serious'	Your spell scratches the captain.	-	-
+1798693375	cmd	Astarti	34	40077	dungeon.are	fighting	42	0	fight	cast	'cause serious'	Your spell mauls the captain.	-	-
