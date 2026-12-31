@@ -56056,3 +56056,34 @@
 1798719047	laid	-	0	0	-	1082	component	71	a goblin's finger	10154	glitter.are	scatter
 1798719048	cmd	Astarti	41	40062	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch decimates A Night Gaunt!	-	-
 1798719051	cmd	Astarti	41	40062	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch injures A Night Gaunt.	-	-
+1798719055	cmd	Astarti	41	40062	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch MUTILATES A Night Gaunt!	-	-
+1798719058	cmd	Astarti	41	40062	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch mauls A Night Gaunt.	-	-
+1798719061	cmd	Astarti	41	40062	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch wounds A Night Gaunt.	-	-
+1798719064	cmd	Astarti	41	40062	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch maims A Night Gaunt!	-	-
+1798719067	cmd	Astarti	41	40062	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch wounds A Night Gaunt.	-	-
+1798719071	cmd	Astarti	41	40062	dungeon.are	fighting	79	0	fight	time		It is 8 o'clock pm, Day of the Sun, 13th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 12:11:11 2026	-	+
+1798719071	cmd	Astarti	41	40062	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'		-	-
+1798719074	cmd	Astarti	41	40062	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch grazes A Night Gaunt.	-	-
+1798719077	coin	Astarti	41	40062	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	3337814404
+1798719077	coin	Astarti	41	40062	dungeon.are	+78	loot	cast	corpse of A Night Gaunt	3337814482
+1798719077	cmd	Astarti	41	40062	dungeon.are	fighting	77	1	fight	cast	'vampiric touch'	You touch A Night Gaunt and devour his life force. // Your touch maims A Night Gaunt! // A Night Gaunt is DEAD!!	-	+
+1798719080	cmd	Astarti	41	40062	dungeon.are	standing	78	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 41 (1/18 cleared), 157 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3282 experience, 209 quest points.	-	+
+1798719080	cmd	Astarti	41	40062	dungeon.are	standing	78	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798719085	cmd	Astarti	41	40062	dungeon.are	standing	78	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798719085	cmd	Astarti	41	40063	dungeon.are	standing	78	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798719087	cmd	Astarti	41	40063	dungeon.are	standing	78	0	-	cast	'chill touch' foe	The daemon turns blue and shivers. // Your chilling touch hits the daemon.	-	-
+1798719089	cmd	Astarti	41	40063	dungeon.are	fighting	78	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch wounds the daemon.	-	-
+1798719092	cmd	Astarti	41	40063	dungeon.are	fighting	78	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch wounds the daemon.	-	-
+1798719095	cmd	Astarti	41	40063	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch grazes the daemon.	-	-
+1798719098	cmd	Astarti	41	40063	dungeon.are	fighting	76	0	fight	cast	'chill touch'	Your chilling touch scratches the daemon.	-	-
+1798719101	cmd	Astarti	41	40063	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch grazes the daemon.	-	-
+1798719105	cmd	Astarti	41	40063	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch injures the daemon.	-	-
+1798719108	cmd	Astarti	41	40063	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch MUTILATES the daemon!	-	-
+1798719111	cmd	Astarti	41	40063	dungeon.are	fighting	73	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch mauls the daemon.	-	-
+1798719114	cmd	Astarti	41	40063	dungeon.are	fighting	73	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch injures the daemon.	-	-
+1798719117	cmd	Astarti	41	40063	dungeon.are	fighting	73	0	fight	cast	'chill touch'	Your chilling touch grazes the daemon.	-	-
+1798719118	skill	Astarti	41	40063	dungeon.are	dodge	91	92	success	(violence)
+1798719120	cmd	Astarti	41	40063	dungeon.are	fighting	73	0	fight	time		It is 8 o'clock pm, Day of the Sun, 13th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 12:12:00 2026	-	+
+1798719121	cmd	Astarti	41	40063	dungeon.are	fighting	73	0	fight	cast	'chill touch'	The daemon turns blue and shivers. // Your chilling touch injures the daemon.	-	-
+1798719124	cmd	Astarti	41	40063	dungeon.are	fighting	73	0	fight	cast	'chill touch'	Your chilling touch injures the daemon.	-	-
+1798719124	laid	-	0	0	-	1087	herb	38	a foxglove flower	2559	limbo_xmas.are	scatter
