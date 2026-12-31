@@ -51561,3 +51561,14 @@
 1798698805	cmd	Astarti	35	40093	dungeon.are	standing	37	0	-	east		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1798698807	cmd	Astarti	35	40096	dungeon.are	standing	37	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.  This is	-	+
 1798698808	cmd	Astarti	35	40096	dungeon.are	standing	37	0	-	sleep		You go to sleep.	-	-
+1798699068	cmd	Astarti	35	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798699070	cmd	Astarti	35	40096	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798699072	cmd	Astarti	35	40093	dungeon.are	standing	100	0	-	west		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798699073	cmd	Astarti	35	40090	dungeon.are	standing	100	0	-	west		The foot of the hidden stair //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798699075	cmd	Astarti	35	40092	dungeon.are	standing	100	0	-	south		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798699076	cmd	Astarti	35	40095	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798699078	cmd	Astarti	35	40098	dungeon.are	standing	100	0	-	west		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798699079	cmd	Astarti	35	40098	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798699080	cmd	Astarti	35	40098	dungeon.are	standing	100	0	-	kill	foe	Your stab maims a champion midshipman! // Your stab decimates a champion midshipman! // A champion midshipman dodges your attack.	-	-
+1798699082	cmd	Astarti	35	40098	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a champion midshipman!	-	-
+1798699085	cmd	Astarti	35	40098	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind devastates a champion midshipman!	-	-
