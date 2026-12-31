@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-31.1"
+AP.VERSION = "2026-12-31.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1724,7 +1724,7 @@ function AP:line(text)
       and not has(text, "cost") and not has(text, "GAIN CONVERT")
       and not has(text, "%") and not has(text, "You have") then
     self.gm_gains = self.gm_gains or {}
-    for nm, cost_s in string.gmatch(text, "([%a][%a%s%-']-)%s+(%d+)") do
+    for nm, cost_s in string.gmatch(text, "([%a][%a%s%&%-']-)%s+(%d+)") do
       local clean = nm:gsub("^%s+", ""):gsub("%s+$", ""):lower()
       local cost = tonumber(cost_s)
       if clean ~= "" and cost and cost > 0 and cost <= 50 then
@@ -3396,12 +3396,21 @@ function AP:run_errand(now)
         e.walkto_sent = true
         e.walkto = gm_name
         e.walkto_at = now
+        e.last_room = self.room
+        e.last_move_at = now
         self:say("walking to " .. gm_name .. " to gain and practice skills.")
         self:send("walkto " .. gm_name)
         self:wait(2)
         return true
       end
-      if now - (e.walkto_at or now) > 25 then
+      if self.room ~= e.last_room then
+        e.last_room = self.room
+        e.last_move_at = now
+      end
+      -- Only give up on walkto if we stopped moving for 15s (or hit 90s total),
+      -- so longer walks like Dresden -> Salir (7599) don't time out mid-stride.
+      if now - (e.last_move_at or e.walkto_at or now) > 15
+          or now - (e.walkto_at or now) > 90 then
         e.skip_gm = true
       else
         self:wait(1.5)
