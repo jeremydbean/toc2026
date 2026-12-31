@@ -53643,3 +53643,5 @@
 1798708377	cmd	Astarti	37	40036	dungeon.are	standing	17	0	-	east		A Healing Room //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.  This is a healing room.  Nothing is placed	-	+
 1798708379	cmd	Astarti	37	40036	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
 1798708565	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
+1798708694	cmd	Astarti	37	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798708695	cmd	Astarti	37	40036	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
