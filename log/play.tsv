@@ -31363,3 +31363,30 @@
 1798746263	cmd	Astarti	46	40004	dungeon.are	standing	48	0	-	west		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
 1798746264	cmd	Astarti	46	40003	dungeon.are	standing	48	0	-	west		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.  This is a healing	-	+
 1798746265	cmd	Astarti	46	40003	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
+1798746575	cmd	Astarti	46	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798746576	cmd	Astarti	46	40003	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798746578	cmd	Astarti	46	40004	dungeon.are	standing	100	0	-	east		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
+1798746579	cmd	Astarti	46	40005	dungeon.are	standing	100	0	-	east		A smoking fissure //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1798746581	cmd	Astarti	46	40006	dungeon.are	standing	100	0	-	south		A sulphur-choked passage //   Every so often the floor trembles, and dust sifts down.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1798746582	cmd	Astarti	46	40007	dungeon.are	standing	100	0	-	south		A smoking corridor //   A channel of molten rock glows sullen red along one wall.  Old chains // hang from the walls, their links fused together by heat.  Vents in the	-	+
+1798746584	cmd	Astarti	46	40008	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A smoking fissure //   The stink of sulphur hangs heavy here.  Red light pulses dimly through	-	+
+1798746585	cmd	Astarti	46	40009	dungeon.are	standing	100	0	-	south		A smoking fissure //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.  A faint draught stirs along one wall.	-	+
+1798746587	cmd	Astarti	46	40010	dungeon.are	standing	100	0	-	south		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798746588	cmd	Astarti	46	40011	dungeon.are	standing	100	0	-	south		A smoking fissure //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.	-	+
+1798746590	cmd	Astarti	46	40011	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1798746590	cmd	Astarti	46	40011	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1798746590	cmd	Astarti	46	40021	dungeon.are	standing	100	0	-	east		A sealed ember vault //   Every so often the floor trembles, and dust sifts down.  The walls are // streaked with soot in the shape of reaching hands.  An iron-bound chest	-	+
+1798746592	cmd	Astarti	46	40021	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798746592	cmd	Astarti	46	40021	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798746592	got	Astarti	46	40021	dungeon.are	39826	Rusted sabatons	armor	45	688770	get	an iron-bound chest
+1798746592	coin	Astarti	46	40021	dungeon.are	+2060000	loot	get	an iron-bound chest	3362189908
+1798746592	cmd	Astarti	46	40021	dungeon.are	standing	100	0	-	get	all chest	You get Rusted sabatons from an iron-bound chest. // Not an upgrade: -3% toughness over Stout sabatons of the Sage. // You get 206 gold coins from an iron-bound chest.	-	-
+1798746593	cmd	Astarti	46	40011	dungeon.are	standing	100	0	-	west		A smoking fissure //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.	-	+
+1798746594	cmd	Astarti	46	40012	dungeon.are	standing	100	0	-	west		A sulphur-choked passage //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.  A narrow	-	+
+1798746596	cmd	Astarti	46	40013	dungeon.are	standing	100	0	-	west		A smoking fissure //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.	-	+
+1798746597	cmd	Astarti	46	40014	dungeon.are	standing	100	0	-	north		A chamber of cracked basalt //   Every so often the floor trembles, and dust sifts down.  Old chains hang // from the walls, their links fused together by heat.	-	+
+1798746598	cmd	Astarti	46	40015	dungeon.are	standing	100	0	-	west		A hall of black glass //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.	-	+
+1798746599	cmd	Astarti	46	40016	dungeon.are	standing	100	0	-	west		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1798746601	cmd	Astarti	46	40017	dungeon.are	standing	100	0	-	south		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  A // broken anvil lies half sunk in hardened slag.	-	+
+1798746602	cmd	Astarti	46	40018	dungeon.are	standing	100	0	-	south		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1798746603	cmd	Astarti	46	40018	dungeon.are	standing	100	0	-	kill	foe	Your stab grazes the hellhound. // Your stab misses the hellhound. // The hellhound dodges your attack.	-	-
