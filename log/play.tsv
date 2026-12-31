@@ -51498,3 +51498,30 @@
 1798698660	got	Astarti	35	40099	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
 1798698660	cmd	Astarti	35	40099	dungeon.are	standing	87	0	-	get	key	You get a tarnished vault key.	-	-
 1798698661	cmd	Astarti	35	40099	dungeon.are	standing	87	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798698664	cmd	Astarti	35	40099	dungeon.are	standing	87	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798698665	cmd	Astarti	35	40103	dungeon.are	standing	87	0	-	east		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798698665	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=7 secs=900
+1798698666	cmd	Astarti	35	40103	dungeon.are	standing	87	0	-	kill	foe	Your stab MUTILATES the gangster! // The gangster parries your attack. // The gangster parries your attack.	-	-
+1798698669	cmd	Astarti	35	40103	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'		-	-
+1798698672	cmd	Astarti	35	40103	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'		-	-
+1798698674	cmd	Astarti	35	40103	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'		-	-
+1798698677	cmd	Astarti	35	40103	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch injures the gangster.	-	-
+1798698681	cmd	Astarti	35	40103	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'		-	-
+1798698684	cmd	Astarti	35	40103	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch injures the gangster.	-	-
+1798698687	cmd	Astarti	35	40103	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'		-	-
+1798698690	cmd	Astarti	35	40103	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'		-	-
+1798698693	cmd	Astarti	35	40103	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch DISEMBOWELS the gangster!	-	-
+1798698697	cmd	Astarti	35	40103	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch wounds the gangster.	-	-
+1798698700	cmd	Astarti	35	40103	dungeon.are	fighting	79	0	fight	time		It is 2 o'clock pm, Day of the Sun, 34th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 06:31:40 2026	-	+
+1798698700	cmd	Astarti	35	40103	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch injures the gangster.	-	-
+1798698703	cmd	Astarti	35	40103	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'		-	-
+1798698706	cmd	Astarti	35	40103	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'		-	-
+1798698709	cmd	Astarti	35	40103	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch injures the gangster.	-	-
+1798698713	cmd	Astarti	35	40103	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch maims the gangster!	-	-
+1798698715	coin	Astarti	35	40103	dungeon.are	+1	loot	autoloot	corpse of the gangster	3314945884
+1798698715	coin	Astarti	35	40103	dungeon.are	+66	loot	(violence)	corpse of the gangster	3314945950
+1798698716	cmd	Astarti	35	40103	dungeon.are	standing	76	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 35 (15/21 cleared), 70 min left. // Below waits Ironjaw Brask the Ransom-Taker: Vampiric. // This run: +3.4 levels (cap 0), 6708 experience, 341 quest points.	-	+
+1798698717	cmd	Astarti	35	40103	dungeon.are	standing	76	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798698719	cmd	Astarti	35	40109	dungeon.are	standing	76	0	-	south		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798698720	cmd	Astarti	35	40109	dungeon.are	standing	76	0	-	kill	foe	The drunk pirate parries your attack. // The drunk pirate parries your attack. // The drunk pirate parries your attack.	-	-
+1798698723	cmd	Astarti	35	40109	dungeon.are	fighting	75	0	fight	cast	'chill touch'	Your chilling touch grazes The drunk pirate.	-	-
