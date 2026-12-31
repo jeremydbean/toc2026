@@ -47190,3 +47190,21 @@
 1798682388	cmd	Astarti	30	40163	dungeon.are	standing	47	0	-	sleep		You go to sleep.	-	-
 1798682465	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=22 mobs_fought=6 secs=900
 1798682551	cmd	Astarti	30	40163	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798682552	cmd	Astarti	30	40180	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798682554	cmd	Astarti	30	40180	dungeon.are	standing	100	0	-	cast	'dust devil' foe	Your shrieking wind devastates an evil wight!	-	-
+1798682556	cmd	Astarti	30	40180	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind hits an evil wight.	-	-
+1798682559	cmd	Astarti	30	40180	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES an evil wight!	-	-
+1798682562	cmd	Astarti	30	40180	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MANGLES an evil wight!	-	-
+1798682565	got	Astarti	30	40180	dungeon.are	39834	a Rusted amulet	armor	30	459180	autoloot	corpse of an evil wight
+1798682565	coin	Astarti	30	40180	dungeon.are	+1	loot	autoloot	corpse of an evil wight	3299324399
+1798682565	coin	Astarti	30	40180	dungeon.are	+52	loot	cast	corpse of an evil wight	3299324451
+1798682565	cmd	Astarti	30	40180	dungeon.are	fighting	96	2	fight	cast	'dust devil'	Your shrieking wind grazes an evil wight. // An evil wight is DEAD!! // You receive 100 experience points.	-	+
+1798682568	cmd	Astarti	30	40180	dungeon.are	standing	96	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 30 (4/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 404 experience, 0 quest points.	-	+
+1798682568	cmd	Astarti	30	40179	dungeon.are	standing	96	0	-	east		A narrow burial passage //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798682568	cmd	Astarti	30	40179	dungeon.are	standing	96	0	-	east		Alas, you cannot go that way.	-	-
+1798682569	cmd	Astarti	30	40179	dungeon.are	standing	96	0	-	cast	'dust devil' foe	Your shrieking wind scratches a champion wraith.	-	-
+1798682572	cmd	Astarti	30	40179	dungeon.are	fighting	95	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798682575	cmd	Astarti	30	40179	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind decimates a champion wraith!	-	-
+1798682578	cmd	Astarti	30	40179	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** a champion wraith!	-	-
+1798682581	cmd	Astarti	30	40179	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS a champion wraith!	-	-
+1798682584	cmd	Astarti	30	40179	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a champion wraith!	-	-
