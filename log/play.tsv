@@ -50805,3 +50805,21 @@
 1798694212	item	Astarti	34	40061	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798694213	cmd	Astarti	34	40061	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch injures a rogue noble.	-	-
 1798694216	cmd	Astarti	34	40061	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch scratches a rogue noble.	-	-
+1798694219	cmd	Astarti	34	40061	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch mauls a rogue noble.	-	-
+1798694223	cmd	Astarti	34	40061	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch scratches a rogue noble.	-	-
+1798694226	cmd	Astarti	34	40061	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch grazes a rogue noble.	-	-
+1798694229	cmd	Astarti	34	40061	dungeon.are	fighting	77	0	fight	time		It is 11 o'clock am, Day of Thunder, 31st the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 05:17:09 2026	-	+
+1798694229	cmd	Astarti	34	40061	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'		-	-
+1798694232	cmd	Astarti	34	40061	dungeon.are	fighting	74	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch hits a rogue noble.	-	-
+1798694235	cmd	Astarti	34	40061	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch grazes a rogue noble.	-	-
+1798694238	cmd	Astarti	34	40061	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch wounds a rogue noble.	-	-
+1798694242	cmd	Astarti	34	40061	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'		-	-
+1798694245	cmd	Astarti	34	40061	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'		-	-
+1798694248	cmd	Astarti	34	40061	dungeon.are	fighting	70	0	fight	cast	'vampiric touch'		-	-
+1798694249	coin	Astarti	34	40061	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	3313330946
+1798694249	coin	Astarti	34	40061	dungeon.are	+62	loot	(violence)	corpse of a rogue noble	3313331008
+1798694251	cmd	Astarti	34	40061	dungeon.are	standing	68	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 34 (5/18 cleared), 144 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4523 experience, 262 quest points.	-	+
+1798694252	cmd	Astarti	34	40061	dungeon.are	standing	68	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798694253	cmd	Astarti	34	40063	dungeon.are	standing	68	0	-	north		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798694254	cmd	Astarti	34	40063	dungeon.are	standing	69	0	-	cast	'chill touch' foe	A champion drunk pirate turns blue and shivers. // Your chilling touch hits a champion drunk pirate.	-	-
+1798694257	cmd	Astarti	34	40063	dungeon.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch scratches a champion drunk pirate.	-	-
