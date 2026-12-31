@@ -48981,3 +48981,30 @@
 1798688588	cmd	Astarti	32	40002	dungeon.are	standing	43	0	-	south		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798688589	cmd	Astarti	32	40002	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
 1798688713	cmd	Astarti	32	40002	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1798688714	cmd	Astarti	32	40003	dungeon.are	standing	97	0	-	west		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798688715	cmd	Astarti	32	40003	dungeon.are	standing	97	0	-	cast	'dust devil' foe	Your shrieking wind mauls the thief.	-	-
+1798688718	cmd	Astarti	32	40003	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind devastates the thief!	-	-
+1798688721	cmd	Astarti	32	40003	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind devastates the thief!	-	-
+1798688724	cmd	Astarti	32	40003	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the thief!	-	-
+1798688727	cmd	Astarti	32	40003	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the thief!	-	-
+1798688730	cmd	Astarti	32	40003	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind devastates the thief!	-	-
+1798688733	cmd	Astarti	32	40003	dungeon.are	fighting	94	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798688736	cmd	Astarti	32	40003	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind devastates the thief!	-	-
+1798688739	cmd	Astarti	32	40003	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind mauls the thief.	-	-
+1798688742	cmd	Astarti	32	40003	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the thief!	-	-
+1798688745	got	Astarti	32	40003	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of the thief
+1798688745	coin	Astarti	32	40003	dungeon.are	+1	loot	autoloot	corpse of the thief	3307814248
+1798688745	coin	Astarti	32	40003	dungeon.are	+64	loot	cast	corpse of the thief	3307814312
+1798688745	cmd	Astarti	32	40003	dungeon.are	fighting	88	1	fight	cast	'dust devil'	Your shrieking wind maims the thief! // The thief is DEAD!! // You receive 128 experience points.	-	+
+1798688748	cmd	Astarti	32	40003	dungeon.are	standing	88	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 32 (4/17 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 456 experience, 0 quest points.	-	+
+1798688749	cmd	Astarti	32	40004	dungeon.are	standing	88	0	-	north		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1798688749	cmd	Astarti	32	40004	dungeon.are	standing	88	0	-	north		Alas, you cannot go that way.	-	-
+1798688750	cmd	Astarti	32	40005	dungeon.are	standing	88	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A cramped holding cell	-	+
+1798688751	cmd	Astarti	32	40006	dungeon.are	standing	87	0	-	north		A narrow smugglers' passage //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798688753	cmd	Astarti	32	40007	dungeon.are	standing	87	0	-	east		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1798688754	cmd	Astarti	32	40008	dungeon.are	standing	87	0	-	south		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798688756	cmd	Astarti	32	40008	dungeon.are	standing	87	0	-	kill	foe	The sleepy pirate parries your attack. // The sleepy pirate dodges your attack. // Your stab mauls The sleepy pirate.	-	-
+1798688758	cmd	Astarti	32	40008	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The sleepy pirate!	-	-
+1798688761	cmd	Astarti	32	40008	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind grazes The sleepy pirate.	-	-
+1798688764	cmd	Astarti	32	40008	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind wounds The sleepy pirate.	-	-
+1798688765	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=7 secs=900
