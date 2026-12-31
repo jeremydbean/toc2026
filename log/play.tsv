@@ -56164,3 +56164,12 @@
 1798719450	laid	-	0	0	-	1095	herb	34	an amaranth plant	2567	limbo_xmas.are	scatter
 1798719450	laid	-	0	0	-	1096	component	77	a vial of medusa eye fluid	9574	newthalo.are	scatter
 1798719580	laid	-	0	0	-	1097	component	84	a vial of froghemoth saliva	7771	ultima.are	scatter
+1798719588	cmd	Astarti	41	40061	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798719589	cmd	Astarti	41	40061	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798719594	cmd	Astarti	41	40061	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798719594	cmd	Astarti	41	40062	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798719596	cmd	Astarti	41	40068	dungeon.are	standing	100	0	-	south		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.  The stones here crumble into the	-	+
+1798719597	cmd	Astarti	41	40068	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798719597	cmd	Astarti	41	40068	dungeon.are	standing	100	0	-	kill	foe	The Guardian parries your attack. // Your stab misses The Guardian. // Your stab devastates The Guardian!	-	-
+1798719600	cmd	Astarti	41	40068	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'		-	-
+1798719603	cmd	Astarti	41	40068	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
