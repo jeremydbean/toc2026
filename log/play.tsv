@@ -47058,3 +47058,39 @@
 1798682187	cmd	Astarti	30	39800	dungeon.are	standing	84	0	-	compare	'oakheart last bough dresden'	A) Oakheart, Last Bough of Dresden -- Legendary, item level 33 (+1 hidden) // B) a Champion's stiletto of Devota -- Magic, item level 18 (worn) //                        A            B	-	+
 1798682189	cmd	Astarti	30	39800	dungeon.are	standing	84	0	-	compare	'deepdelvers leggings'	A) the Deepdelver's leggings -- Epic, item level 30 (+1 hidden) // B) Fine greaves -- Common, item level 30 (worn) //                        A            B	-	+
 1798682190	cmd	Astarti	30	39800	dungeon.are	standing	84	0	-	compare	'wrathmantle wastes'	A) Wrathmantle of the Wastes -- Epic, item level 22 // B) a Battleworn mantle -- Junk, item level 28 (worn) //                        A            B	-	+
+1798682192	cmd	Astarti	30	39800	dungeon.are	standing	84	0	-	compare	'starless greaves'	A) the Starless greaves -- Epic, item level 9 // B) Fine greaves -- Common, item level 30 (worn) //                        A            B	-	+
+1798682193	cmd	Astarti	30	39800	dungeon.are	standing	84	5	-	wear	upgrade	You stop using a Battleworn mantle. // You wear Wrathmantle of the Wastes about your body. // You stop using Cracked gloves.	-	+
+1798682193	item	Astarti	30	39800	dungeon.are	39826	Frayed sandals	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39825	Fine greaves	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39826	Sound sandals	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39828	sleeves of the Sage	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39829	a Battleworn shield	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39827	Cracked gloves	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39828	Frayed vambraces	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39826	Cracked sandals	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39823	a Rusted jerkin	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39826	Battleworn sabatons	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39826	Frayed boots	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39829	a Sturdy kite shield	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39829	a Moth-eaten shield	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39831	a belt of Breas	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39830	a Battleworn mantle	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39825	Grim leggings of the Owl	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39827	Fine gauntlets	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798682193	item	Astarti	30	39800	dungeon.are	39828	Lucky armguards of the Owl	type=armor level=3 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1798682193	coin	Astarti	30	39800	dungeon.are	+7307674	other	salvage	-	3299324229
+1798682193	cmd	Astarti	30	39800	dungeon.are	standing	87	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 7p 30g 76s 74c.	-	-
+1798682194	cmd	Astarti	30	39800	dungeon.are	standing	87	0	-	remove	'wrathmail hauberk'	You do not have that item.	-	-
+1798682194	item	Astarti	30	39800	dungeon.are	39963	a clear diamond	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798682194	cmd	Astarti	30	39800	dungeon.are	standing	87	0	-	socket	'clear diamond' 'wrathmail hauberk'	Mirabel sets a clear diamond with a few quick turns of her pliers. // Wrathmail, a hauberk has 2 sockets: //   1) a clear diamond	-	+
+1798682194	cmd	Astarti	30	39800	dungeon.are	standing	87	0	-	wear	'wrathmail hauberk'	The Deepdelver's Harness weakens: 1 of its 5 pieces worn. // You stop using the Deepdelver's harness. // You wear Wrathmail, a hauberk on your body.	-	-
+1798682195	cmd	Astarti	30	39800	dungeon.are	standing	83	0	-	remove	'wrathmail hauberk'	You stop using Wrathmail, a hauberk.	-	-
+1798682195	item	Astarti	30	39800	dungeon.are	39943	a clear sapphire	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798682195	cmd	Astarti	30	39800	dungeon.are	standing	88	0	-	socket	'clear sapphire' 'wrathmail hauberk'	Mirabel sets a clear sapphire with a few quick turns of her pliers. // Wrathmail, a hauberk has 2 sockets: //   1) a clear diamond	-	+
+1798682196	cmd	Astarti	30	39800	dungeon.are	standing	88	0	-	wear	'wrathmail hauberk'	You wear Wrathmail, a hauberk on your body.	-	-
+1798682198	cmd	Astarti	30	39800	dungeon.are	standing	83	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798682198	area	Astarti	30	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	589	walkto
+1798682201	spotted	Astarti	30	2428	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	34581	4	scatter	arrive
+1798682202	passed	Astarti	30	2429	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	34582	1	4	scatter	2428	left
+1798682204	area	Astarti	30	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
