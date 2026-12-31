@@ -52968,3 +52968,38 @@
 1798705175	cmd	Astarti	36	40003	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
 1798705436	cmd	Astarti	36	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798705437	cmd	Astarti	36	40003	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798705439	cmd	Astarti	36	40000	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   Ash drifts down from cracks in the ceiling like grey snow.  A channel of // molten rock glows sullen red along one wall.  The stair you came down has	-	+
+1798705440	cmd	Astarti	36	40001	dungeon.are	standing	100	0	-	west		A cooling lava tube //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1798705442	cmd	Astarti	36	40005	dungeon.are	standing	100	0	-	west		A smoking corridor //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.  Vents in the	-	+
+1798705443	cmd	Astarti	36	40009	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A hall of fused stone pillars	-	+
+1798705444	cmd	Astarti	36	40013	dungeon.are	standing	99	0	-	south		A furnace-hot vault //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.	-	+
+1798705446	cmd	Astarti	36	40018	dungeon.are	standing	99	0	-	south		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The air shimmers with // heat, and every breath burns.	-	+
+1798705447	cmd	Astarti	36	40020	dungeon.are	standing	99	0	-	south		A stair going down //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.  Steps of black glass	-	+
+1798705449	cmd	Astarti	36	40030	dungeon.are	standing	99	0	-	down		Found for you: a Frayed belt. // About the same as a Superior belt of Branani. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798705450	cmd	Astarti	36	40030	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798705452	cmd	Astarti	36	40031	dungeon.are	standing	99	0	-	east		A smoking corridor //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.  Vents in the floor hiss with	-	+
+1798705453	cmd	Astarti	36	40031	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798705453	cmd	Astarti	36	40031	dungeon.are	standing	98	0	-	kill	foe	Your stab hits the red dragon. // Your stab misses the red dragon. // Your stab misses the red dragon.	-	-
+1798705456	cmd	Astarti	36	40031	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind mauls the red dragon.	-	-
+1798705459	cmd	Astarti	36	40031	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the red dragon!	-	-
+1798705462	cmd	Astarti	36	40031	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind wounds the red dragon.	-	-
+1798705465	cmd	Astarti	36	40031	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind scratches the red dragon.	-	-
+1798705468	cmd	Astarti	36	40031	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind scratches the red dragon.	-	-
+1798705471	cmd	Astarti	36	40031	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the red dragon!	-	-
+1798705474	cmd	Astarti	36	40031	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the red dragon!	-	-
+1798705477	cmd	Astarti	36	40031	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind mauls the red dragon.	-	-
+1798705480	cmd	Astarti	36	40031	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind scratches the red dragon.	-	-
+1798705483	cmd	Astarti	36	40031	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind maims the red dragon!	-	-
+1798705486	cmd	Astarti	36	40031	dungeon.are	fighting	85	0	fight	time		It is 8 o'clock am, Day of Freedom, 4th the Month of the Spring. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 08:24:46 2026	-	+
+1798705487	cmd	Astarti	36	40031	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind devastates the red dragon!	-	-
+1798705490	level	Astarti	37	40031	dungeon.are	36	37	Necro	2	74053	5718	cast
+1798705490	coin	Astarti	37	40031	dungeon.are	+1	loot	autoloot	corpse of the red dragon	3325799397
+1798705490	coin	Astarti	37	40031	dungeon.are	+68	loot	cast	corpse of the red dragon	3325799465
+1798705490	cmd	Astarti	37	40031	dungeon.are	fighting	83	55	fight	cast	'dust devil'	Your shrieking wind maims the red dragon! // The red dragon is DEAD!! // You receive 100 experience points.	-	+
+1798705493	cmd	Astarti	37	40031	dungeon.are	standing	81	0	-	dungeon		The Burning Below, floor 2 of 4 at level 36 (1/27 cleared), 199 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798705493	cmd	Astarti	37	40031	dungeon.are	standing	81	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798705493	cmd	Astarti	37	40031	dungeon.are	standing	81	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         85%  cause serious       93%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798705494	cmd	Astarti	37	40034	dungeon.are	standing	81	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A scorched tunnel	-	+
+1798705494	cmd	Astarti	37	40034	dungeon.are	standing	71	0	-	east		The enslaved red dragon lunges into your path before you can get away! // The enslaved red dragon's flaming bite injures you.	-	-
+1798705495	cmd	Astarti	37	40034	dungeon.are	fighting	67	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798705495	cmd	Astarti	37	40034	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind wounds The enslaved red dragon.	-	-
