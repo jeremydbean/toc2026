@@ -2599,5 +2599,29 @@ test("death-loop protections: preserves original corpse, retreats when hurt, lea
   yes(not b.ap.running, "stops autopilot after 5 deaths in one run to prevent infinite death loop")
 end)
 
+test("looting own corpse uses wear upgrade and ignores naked Upgrade lines from backpack junk", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Char.Status", { name = "TestHero", level = 47, class = "mage" })
+  b.ap:gmcp("Dungeon.Map", { run = 14, floor = 2, floors = 4, rooms = {
+    { num = 40044, kind = "normal" } } })
+  b.ap.shrine_done = true
+  b.ap.corpse_room = 40044
+  b.room(40044, {})
+  b.take()
+  b.tick(2)
+  local s = b.take()
+  yes(has(s, "get all corpse") and has(s, "wear all") and has(s, "wear upgrade"),
+      "loots own corpse with wear all + wear upgrade")
+  -- Server emits Upgrade: lines for grey backpack junk while naked during get all corpse:
+  b.ap:line("You get a moth-eaten breastplate from the corpse of TestHero.")
+  b.ap:line("Upgrade: +1 AC over nothing.")
+  b.ap:line("You get a cracked stiletto from the corpse of TestHero.")
+  b.ap:line("Upgrade: +1 dam over nothing.")
+  s = b.take()
+  yes(not has(s, "wear 'moth-eaten breastplate'"), "does not overwrite good gear with grey junk from own corpse")
+  yes(not has(s, "wear 'cracked stiletto'"), "does not equip cracked junk weapon from own corpse")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
