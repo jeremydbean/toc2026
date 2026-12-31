@@ -34311,3 +34311,20 @@
 1798759910	cmd	Astarti	48	40231	dungeon.are	fighting	61	0	fight	cast	'cause light'	You lost your concentration.	-	-
 1798759913	cmd	Astarti	48	40231	dungeon.are	fighting	59	0	fight	time		It is 7 o'clock am, Day of the Moon, 7th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 23:31:53 2026	-	+
 1798759913	cmd	Astarti	48	40231	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell grazes a lacedon. [-6]	-	-
+1798759916	cmd	Astarti	48	40231	dungeon.are	fighting	57	0	fight	cast	'cause light'	Your spell hits a lacedon. [-9]	-	-
+1798759919	cmd	Astarti	48	40231	dungeon.are	fighting	57	0	fight	cast	'cause light'	Your spell scratches a lacedon. [-2]	-	-
+1798759922	cmd	Astarti	48	40231	dungeon.are	fighting	55	0	fight	cast	'cause light'	Your spell grazes a lacedon. [-5]	-	-
+1798759925	cmd	Astarti	48	40231	dungeon.are	fighting	53	0	fight	cast	'cause light'	Your spell scratches a lacedon. [-1]	-	-
+1798759928	cmd	Astarti	48	40231	dungeon.are	fighting	53	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere === OBLITERATES === a lacedon! [-139]	-	-
+1798759931	cmd	Astarti	48	40231	dungeon.are	fighting	53	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798759934	level	Astarti	49	40231	dungeon.are	48	49	Necro	2	98095	3177	cast
+1798759934	got	Astarti	49	40231	dungeon.are	39831	a Lucky girdle of Devota	armor	49	1499988	autoloot	corpse of a lacedon
+1798759934	coin	Astarti	49	40231	dungeon.are	+2	loot	autoloot	corpse of a lacedon	3377240736
+1798759934	coin	Astarti	49	40231	dungeon.are	+96	loot	cast	corpse of a lacedon	3377240832
+1798759934	cmd	Astarti	49	40231	dungeon.are	fighting	53	52	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-159]	-	+
+1798759937	cmd	Astarti	49	40231	dungeon.are	standing	52	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 48 (3/18 cleared), 167 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2764 experience, 161 quest points.	-	+
+1798759937	cmd	Astarti	49	40231	dungeon.are	standing	52	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798759938	cmd	Astarti	49	40231	dungeon.are	standing	52	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       97%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798759938	cmd	Astarti	49	40230	dungeon.are	standing	52	0	-	south		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798759938	cmd	Astarti	49	40223	dungeon.are	standing	52	0	-	south		A crooked stair landing //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798759939	cmd	Astarti	49	40222	dungeon.are	standing	52	0	-	east		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.  Old	-	+
