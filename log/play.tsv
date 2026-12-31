@@ -34538,3 +34538,31 @@
 1798760570	cmd	Astarti	49	40221	dungeon.are	standing	28	0	-	sleep		You go to sleep.	-	-
 1798761154	cmd	Astarti	49	40221	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798761155	cmd	Astarti	49	40221	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798761160	cmd	Astarti	49	40221	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798761160	cmd	Astarti	49	40235	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798761161	cmd	Astarti	49	40235	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1798761162	cmd	Astarti	49	40235	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1798761162	cmd	Astarti	49	40239	dungeon.are	standing	100	0	-	east		A sealed burial vault //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.  An	-	+
+1798761163	cmd	Astarti	49	40239	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798761163	cmd	Astarti	49	40239	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798761164	got	Astarti	49	40239	dungeon.are	39824	a Sound coif	armor	48	734688	get	an iron-bound chest
+1798761164	coin	Astarti	49	40239	dungeon.are	+2200000	loot	get	an iron-bound chest	3380901586
+1798761164	cmd	Astarti	49	40239	dungeon.are	standing	100	0	-	get	all chest	You get a Sound coif from an iron-bound chest. // Not an upgrade: -3% toughness over a Stout coif of Devota. // You get 220 gold coins from an iron-bound chest.	-	-
+1798761165	cmd	Astarti	49	40235	dungeon.are	standing	100	0	-	west		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798761166	cmd	Astarti	49	40237	dungeon.are	standing	100	0	-	south		A crooked stair landing //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1798761167	cmd	Astarti	49	40238	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798761168	cmd	Astarti	49	40238	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle grazes the lost soul. [-7]	-	+
+1798761171	cmd	Astarti	49	40238	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle scratches the lost soul. [-3]	-	+
+1798761174	skill	Astarti	49	40238	dungeon.are	shock sphere	77	78	success	cast
+1798761174	cmd	Astarti	49	40238	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-157]	-	+
+1798761175	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=5 secs=900
+1798761177	cmd	Astarti	49	40238	dungeon.are	fighting	100	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798761177	cmd	Astarti	49	40238	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798761177	coin	Astarti	49	40238	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3380901588
+1798761177	coin	Astarti	49	40238	dungeon.are	+90	loot	cast	corpse of the lost soul	3380901678
+1798761177	cmd	Astarti	49	40238	dungeon.are	fighting	100	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-159]	-	+
+1798761180	cmd	Astarti	49	40238	dungeon.are	fighting	97	0	fight	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 48 (10/19 cleared), 146 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3468 experience, 161 quest points.	-	+
+1798761181	cmd	Astarti	49	40238	dungeon.are	fighting	97	0	fight	kill	foe	You do the best you can!	-	-
+1798761181	cmd	Astarti	49	40238	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798761181	cmd	Astarti	49	40238	dungeon.are	fighting	97	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-7]	-	-
+1798761184	cmd	Astarti	49	40238	dungeon.are	fighting	97	0	fight	cast	'cause serious'	Your spell decimates A Death Knight! [-27]	-	-
