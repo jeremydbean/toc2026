@@ -57456,3 +57456,13 @@
 1798728707	area	Eclipse	70	39800	dungeon.are	valhalla.are	dungeon.are	56	goto
 1798728707	cmd	Eclipse	70	39800	dungeon.are	standing	100	0	-	goto	astarti	The Dungeon Warden's Hall // [Room: 39800]     [Sector: Inside]     [Flags: No_Mob Indoors Safe] //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798728719	cmd	Eclipse	70	39800	dungeon.are	standing	100	0	-	who		[70 Night   IMP   ] Eclipse is waiting to hear back on issues from you // [42 Human   Necro ] Astarti the Controller of Corpses // Players found: 2	-	-
+1798728733	cmd	Eclipse	70	39800	dungeon.are	standing	100	0	-	wizhelp		132 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
+1798728768	cmd	Eclipse	70	39800	dungeon.are	standing	100	0	-	restore		Room restored.	-	-
+1798728775	cmd	Astarti	42	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798728775	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
+1798728776	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798728776	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798728776	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	dungeon	return	You are not in a dungeon.	-	-
+1798728779	state	Astarti	42	39800	dungeon.are	lvl=42 hp=930/930 mana=3557/3557 mv=712/712 align=0 exp=84288 coin=3347486702 bank=0 qp=7998 prac=44 train=19 stash=2/50 remorts=2
+1798728779	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	score		| Name:      Astarti | Level:           42 | Class:     Necromancer | // | Played:   62 hours | Sex:           Male | Guild:           Necro | // | Age:      20 years | Race:         Human | Castle:           None |	-	+
+1798728779	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
