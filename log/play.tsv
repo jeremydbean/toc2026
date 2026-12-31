@@ -30594,3 +30594,24 @@
 1798743432	cmd	Astarti	45	4717	dresden_xmas.are	standing	40	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
 1798743433	cmd	Astarti	45	4717	dresden_xmas.are	standing	40	0	-	practice	infravision max	But there is no one here to teach you!	-	-
 1798743435	cmd	Astarti	45	4717	dresden_xmas.are	standing	40	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 49 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798743441	area	Astarti	45	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	46	walkto
+1798743450	area	Astarti	45	2438	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	9	walkto
+1798743455	area	Astarti	45	300	plains.are	dresden_xmas.are	plains.are	5	walkto
+1798743456	area	Astarti	45	61	connect.are	plains.are	connect.are	1	walkto
+1798743457	area	Astarti	45	7500	astral.are	connect.are	astral.are	1	walkto
+1798743461	cmd	Astarti	45	7505	astral.are	standing	40	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798743462	cmd	Astarti	45	7505	astral.are	standing	40	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798743462	area	Astarti	45	4207	dresden_xmas.are	astral.are	dresden_xmas.are	5	recall
+1798743462	cmd	Astarti	45	4207	dresden_xmas.are	standing	40	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798743466	cmd	Astarti	45	4202	dresden_xmas.are	standing	40	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798743467	cmd	Astarti	45	4201	dresden_xmas.are	standing	40	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798743468	cmd	Astarti	45	2427	dresden_xmas.are	standing	40	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798743469	cmd	Astarti	45	2404	dresden_xmas.are	standing	40	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798743471	cmd	Astarti	45	2401	dresden_xmas.are	standing	40	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798743472	cmd	Astarti	45	4649	dresden_xmas.are	standing	40	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798743473	area	Astarti	45	39800	dungeon.are	dresden_xmas.are	dungeon.are	11	east
+1798743473	cmd	Astarti	45	39800	dungeon.are	standing	40	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798743475	cmd	Astarti	45	39800	dungeon.are	standing	40	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 8254/5000 quest points (100%). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1798743476	cmd	Astarti	45	40000	dungeon.are	standing	40	9	-	dungeon	start	Found for you: a Lucky torc of Breas. // About the same as a Sound pendant. // Found for you: Rusted sabatons.	-	+
+1798743479	cmd	Astarti	45	40000	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798743479	cmd	Astarti	45	40000	dungeon.are	standing	100	0	-	look		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.  The	-	+
