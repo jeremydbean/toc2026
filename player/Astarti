@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798709454
+LogO 1798709533
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 207685
+Plyd 207764
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 207 459 38
-MeleeRatio 1086 455
+SkillDamage 193 460 38
+MeleeRatio 1059 456
 Scro 22
 Room 39800
 Dungeon 261 1798704210 20817 779 455
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  440 872 2223 3328 680 680
-NewGold 253
-NewPlat 3325
-NewCopp 2786
-NewSilv 83
+HMV  318 920 2128 3328 676 680
+NewGold 85
+NewPlat 3331
+NewCopp 47
+NewSilv 74
 BankCP 0
 IntTime 1798673374
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3318
+AchKills 3319
 AchQuests 0
 AchDeaths 13
 AchExplore 0
@@ -223,7 +223,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798709454
+LastOut  1798709533
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -235,7 +235,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7525
-Exp  76481
+Exp  76591
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -270,13 +270,13 @@ Trai 15
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -13
+Save  -12
 Alig  0
 Hit   13
 Dam   14
-ACs 22 22 22 22
+ACs 18 18 18 18
 Attr 13 13 13 13 13 9
-AMod 5 14 12 6 10 0
+AMod 4 14 12 6 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Protector of Corpses~
 Pnts 5080
@@ -356,12 +356,12 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'bless'  35   5   3  19          0          0
-AffD 'bless'  35   5   5  18          0          0
-AffD 'sanctuary'  38  55   0   0        128          0
-AffD 'haste'  37  55   4   2    2097152          0
-AffD 'shield'  36  41 -20  17          0          0
-AffD 'armor'  33  11 -20  17          0          0
+AffD 'bless'  35   4   3  19          0          0
+AffD 'bless'  35   4   5  18          0          0
+AffD 'sanctuary'  37  54   0   0        128          0
+AffD 'haste'  36  54   4   2    2097152          0
+AffD 'shield'  36  40 -20  17          0          0
+AffD 'armor'  33  10 -20  17          0          0
 End
 
 #O
@@ -495,7 +495,7 @@ Name embercrown draga helm epic~
 ShD  Embercrown of Draga~
 Desc Embercrown of Draga lies here.~
 ExtF 192
-Wear 6
+Wear -1
 Lev  6
 Cost 3672
 Cond 77
@@ -1956,45 +1956,6 @@ ExDe mirecrown circlet rare provenance~ Mirecrown, a circlet, item level 36.
 End
 
 #O
-Vnum 39833
-Nest 0
-Name grim ring magic~
-ShD  a Grim ring~
-Desc A Grim ring lies here.~
-ExtF 64
-Wear -1
-Lev  36
-Cost 1102032
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 36 -1 1 19 0 0
-ExDe grim ring magic provenance~ a Grim ring, item level 36.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of The Burning Below (run 261), 2026-12-31; serial 1798703335000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain jerkin common~
-ShD  a Plain jerkin~
-Desc A Plain jerkin lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe plain jerkin common provenance~ a Plain jerkin, item level 36.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Burning Below (run 261), 2026-12-31; serial 1798705164000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2032,89 +1993,13 @@ ExDe doommantle cape rare provenance~ Doommantle, a cape, item level 37.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name plain legguards common~
-ShD  Plain legguards~
-Desc Plain legguards lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain legguards common provenance~ Plain legguards, item level 37.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of The Burning Below (run 261), 2026-12-31; serial 1798707462000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name superior band magic~
-ShD  a Superior band~
-Desc A Superior band lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe superior band magic provenance~ a Superior band, item level 37.
-Quality: magic; made for a mage.
-Found by Astarti on floor 2 of The Burning Below (run 261), 2026-12-31; serial 1798708749000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name arcane torc branani magic~
-ShD  an Arcane torc of Branani~
-Desc An Arcane torc of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 -2 24 0 0
-Affect -1 37 -1 13 12 0 0
-ExDe arcane torc branani magic provenance~ an Arcane torc of Branani, item level 37.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of The Burning Below (run 261), 2026-12-31; serial 1798708788000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy amulet common~
-ShD  a Sturdy amulet~
-Desc A Sturdy amulet lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 38.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of The Burning Below (run 261), 2026-12-31; serial 1798708953000.
-~
-End
-
-#O
 Vnum 39824
 Nest 0
 Name stout circlet oak magic~
 ShD  a Stout circlet of the Oak~
 Desc A Stout circlet of the Oak lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  38
 Cost 1163256
 Cond 100
