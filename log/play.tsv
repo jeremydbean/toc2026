@@ -46270,3 +46270,19 @@
 1798680520	achieved	Astarti	30	40108	dungeon.are	ten-deaths	15	1160	(aggr)
 1798680520	area	Astarti	30	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	9607	death
 1798680524	cmd	Astarti	30	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798680525	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798680526	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798680528	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798680529	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798680532	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798680532	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798680535	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798680535	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798680538	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798680538	area	Astarti	30	40090	dungeon.are	dresden_xmas.are	dungeon.are	18	dungeon
+1798680538	cmd	Astarti	30	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity	-	+
+1798680543	cmd	Astarti	30	40091	dungeon.are	standing	0	0	-	west		A Healing Room //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1798680545	got	Astarti	30	40091	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798680545	cmd	Astarti	30	40091	dungeon.are	standing	0	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798680545	got	Astarti	30	40091	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798680545	cmd	Astarti	30	40091	dungeon.are	standing	0	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
