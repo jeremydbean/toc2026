@@ -46570,3 +46570,19 @@
 1798681045	cmd	Astarti	30	40091	dungeon.are	standing	47	0	-	south		A Healing Room //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
 1798681046	cmd	Astarti	30	40091	dungeon.are	standing	47	0	-	sleep		You go to sleep.	-	-
 1798681171	cmd	Astarti	30	40091	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798681173	cmd	Astarti	30	40091	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798681175	cmd	Astarti	30	40092	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798681176	cmd	Astarti	30	40093	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1798681178	cmd	Astarti	30	40094	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798681179	cmd	Astarti	30	40095	dungeon.are	standing	100	0	-	west		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798681181	cmd	Astarti	30	40096	dungeon.are	standing	100	0	-	north		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.  The stones here crumble	-	+
+1798681182	cmd	Astarti	30	40097	dungeon.are	standing	98	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. // A shard of drifting rock	-	+
+1798681184	cmd	Astarti	30	40106	dungeon.are	standing	97	0	-	west		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798681185	cmd	Astarti	30	40106	dungeon.are	standing	97	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798681186	cmd	Astarti	30	40106	dungeon.are	standing	97	0	-	kill	foe	A tortured soul parries your attack. // Your stab misses a tortured soul.	-	-
+1798681188	cmd	Astarti	30	40106	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a tortured soul!	-	-
+1798681191	cmd	Astarti	30	40106	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind injures a tortured soul.	-	-
+1798681194	cmd	Astarti	30	40106	dungeon.are	fighting	88	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798681197	cmd	Astarti	30	40106	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind MANGLES a tortured soul!	-	-
+1798681200	cmd	Astarti	30	40106	dungeon.are	fighting	81	0	fight	cast	'dust devil'	Your shrieking wind scratches a tortured soul.	-	-
+1798681203	cmd	Astarti	30	40106	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind injures a tortured soul.	-	-
