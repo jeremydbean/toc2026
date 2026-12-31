@@ -54131,3 +54131,14 @@
 1798710297	cmd	Astarti	38	40073	dungeon.are	fighting	84	0	fight	cast	'vampiric touch'		-	-
 1798710300	cmd	Astarti	38	40073	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch a hellhound and devour his life force. // Your touch hits a hellhound.	-	-
 1798710303	cmd	Astarti	38	40073	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'	You touch a hellhound and devour his life force. // Your touch injures a hellhound.	-	-
+1798710306	cmd	Astarti	38	40073	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'		-	-
+1798710310	cmd	Astarti	38	40073	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'		-	-
+1798710313	coin	Astarti	38	40073	dungeon.are	+1	loot	autoloot	corpse of a hellhound	3331857900
+1798710313	coin	Astarti	38	40073	dungeon.are	+76	loot	cast	corpse of a hellhound	3331857976
+1798710313	cmd	Astarti	38	40073	dungeon.are	fighting	75	1	fight	cast	'vampiric touch'	You touch a hellhound and devour his life force. // Your touch wounds a hellhound. // A hellhound is DEAD!!	-	+
+1798710316	cmd	Astarti	38	40073	dungeon.are	standing	75	0	-	dungeon		The Burning Below, floor 3 of 4 at level 38 (11/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5276 experience, 264 quest points.	-	+
+1798710316	cmd	Astarti	38	40073	dungeon.are	standing	75	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798710316	cmd	Astarti	38	40074	dungeon.are	standing	75	0	-	south		A ruined forge //   The stink of sulphur hangs heavy here.  The stone underfoot is warm, and // in places hot to the touch.	-	+
+1798710317	cmd	Astarti	38	40074	dungeon.are	standing	75	0	-	cast	'chill touch' foe	Your chilling touch hits the Great Red Dragon.	-	-
+1798710320	cmd	Astarti	38	40074	dungeon.are	fighting	74	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch grazes the Great Red Dragon.	-	-
+1798710323	cmd	Astarti	38	40074	dungeon.are	fighting	74	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch decimates the Great Red Dragon!	-	-
