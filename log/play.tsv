@@ -32711,3 +32711,21 @@
 1798752150	cmd	Astarti	47	40055	dungeon.are	fighting	89	0	fight	time		It is 7 o'clock pm, Day of the Bull, 1st the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 21:22:30 2026	-	+
 1798752150	cmd	Astarti	47	40055	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'		-	-
 1798752153	cmd	Astarti	47	40055	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'		-	-
+1798752156	cmd	Astarti	47	40055	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'	You touch an Efreet and devour his life force. // Your touch decimates an Efreet!	-	-
+1798752159	cmd	Astarti	47	40055	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'		-	-
+1798752162	cmd	Astarti	47	40055	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'		-	-
+1798752165	coin	Astarti	47	40055	dungeon.are	+2	loot	autoloot	corpse of an Efreet	3366411520
+1798752165	coin	Astarti	47	40055	dungeon.are	+88	loot	cast	corpse of an Efreet	3366411608
+1798752165	cmd	Astarti	47	40055	dungeon.are	fighting	88	1	fight	cast	'vampiric touch'	You touch an Efreet and devour his life force. // Your touch mauls an Efreet. // An Efreet is DEAD!!	-	+
+1798752168	cmd	Astarti	47	40055	dungeon.are	standing	88	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (17/22 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3643 experience, 128 quest points.	-	+
+1798752169	cmd	Astarti	47	40055	dungeon.are	standing	88	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798752169	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	south		A ruined forge //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798752170	cmd	Astarti	47	40034	dungeon.are	standing	88	0	-	east		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.	-	+
+1798752171	cmd	Astarti	47	40035	dungeon.are	standing	88	0	-	north		A furnace-hot vault //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1798752173	cmd	Astarti	47	40041	dungeon.are	standing	88	0	-	east		A cooling lava tube //   Every so often the floor trembles, and dust sifts down.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798752174	cmd	Astarti	47	40041	dungeon.are	standing	88	0	-	kill	foe	Your stab misses The flaming beast from hell. // The flaming beast from hell dodges your attack.	-	-
+1798752175	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=9 secs=900
+1798752177	cmd	Astarti	47	40041	dungeon.are	fighting	88	0	fight	cast	'chill touch'	The flaming beast from hell turns blue and shivers. // Your chilling touch hits The flaming beast from hell.	-	-
+1798752179	cmd	Astarti	47	40041	dungeon.are	fighting	86	0	fight	cast	'chill touch'	Your chilling touch hits The flaming beast from hell.	-	-
+1798752182	cmd	Astarti	47	40041	dungeon.are	fighting	86	0	fight	cast	'chill touch'	Your chilling touch injures The flaming beast from hell.	-	-
+1798752185	cmd	Astarti	47	40041	dungeon.are	fighting	86	0	fight	cast	'chill touch'	The flaming beast from hell turns blue and shivers. // Your chilling touch hits The flaming beast from hell.	-	-
