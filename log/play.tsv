@@ -31802,3 +31802,5 @@
 1798748059	cmd	Astarti	46	40004	dungeon.are	standing	52	0	-	west		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
 1798748060	cmd	Astarti	46	40003	dungeon.are	standing	52	0	-	west		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.  This is a healing	-	+
 1798748061	cmd	Astarti	46	40003	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
+1798748180	cmd	Astarti	46	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798748181	cmd	Astarti	46	40003	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
