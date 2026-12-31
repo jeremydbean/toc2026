@@ -52309,3 +52309,13 @@
 1798702859	cmd	Astarti	36	40114	dungeon.are	standing	100	0	-	east		The bandit lord's hall //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  A throne	-	+
 1798702860	cmd	Astarti	36	40114	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch mauls Ironjaw Brask the Ransom-Taker.	-	-
 1798702863	cmd	Astarti	36	40114	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch grazes Ironjaw Brask the Ransom-Taker.	-	-
+1798702867	cmd	Astarti	36	40114	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind hits Ironjaw Brask the Ransom-Taker.	-	-
+1798702870	cmd	Astarti	36	40114	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Ironjaw Brask the Ransom-Taker!	-	-
+1798702873	cmd	Astarti	36	40114	dungeon.are	fighting	77	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS Ironjaw Brask the Ransom-Taker!	-	-
+1798702876	cmd	Astarti	36	40114	dungeon.are	fighting	75	0	fight	cast	'dust devil'	Your shrieking wind mauls Ironjaw Brask the Ransom-Taker.	-	-
+1798702878	item	Astarti	36	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798702878	item	Astarti	36	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798702878	item	Astarti	36	40114	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798702881	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'mirecrown circlet'	A) Mirecrown, a circlet -- Rare, item level 36 (+1 hidden) // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798702881	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'plain bracer'	A) a Plain bracer -- Common, item level 35 // B) Ironcuff, a bracer -- Rare, item level 16 (worn) //                        A            B	-	+
+1798702883	cmd	Astarti	36	39800	dungeon.are	standing	76	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 35 // B) Hollowguard vambraces -- Rare, item level 28 (worn) //                        A            B	-	+
