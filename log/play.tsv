@@ -47133,3 +47133,29 @@
 1798682283	cmd	Astarti	30	40160	dungeon.are	standing	87	28	-	dungeon	start	Found for you: a Rusted band. // About the same as a Superior ring. // Found for you: a band of Elestair.	-	+
 1798682283	cmd	Astarti	30	40160	dungeon.are	standing	87	0	-	remove	'superior ring'	You stop using a Superior ring.	-	-
 1798682284	cmd	Astarti	30	40160	dungeon.are	standing	87	0	-	wear	'band elestair'	You do not have that item.	-	-
+1798682286	cmd	Astarti	30	40160	dungeon.are	standing	87	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798682286	cmd	Astarti	30	40160	dungeon.are	standing	87	0	-	look		The foot of the stair //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.  The	-	+
+1798682288	cmd	Astarti	30	40160	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1798682290	cmd	Astarti	30	40161	dungeon.are	standing	87	0	-	north		A forgotten shrine //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.  A	-	+
+1798682292	cmd	Astarti	30	40161	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798682293	cmd	Astarti	30	40161	dungeon.are	standing	87	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798682293	cmd	Astarti	30	40161	dungeon.are	standing	87	0	-	kill	foe	Your stab misses the Skeleton Warrior. // Your stab hits the Skeleton Warrior. // Your stab misses the Skeleton Warrior.	-	-
+1798682296	cmd	Astarti	30	40161	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind hits the Skeleton Warrior.	-	-
+1798682299	cmd	Astarti	30	40161	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind grazes the Skeleton Warrior.	-	-
+1798682302	cmd	Astarti	30	40161	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind injures the Skeleton Warrior.	-	-
+1798682304	cmd	Astarti	30	40161	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind mauls the Skeleton Warrior.	-	-
+1798682307	cmd	Astarti	30	40161	dungeon.are	fighting	85	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798682311	cmd	Astarti	30	40161	dungeon.are	fighting	85	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798682314	cmd	Astarti	30	40161	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the Skeleton Warrior!	-	-
+1798682317	cmd	Astarti	30	40161	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES the Skeleton Warrior!	-	-
+1798682320	got	Astarti	30	40161	dungeon.are	39832	a Cracked bracer	armor	30	459180	autoloot	corpse of the Skeleton Warrior
+1798682320	coin	Astarti	30	40161	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	3299324230
+1798682320	coin	Astarti	30	40161	dungeon.are	+54	loot	cast	corpse of the Skeleton Warrior	3299324284
+1798682320	cmd	Astarti	30	40161	dungeon.are	fighting	83	2	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the Skeleton Warrior! // The Skeleton Warrior is DEAD!! // You receive 100 experience points.	-	+
+1798682323	cmd	Astarti	30	40161	dungeon.are	standing	83	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 30 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798682323	cmd	Astarti	30	40162	dungeon.are	standing	83	0	-	east		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798682323	cmd	Astarti	30	40162	dungeon.are	standing	83	0	-	kill	foe	The Skeleton Warrior parries your attack. // The Skeleton Warrior parries your attack. // The Skeleton Warrior dodges your attack.	-	-
+1798682326	cmd	Astarti	30	40162	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your shrieking wind wounds the Skeleton Warrior.	-	-
+1798682329	cmd	Astarti	30	40162	dungeon.are	fighting	81	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798682332	cmd	Astarti	30	40162	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind devastates the Skeleton Warrior!	-	-
+1798682335	cmd	Astarti	30	40162	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the Skeleton Warrior!	-	-
