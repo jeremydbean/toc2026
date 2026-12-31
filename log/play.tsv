@@ -54302,3 +54302,14 @@
 1798710987	cmd	Astarti	38	40077	dungeon.are	standing	64	0	-	dungeon		The Burning Below, floor 3 of 4 at level 38 (15/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.9 levels (cap 0), 5742 experience, 264 quest points.	-	+
 1798710988	cmd	Astarti	38	40077	dungeon.are	standing	64	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798710990	cmd	Astarti	38	40078	dungeon.are	standing	64	0	-	east		A smoking corridor //   The stink of sulphur hangs heavy here.  The air shimmers with heat, and // every breath burns.  Vents in the floor hiss with scalding steam; tread	-	+
+1798710991	got	Astarti	38	40078	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798710991	cmd	Astarti	38	40078	dungeon.are	standing	64	0	-	get	key	You get a tarnished vault key.	-	-
+1798710992	cmd	Astarti	38	40079	dungeon.are	standing	64	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A hall of fused stone pillars	-	+
+1798710994	cmd	Astarti	38	40079	dungeon.are	standing	64	0	-	kill	foe	Your stab misses a hellhound. // Your stab injures a hellhound. // Your stab decimates a hellhound!	-	-
+1798710997	cmd	Astarti	38	40079	dungeon.are	fighting	64	0	fight	cast	'chill touch'	Your chilling touch wounds a hellhound.	-	-
+1798710999	cmd	Astarti	38	40079	dungeon.are	fighting	64	0	fight	cast	'chill touch'	A hellhound turns blue and shivers. // Your chilling touch wounds a hellhound.	-	-
+1798711002	cmd	Astarti	38	40079	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Your chilling touch hits a hellhound.	-	-
+1798711005	cmd	Astarti	38	40079	dungeon.are	fighting	62	0	fight	cast	'chill touch'	A hellhound turns blue and shivers. // Your chilling touch scratches a hellhound.	-	-
+1798711008	cmd	Astarti	38	40079	dungeon.are	fighting	60	0	fight	cast	'chill touch'	A hellhound turns blue and shivers. // Your chilling touch hits a hellhound.	-	-
+1798711012	cmd	Astarti	38	40079	dungeon.are	fighting	58	0	fight	cast	'chill touch'	Your chilling touch hits a hellhound.	-	-
+1798711015	cmd	Astarti	38	40079	dungeon.are	fighting	56	0	fight	cast	'chill touch'	A hellhound turns blue and shivers. // Your chilling touch hits a hellhound.	-	-
