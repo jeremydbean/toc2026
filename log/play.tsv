@@ -58243,3 +58243,20 @@
 1798731921	cmd	Astarti	42	40018	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798732166	cmd	Astarti	42	40018	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798732167	cmd	Astarti	42	40001	dungeon.are	standing	100	0	-	south		A forgotten shrine //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.  A	-	+
+1798732168	cmd	Astarti	42	40001	dungeon.are	standing	100	0	-	dungeon	shrine	The shrine is dark: its blessing is spent.	-	-
+1798732170	cmd	Astarti	42	40002	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798732171	cmd	Astarti	42	40003	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798732172	cmd	Astarti	42	40004	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798732173	cmd	Astarti	42	40005	dungeon.are	standing	100	0	-	north		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1798732175	cmd	Astarti	42	40006	dungeon.are	standing	99	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. // A drinking den	-	+
+1798732176	cmd	Astarti	42	40006	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798732176	cmd	Astarti	42	40006	dungeon.are	standing	98	0	-	kill	foe	Your punch misses The sailor. // The sailor dodges your attack. // Your punch misses The sailor.	-	-
+1798732179	cmd	Astarti	42	40006	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind wounds The sailor.	-	-
+1798732182	cmd	Astarti	42	40006	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES The sailor!	-	-
+1798732184	cmd	Astarti	42	40006	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sailor!	-	-
+1798732187	cmd	Astarti	42	40006	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind injures The sailor.	-	-
+1798732190	cmd	Astarti	42	40006	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The sailor!	-	-
+1798732194	cmd	Astarti	42	40006	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind MANGLES The sailor!	-	-
+1798732197	cmd	Astarti	42	40006	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES The sailor!	-	-
+1798732200	cmd	Astarti	42	40006	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES The sailor!	-	-
+1798732203	cmd	Astarti	42	40006	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind MANGLES The sailor!	-	-
