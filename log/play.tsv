@@ -57449,3 +57449,10 @@
 1798728307	cmd	Astarti	42	40092	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
 1798728541	item	Astarti	42	40092	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=32 cond=100 inside=0	obj_update
 1798728651	area	Eclipse	70	9988	valhalla.are	-	valhalla.are	-1	login
+1798728654	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	who		[70 Night   IMP   ] Eclipse is waiting to hear back on issues from you // [42 Human   Necro ] Astarti the Controller of Corpses // Players found: 2	-	-
+1798728673	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	socket		Only a jeweler sets stones: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
+1798728682	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	wizhelp		132 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
+1798728701	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	who		[70 Night   IMP   ] Eclipse is waiting to hear back on issues from you // [42 Human   Necro ] Astarti the Controller of Corpses // Players found: 2	-	-
+1798728707	area	Eclipse	70	39800	dungeon.are	valhalla.are	dungeon.are	56	goto
+1798728707	cmd	Eclipse	70	39800	dungeon.are	standing	100	0	-	goto	astarti	The Dungeon Warden's Hall // [Room: 39800]     [Sector: Inside]     [Flags: No_Mob Indoors Safe] //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798728719	cmd	Eclipse	70	39800	dungeon.are	standing	100	0	-	who		[70 Night   IMP   ] Eclipse is waiting to hear back on issues from you // [42 Human   Necro ] Astarti the Controller of Corpses // Players found: 2	-	-
