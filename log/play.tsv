@@ -50476,3 +50476,29 @@
 1798692987	cmd	Ravagger	23	5378	mirror.are	standing	89	0	-	north		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
 1798692990	cmd	Astarti	34	40050	dungeon.are	fighting	58	0	fight	time		It is 4 o'clock pm, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 04:56:30 2026	-	+
 1798692990	cmd	Astarti	34	40050	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind wounds Faust the Cold.	-	-
+1798692993	cmd	Astarti	34	40050	dungeon.are	fighting	56	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** Faust the Cold!	-	-
+1798692995	cmd	Ravagger	23	5375	mirror.are	standing	89	0	-	up		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
+1798692996	cmd	Astarti	34	40050	dungeon.are	fighting	54	0	fight	cast	'dust devil'	Your shrieking wind devastates Faust the Cold!	-	-
+1798692999	cmd	Ravagger	23	5378	mirror.are	standing	89	0	-	east		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
+1798693000	cmd	Astarti	34	40050	dungeon.are	fighting	50	0	fight	cast	'dust devil'	Your shrieking wind hits Faust the Cold.	-	-
+1798693001	area	Ravagger	23	8903	grove.are	mirror.are	grove.are	14	east
+1798693001	cmd	Ravagger	23	8903	grove.are	standing	89	0	-	east		A clearing in the woods //   You are standing in a clearing in the light woods. Somehow, this place // seems powerfully DIFFERENT from the rest of the forest, as if something is	-	+
+1798693003	skill	Astarti	34	40050	dungeon.are	dust devil	92	95	mistake	cast
+1798693003	cmd	Astarti	34	40050	dungeon.are	fighting	50	0	fight	cast	'dust devil'	You lost your concentration. // You learn from your mistakes, and your dust devil skill improves.	-	-
+1798693003	cmd	Ravagger	23	8902	grove.are	standing	89	0	-	west		The holy grove //   You are standing amidst the ancient oaks and poplars in the holy grove. You // feel unusually happy here, as if great burdens have been lifted from Your	-	+
+1798693004	cmd	Ravagger	23	8901	grove.are	standing	89	0	-	west		The holy grove //   You are standing amidst the ancient oaks and poplars in the holy grove. You // can feel a strange sensation of contentedness and relief seeping through You,	-	+
+1798693006	cmd	Astarti	34	40050	dungeon.are	fighting	48	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** Faust the Cold!	-	-
+1798693009	got	Astarti	34	40050	dungeon.are	39820	a Moth-eaten stiletto	weapon	34	520404	autoloot	corpse of Faust the Cold
+1798693009	coin	Astarti	34	40050	dungeon.are	+1	loot	autoloot	corpse of Faust the Cold	3313330611
+1798693009	coin	Astarti	34	40050	dungeon.are	+66	loot	cast	corpse of Faust the Cold	3313330677
+1798693009	cmd	Astarti	34	40050	dungeon.are	fighting	45	2	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS Faust the Cold! // Faust the Cold is DEAD!! // You receive 210 experience points.	-	+
+1798693010	cmd	Ravagger	23	8901	grove.are	standing	89	0	-	consider	hie	The Hierophant is a little below your level. // The Hierophant has about as many hit points as you. // Blow for blow, you would need about 28 rounds to bring The Hierophant down; she would need about 17 rounds for you.	-	+
+1798693012	cmd	Astarti	34	40050	dungeon.are	standing	45	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (18/18 cleared), 165 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go DOW	-	+
+1798693012	cmd	Astarti	34	40049	dungeon.are	standing	45	0	-	north		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1798693014	cmd	Astarti	34	40051	dungeon.are	standing	45	0	-	east		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798693015	cmd	Astarti	34	40033	dungeon.are	standing	45	0	-	east		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798693017	cmd	Astarti	34	40041	dungeon.are	standing	45	0	-	east		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798693018	cmd	Astarti	34	40031	dungeon.are	standing	45	0	-	north		A Healing Room //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798693020	cmd	Astarti	34	40031	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
+1798693020	cmd	Ravagger	23	8901	grove.are	standing	89	0	-	look		The holy grove //   You are standing amidst the ancient oaks and poplars in the holy grove. You // can feel a strange sensation of contentedness and relief seeping through You,	-	+
+1798693023	cmd	Ravagger	23	8902	grove.are	standing	89	0	-	east		The holy grove //   You are standing amidst the ancient oaks and poplars in the holy grove. You // feel unusually happy here, as if great burdens have been lifted from Your	-	+
