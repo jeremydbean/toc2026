@@ -49198,3 +49198,12 @@
 1798689665	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=6 secs=900
 1798689709	cmd	Astarti	32	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798689710	cmd	Astarti	32	40002	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798689712	cmd	Astarti	32	40005	dungeon.are	standing	100	0	-	north		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1798689713	cmd	Astarti	32	40006	dungeon.are	standing	100	0	-	north		A narrow smugglers' passage //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798689715	cmd	Astarti	32	40007	dungeon.are	standing	100	0	-	east		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1798689716	cmd	Astarti	32	40008	dungeon.are	standing	100	0	-	south		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798689717	cmd	Astarti	32	40009	dungeon.are	standing	100	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798689719	cmd	Astarti	32	40018	dungeon.are	standing	100	0	-	south		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1798689720	cmd	Astarti	32	40018	dungeon.are	standing	100	0	-	kill	foe	Your stab grazes The drunk pirate. // The drunk pirate parries your attack. // The drunk pirate parries your attack.	-	-
+1798689723	cmd	Astarti	32	40018	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798689724	cmd	Astarti	32	40018	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The drunk pirate and devour his life force. // Your touch scratches The drunk pirate.	-	-
