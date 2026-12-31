@@ -33376,3 +33376,8 @@
 1798755457	area	Astarti	47	300	plains.are	dresden_xmas.are	plains.are	6	walkto
 1798755458	area	Astarti	47	61	connect.are	plains.are	connect.are	1	walkto
 1798755459	area	Astarti	47	7500	astral.are	connect.are	astral.are	1	walkto
+1798755473	spotted	Astarti	47	7599	astral.are	1255	component	84	a vial of froghemoth saliva	31138	1	scatter	arrive
+1798755475	area	Astarti	47	4207	dresden_xmas.are	astral.are	dresden_xmas.are	16	recall
+1798755475	passed	Astarti	47	4207	dresden_xmas.are	1255	component	84	a vial of froghemoth saliva	31140	2	1	scatter	7599	left
+1798755475	cmd	Astarti	47	4207	dresden_xmas.are	standing	98	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798755479	cmd	Astarti	47	4202	dresden_xmas.are	standing	98	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
