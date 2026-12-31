@@ -48086,3 +48086,18 @@
 1798686019	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
 1798686020	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
 1798686020	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798686023	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798686023	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798686026	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798686026	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798686029	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798686029	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798686032	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798686032	area	Astarti	32	40190	dungeon.are	dresden_xmas.are	dungeon.are	17	dungeon
+1798686032	cmd	Astarti	32	40190	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the stair //   Water drips from the ceiling and pools between the flagstones.  Bones are	-	+
+1798686037	cmd	Astarti	32	40191	dungeon.are	standing	0	0	-	east		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
+1798686039	got	Astarti	32	40191	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798686039	cmd	Astarti	32	40191	dungeon.are	standing	0	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798686039	got	Astarti	32	40191	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798686039	cmd	Astarti	32	40191	dungeon.are	standing	0	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798686040	cmd	Astarti	32	40191	dungeon.are	standing	0	0	-	sleep		You go to sleep.	-	-
