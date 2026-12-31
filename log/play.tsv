@@ -59654,3 +59654,24 @@
 1798739788	cmd	Astarti	44	40062	dungeon.are	standing	14	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798739789	cmd	Astarti	44	40062	dungeon.are	standing	14	0	-	sleep		You go to sleep.	-	-
 1798739995	cmd	Astarti	44	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798739996	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798740001	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798740001	cmd	Astarti	44	40063	dungeon.are	standing	100	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798740003	cmd	Astarti	44	40064	dungeon.are	standing	100	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798740004	cmd	Astarti	44	40065	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A kennel of iron cages	-	+
+1798740005	cmd	Astarti	44	40065	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798740005	cmd	Astarti	44	40065	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798740006	cmd	Astarti	44	40065	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind maims The pirate!	-	-
+1798740009	cmd	Astarti	44	40065	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind maims The pirate!	-	-
+1798740012	cmd	Astarti	44	40065	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind injures The pirate.	-	-
+1798740015	cmd	Astarti	44	40065	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The pirate!	-	-
+1798740018	cmd	Astarti	44	40065	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The pirate!	-	-
+1798740021	cmd	Astarti	44	40065	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind scratches The pirate.	-	-
+1798740025	cmd	Astarti	44	40065	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind wounds The pirate.	-	-
+1798740028	cmd	Astarti	44	40065	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind maims The pirate!	-	-
+1798740031	cmd	Astarti	44	40065	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind grazes The pirate.	-	-
+1798740034	cmd	Astarti	44	40065	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind mauls The pirate.	-	-
+1798740037	cmd	Astarti	44	40065	dungeon.are	fighting	86	0	fight	time		It is 9 o'clock am, Day of the Moon, 28th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 18:00:37 2026	-	+
+1798740037	cmd	Astarti	44	40065	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The pirate!	-	-
+1798740040	cmd	Astarti	44	40065	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES The pirate!	-	-
+1798740043	cmd	Astarti	44	40065	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind scratches The pirate.	-	-
