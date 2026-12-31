@@ -48107,3 +48107,31 @@
 1798686236	cmd	Astarti	32	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798686237	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
 1798686243	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798686247	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798686247	cmd	Astarti	32	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798686249	cmd	Astarti	32	40193	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798686250	cmd	Astarti	32	40194	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798686252	cmd	Astarti	32	40195	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798686253	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798686254	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	kill	foe	A tortured soul dodges your attack. // A tortured soul dodges your attack.	-	-
+1798686257	cmd	Astarti	32	40196	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798686257	cmd	Astarti	32	40196	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** a tortured soul!	-	-
+1798686261	cmd	Astarti	32	40196	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind devastates a tortured soul!	-	-
+1798686264	cmd	Astarti	32	40196	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind scratches a tortured soul.	-	-
+1798686267	cmd	Astarti	32	40196	dungeon.are	fighting	75	0	fight	cast	'dust devil'	Your shrieking wind wounds a tortured soul.	-	-
+1798686270	coin	Astarti	32	40196	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	3299325785
+1798686270	coin	Astarti	32	40196	dungeon.are	+60	loot	cast	corpse of a tortured soul	3299325845
+1798686270	cmd	Astarti	32	40196	dungeon.are	fighting	65	1	fight	cast	'dust devil'	Your shrieking wind decimates a tortured soul! // A tortured soul is DEAD!! // You receive 100 experience points.	-	+
+1798686273	cmd	Astarti	32	40196	dungeon.are	fighting	60	0	fight	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (10/18 cleared), 174 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798686273	cmd	Astarti	32	40196	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind mauls a Lost Soul.	-	-
+1798686276	cmd	Astarti	32	40196	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a Lost Soul!	-	-
+1798686279	cmd	Astarti	32	40196	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind injures a Lost Soul.	-	-
+1798686281	cmd	Astarti	32	40196	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a Lost Soul!	-	-
+1798686284	cmd	Astarti	32	40196	dungeon.are	fighting	55	0	fight	cast	'dust devil'	Your shrieking wind hits a Lost Soul.	-	-
+1798686287	cmd	Astarti	32	40196	dungeon.are	fighting	50	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS a Lost Soul!	-	-
+1798686290	cmd	Astarti	32	40196	dungeon.are	fighting	44	0	fight	cast	'dust devil'	Your shrieking wind maims a Lost Soul!	-	-
+1798686293	cmd	Astarti	32	40196	dungeon.are	fighting	40	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798686296	cmd	Astarti	32	40196	dungeon.are	fighting	40	0	fight	cast	'dust devil'	Your shrieking wind decimates a Lost Soul!	-	-
+1798686299	cmd	Astarti	32	40196	dungeon.are	fighting	41	0	fight	cast	'dust devil'	Your shrieking wind scratches a Lost Soul.	-	-
+1798686302	cmd	Astarti	32	40196	dungeon.are	fighting	41	0	fight	time		It is 11 o'clock pm, Day of Freedom, 25th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 03:05:02 2026	-	+
+1798686303	cmd	Astarti	32	40196	dungeon.are	fighting	41	0	fight	cast	'dust devil'	Your shrieking wind wounds a Lost Soul.	-	-
