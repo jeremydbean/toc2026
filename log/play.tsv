@@ -50383,3 +50383,12 @@
 1798692831	cmd	Ravagger	23	8914	grove.are	standing	74	0	-	look		The red room //   You are in the red room, one of the guest rooms in Dragon's mansion. The // walls are wallpapered a deep warm red, and dark mahogany panelling nicely com-	-	+
 1798692836	cmd	Ravagger	23	8914	grove.are	standing	74	0	-	open	clo	Ok.	-	-
 1798692841	cmd	Ravagger	23	8914	grove.are	standing	74	0	-	get	all clo	I see nothing in the clo.	-	-
+1798692846	cmd	Ravagger	23	8914	grove.are	standing	74	0	-	look	in closet	A closet contains: //      Nothing.	-	-
+1798692848	cmd	Ravagger	23	8914	grove.are	standing	74	0	-	inventory		You are carrying: // ( 4) a potion of true sight // (14) a big pot pie	-	+
+1798692850	cmd	Ravagger	23	8914	grove.are	standing	74	0	-	look		The red room //   You are in the red room, one of the guest rooms in Dragon's mansion. The // walls are wallpapered a deep warm red, and dark mahogany panelling nicely com-	-	+
+1798692852	cmd	Ravagger	23	8913	grove.are	standing	74	0	-	west		The hallway //   You are standing in the south end of the hallway. There are doors in the // elegant oak-panelled walls to the south, east and west. Many different	-	+
+1798692854	cmd	Ravagger	23	8913	grove.are	standing	74	0	-	open	s	Ok.	-	-
+1798692854	cmd	Ravagger	23	8915	grove.are	standing	74	0	-	south		The kitchen //   You are standing in the middle of Dragon's kitchen. Contrary to popular // belief, He *doesn't* eat virgins, which is amply demonstrated by the large	-	+
+1798692864	cmd	Ravagger	23	8915	grove.are	standing	74	0	-	read	paper	It looks old and worn, but You can still make out a faint lettering on it,  // written in a strange, alien hand: // o    WARNING! WARNING! WARNING! WARNING! WARNING! WARNING! WARNING!   o	-	+
+1798692880	cmd	Astarti	34	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798692881	cmd	Astarti	34	40031	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
