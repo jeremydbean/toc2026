@@ -57579,3 +57579,20 @@
 1798728926	cmd	Astarti	42	40000	dungeon.are	standing	100	0	-	look		The foot of the hidden stair //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.  The	-	+
 1798728926	area	Eclipse	70	9988	valhalla.are	dungeon.are	valhalla.are	6	goto
 1798728926	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	goto	9988	Eclipse's Seat of Power. // [Room: 9988]     [Sector: Inside]     [Flags: Indoors Imp_Only] //   Before you is the largest skull you've ever seen.  It appears to be	-	+
+1798728928	cmd	Astarti	42	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798728929	cmd	Astarti	42	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798728931	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	socket		Only a jeweler sets stones: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
+1798728934	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	wizhelp		132 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
+1798728934	cmd	Astarti	42	40001	dungeon.are	standing	100	0	-	east		A forgotten shrine //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.  A	-	+
+1798728935	cmd	Astarti	42	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798728937	cmd	Astarti	42	40001	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798728937	cmd	Astarti	42	40001	dungeon.are	standing	100	0	-	kill	foe	Your punch misses The sleepy pirate. // The sleepy pirate parries your attack. // The sleepy pirate parries your attack.	-	-
+1798728940	cmd	Astarti	42	40001	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The sleepy pirate!	-	-
+1798728942	cmd	Astarti	42	40001	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind wounds The sleepy pirate.	-	-
+1798728945	cmd	Astarti	42	40001	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sleepy pirate!	-	-
+1798728948	cmd	Astarti	42	40001	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sleepy pirate!	-	-
+1798728951	cmd	Astarti	42	40001	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind scratches The sleepy pirate.	-	-
+1798728954	cmd	Astarti	42	40001	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind hits The sleepy pirate.	-	-
+1798728957	cmd	Astarti	42	40001	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind decimates The sleepy pirate!	-	-
+1798728960	cmd	Astarti	42	40001	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind MANGLES The sleepy pirate!	-	-
+1798728964	cmd	Astarti	42	40001	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The sleepy pirate!	-	-
