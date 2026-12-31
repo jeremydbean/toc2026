@@ -49067,3 +49067,19 @@
 1798688903	cmd	Astarti	32	40009	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'		-	-
 1798688906	cmd	Astarti	32	40009	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch mauls the captain.	-	-
 1798688909	cmd	Astarti	32	40009	dungeon.are	fighting	56	0	fight	cast	'vampiric touch'		-	-
+1798688912	cmd	Astarti	32	40009	dungeon.are	fighting	56	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch hits the captain.	-	-
+1798688915	cmd	Astarti	32	40009	dungeon.are	fighting	56	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch mauls the captain.	-	-
+1798688919	cmd	Astarti	32	40009	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch devastates the captain!	-	-
+1798688922	cmd	Astarti	32	40009	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch devastates the captain!	-	-
+1798688925	cmd	Astarti	32	40009	dungeon.are	fighting	58	0	fight	time		It is 6 o'clock pm, Day of the Sun, 27th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 03:48:45 2026	-	+
+1798688925	cmd	Astarti	32	40009	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'		-	-
+1798688928	cmd	Astarti	32	40009	dungeon.are	fighting	55	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch wounds the captain.	-	-
+1798688931	cmd	Astarti	32	40009	dungeon.are	fighting	56	0	fight	cast	'vampiric touch'		-	-
+1798688934	cmd	Astarti	32	40009	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch hits the captain.	-	-
+1798688937	cmd	Astarti	32	40009	dungeon.are	fighting	52	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch grazes the captain.	-	-
+1798688941	cmd	Astarti	32	40009	dungeon.are	fighting	52	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch scratches the captain.	-	-
+1798688944	got	Astarti	32	40009	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the captain
+1798688944	got	Astarti	32	40009	dungeon.are	39827	Battleworn gloves	armor	32	489792	autoloot	corpse of the captain
+1798688944	coin	Astarti	32	40009	dungeon.are	+1	loot	autoloot	corpse of the captain	3307814433
+1798688944	coin	Astarti	32	40009	dungeon.are	+64	loot	cast	corpse of the captain	3307814497
+1798688944	cmd	Astarti	32	40009	dungeon.are	fighting	52	2	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch mauls the captain. // The captain is DEAD!!	-	+
