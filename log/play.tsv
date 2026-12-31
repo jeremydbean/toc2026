@@ -50621,3 +50621,48 @@
 1798693202	cmd	Astarti	34	40062	dungeon.are	standing	100	0	-	kill	foe	Your stab misses the captain. // The captain parries your attack. // Your stab decimates the captain!	-	-
 1798693204	cmd	Ravagger	23	4208	dresden_xmas.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
 1798693204	cmd	Astarti	34	40062	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch hits the captain.	-	-
+1798693207	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	compare	ring	A) a ring -- Magic, item level 13 // B) an Ofcol signet ring, item level 17 (worn) //                        A            B	-	+
+1798693207	cmd	Astarti	34	40062	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798693210	cmd	Astarti	34	40062	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch MUTILATES the captain!	-	-
+1798693212	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	drop	ring	You drop a ring.	-	-
+1798693213	cmd	Astarti	34	40062	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch scratches the captain.	-	-
+1798693215	coin	Ravagger	23	4208	dresden_xmas.are	+26	loot	sacrifice	-	15332882
+1798693215	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	sacrifice	ring	The Gods give you 26 copper coins for your sacrifice.	-	-
+1798693216	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: // ( 4) a potion of true sight // (14) a big pot pie	-	+
+1798693216	cmd	Astarti	34	40062	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch hits the captain.	-	-
+1798693220	cmd	Astarti	34	40062	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'		-	-
+1798693220	cmd	Ravagger	23	4207	dresden_xmas.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798693221	cmd	Ravagger	23	4205	dresden_xmas.are	standing	100	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798693223	cmd	Ravagger	23	4206	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798693223	cmd	Astarti	34	40062	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'		-	-
+1798693226	cmd	Astarti	34	40062	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch grazes the captain.	-	-
+1798693228	cmd	Ravagger	23	4206	dresden_xmas.are	standing	100	0	-	fill	skin	You fill a buffalo water skin.	-	-
+1798693229	cmd	Astarti	34	40062	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'		-	-
+1798693232	cmd	Astarti	34	40062	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch injures the captain.	-	-
+1798693233	cmd	Ravagger	23	4206	dresden_xmas.are	standing	100	0	-	drink	fou	You drink your fill from a fountain.  You are no longer thirsty.	-	-
+1798693233	cmd	Ravagger	23	4206	dresden_xmas.are	standing	100	0	-	drink	fou	You take a sip from a fountain, but your thirst is already quenched.	-	-
+1798693235	cmd	Astarti	34	40062	dungeon.are	fighting	83	0	fight	time		It is 7 o'clock pm, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 05:00:35 2026	-	+
+1798693236	cmd	Ravagger	23	4206	dresden_xmas.are	standing	100	0	-	drink	fou	You take a sip from a fountain, but your thirst is already quenched.	-	-
+1798693236	cmd	Astarti	34	40062	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'		-	-
+1798693238	cmd	Astarti	34	40062	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch grazes the captain.	-	-
+1798693239	cmd	Ravagger	23	4206	dresden_xmas.are	standing	100	0	-	eat	bre	You eat a pipeweed bread. // You are full.	-	-
+1798693241	cmd	Ravagger	23	4206	dresden_xmas.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798693242	cmd	Astarti	34	40062	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch grazes the captain.	-	-
+1798693244	cmd	Ravagger	23	4202	dresden_xmas.are	standing	100	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798693244	cmd	Ravagger	23	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798693245	cmd	Astarti	34	40062	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'		-	-
+1798693246	cmd	Ravagger	23	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693247	spotted	Ravagger	23	2428	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	45627	5	scatter	arrive
+1798693247	cmd	Ravagger	23	2428	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693248	cmd	Astarti	34	40062	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'		-	-
+1798693248	passed	Ravagger	23	2429	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	45628	1	5	scatter	2428	left
+1798693248	cmd	Ravagger	23	2429	dresden_xmas.are	standing	100	0	-	south		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1798693249	cmd	Ravagger	23	2430	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693249	cmd	Ravagger	23	2431	dresden_xmas.are	standing	100	0	-	south		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798693251	cmd	Ravagger	23	2430	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693251	area	Ravagger	23	2550	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	111	west
+1798693251	cmd	Ravagger	23	2550	limbo_xmas.are	standing	100	0	-	west		Entrance to the Mayor's Office. //   The entrance is guarded by two very large guards that stand sentinel, braving // the elements for eternity.  The ensignia of a bald eagle on a white background	-	+
+1798693251	cmd	Astarti	34	40062	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'		-	-
+1798693255	cmd	Astarti	34	40062	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch scratches the captain.	-	-
+1798693256	cmd	Ravagger	23	2550	limbo_xmas.are	standing	100	0	-	west		The door is closed.	-	-
+1798693258	cmd	Astarti	34	40062	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch mauls the captain.	-	-
