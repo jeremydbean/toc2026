@@ -47230,3 +47230,14 @@
 1798682624	cmd	Astarti	31	40179	dungeon.are	fighting	70	0	fight	cast	'dust devil'	You lost your concentration.	-	-
 1798682627	cmd	Astarti	31	40179	dungeon.are	fighting	70	0	fight	cast	'dust devil'	You lost your concentration.	-	-
 1798682630	cmd	Astarti	31	40179	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind grazes the zombie.	-	-
+1798682633	cmd	Astarti	31	40179	dungeon.are	fighting	70	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798682633	got	Astarti	31	40179	dungeon.are	39825	Fine greaves	armor	31	474486	autoloot	corpse of the zombie
+1798682633	coin	Astarti	31	40179	dungeon.are	+1	loot	autoloot	corpse of the zombie	3299324513
+1798682633	coin	Astarti	31	40179	dungeon.are	+52	loot	(violence)	corpse of the zombie	3299324565
+1798682636	cmd	Astarti	31	40179	dungeon.are	standing	67	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 30 (6/18 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 625 experience, 0 quest points.	-	+
+1798682637	cmd	Astarti	31	40179	dungeon.are	standing	67	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798682637	cmd	Astarti	31	40178	dungeon.are	standing	67	0	-	south		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798682639	cmd	Astarti	31	40178	dungeon.are	standing	67	0	-	cast	'vampiric touch' foe	You touch the wraith and devour his life force. // Your touch grazes the wraith.	-	-
+1798682641	skill	Astarti	31	40178	dungeon.are	vampiric touch	92	93	success	cast
+1798682641	cmd	Astarti	31	40178	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch the wraith and devour his life force. // Your touch devastates the wraith! // You have become better at vampiric touch!	-	-
+1798682644	cmd	Astarti	31	40178	dungeon.are	fighting	69	0	fight	cast	'vampiric touch'		-	-
