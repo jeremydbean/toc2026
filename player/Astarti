@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798755381
+LogO 1798755455
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 253148
+Plyd 253222
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -103,7 +103,7 @@ NoteSeq 79
 SkillDamage 248 627 47
 MeleeRatio 1429 560
 Scro 22
-Room 39800
+Room 3902
 Dungeon 0 1798744676 20817 779 455
 DRenown 1036 1036 0 20818 52 20817 9 0 0 20818 2974 9 9 4 4 8 1 0 6 1 0 2 150 150 -
 DMastery ember 6
@@ -116,11 +116,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  1037 1056 3834 3848 752 752
-NewGold 840
-NewPlat 3358
-NewCopp 3326
-NewSilv 91
+HMV  1045 1056 3847 3852 647 752
+NewGold 24
+NewPlat 3377
+NewCopp 74
+NewSilv 90
 BankCP 0
 IntTime 1798673374
 IntTotal 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798755381
+LastOut  1798755455
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -268,8 +268,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 45
-Trai 24
+Prac 21
+Trai 17
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
@@ -277,7 +277,7 @@ Save  -9
 Alig  0
 ACs -72 -72 -72 -72
 Attr 13 13 13 13 13 9
-AMod 0 3 1 4 2 0
+AMod 0 3 2 4 2 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Cheater of Death~
 Pnts 5080
@@ -295,6 +295,9 @@ Sk 89 'cause light'
 Sk 96 'cause serious'
 Sk 100 'chill touch'
 Sk 1 'cone of cold'
+Sk 75 'create skeleton'
+Sk 75 'create wraith'
+Sk 75 'create vampire'
 Sk 75 'butcher'
 Sk 75 'bewitch weapon'
 Sk 75 'curse'
@@ -302,9 +305,11 @@ Sk 1 'death shroud'
 Sk 100 'dust devil'
 Sk 1 'earth travel'
 Sk 75 'embalm'
+Sk 75 'energy drain'
 Sk 75 'evil eye'
 Sk 75 'fly'
 Sk 1 'force sword'
+Sk 1 'haven'
 Sk 1 'icicle'
 Sk 1 'infravision'
 Sk 75 'major globe'
@@ -314,14 +319,17 @@ Sk 1 'moonbeam'
 Sk 1 'pass door'
 Sk 75 'plague'
 Sk 75 'poison'
+Sk 75 'raise dead'
 Sk 75 'remove curse'
 Sk 75 'rope trick'
 Sk 77 'sanctuary'
 Sk 75 'shield'
 Sk 75 'shroud'
+Sk 75 'ghostly presence'
 Sk 75 'shock sphere'
 Sk 75 'skeletal hands'
 Sk 75 'tentacles'
+Sk 1 'trap the soul'
 Sk 100 'vampiric touch'
 Sk 1 'vortex'
 Sk 75 'weaken'
@@ -352,15 +360,16 @@ Gr 'necro basics'
 Gr 'necro default'
 Gr 'necro elemental'
 Gr 'necro enhancement'
+Gr 'life & undeath'
 Gr 'necro maladictions'
 Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'shield'  46  52 -20  17          0          0
-AffD 'armor'  42   4 -20  17          0          0
-AffD 'haste'  38  24   4   2    2097152          0
-AffD 'sanctuary'  40  24   0   0        128          0
+AffD 'shield'  46  51 -20  17          0          0
+AffD 'armor'  42   3 -20  17          0          0
+AffD 'haste'  38  23   4   2    2097152          0
+AffD 'sanctuary'  40  23   0   0        128          0
 End
 
 #O
@@ -429,24 +438,6 @@ ExDe rimecrown coif rare provenance~ Rimecrown, a coif, item level 42.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name moth-eaten breastplate junk~
-ShD  a Moth-eaten breastplate~
-Desc A Moth-eaten breastplate lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten breastplate junk provenance~ a Moth-eaten breastplate, item level 42.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Where the Stars Went Out (run 262), 2026-12-31; serial 1798728176000.
-~
-End
-
-#O
 Vnum 3138
 Nest 0
 Wear -1
@@ -473,24 +464,6 @@ Cost 10000
 Cond 100
 Repd 0
 Spell 1 'word of recall'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy kite shield common~
-ShD  a Sturdy kite shield~
-Desc A Sturdy kite shield lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 42.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 263), 2026-12-31; serial 1798730126000.
-~
 End
 
 #O
@@ -527,42 +500,6 @@ Cond 100
 Repd 0
 Val  43 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound pendant common~
-ShD  a Sound pendant~
-Desc A Sound pendant lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound pendant common provenance~ a Sound pendant, item level 43.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798732530000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cloak common~
-ShD  a Sound cloak~
-Desc A Sound cloak lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sound cloak common provenance~ a Sound cloak, item level 43.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798732694000.
-~
 End
 
 #O
@@ -622,26 +559,6 @@ Val  6 6 6 6 0
 ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 43.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798733287000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name belt devota magic~
-ShD  a belt of Devota~
-Desc A belt of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Affect -1 44 -1 15 12 0 0
-Affect -1 44 -1 1 4 0 0
-ExDe belt devota magic provenance~ a belt of Devota, item level 44.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798733347000.
 ~
 End
 
@@ -722,42 +639,6 @@ ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 45.
 End
 
 #O
-Vnum 39829
-Nest 0
-Name moth-eaten kite shield junk~
-ShD  a Moth-eaten kite shield~
-Desc A Moth-eaten kite shield lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten kite shield junk provenance~ a Moth-eaten kite shield, item level 45.
-Quality: junk; made for a thief.
-Found by Astarti on floor 1 of The Burning Below (run 264), 2026-12-31; serial 1798744795000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain breastplate common~
-ShD  a Plain breastplate~
-Desc A Plain breastplate lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe plain breastplate common provenance~ a Plain breastplate, item level 46.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Burning Below (run 264), 2026-12-31; serial 1798746080000.
-~
-End
-
-#O
 Vnum 39834
 Nest 0
 Name lucky torc breas magic~
@@ -769,7 +650,8 @@ Lev  45
 Cost 1377540
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 145 -1 4 12 0 0
+AffD 'socket' 45 -1 1 4 0 0
 Affect -1 45 -1 -7 17 0 0
 Affect -1 45 -1 -2 24 0 0
 ExDe lucky torc breas magic provenance~ a Lucky torc of Breas, item level 45.
@@ -797,75 +679,11 @@ ExDe sturdy robe common provenance~ a Sturdy robe, item level 46.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name rusted sabatons junk~
-ShD  Rusted sabatons~
-Desc Rusted sabatons lie here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 45.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of The Burning Below (run 264), 2026-12-31; serial 1798743476001.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cracked stiletto junk~
-ShD  a Cracked stiletto~
-Desc A Cracked stiletto lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  2 4 8 2 0
-ExDe cracked stiletto junk provenance~ a Cracked stiletto, item level 46.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of The Burning Below (run 264), 2026-12-31; serial 1798748036000.
-~
-End
-
-#O
 Vnum 39934
 Nest 0
 Wear -1
 Lev  24
 Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine cape common provenance~ a Fine cape, item level 46.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of The Burning Below (run 264), 2026-12-31; serial 1798748207000.
-~
-End
-
-#O
-Vnum 39935
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
 Cond 100
 Repd 0
 End
@@ -955,82 +773,6 @@ Affect -1 47 -1 1 4 0 0
 ExDe stout coif devota magic provenance~ a Stout coif of Devota, item level 47.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 2 of The Burning Below (run 264), 2026-12-31; serial 1798752784000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name arcane ring breas magic~
-ShD  an Arcane ring of Breas~
-Desc An Arcane ring of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  47
-Cost 1438764
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 47 -1 -7 17 0 0
-Affect -1 47 -1 6 12 0 0
-ExDe arcane ring breas magic provenance~ an Arcane ring of Breas, item level 47.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of The Burning Below (run 264), 2026-12-31; serial 1798753268000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine stiletto common~
-ShD  a Fine stiletto~
-Desc A Fine stiletto lies here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  2 4 9 2 0
-ExDe fine stiletto common provenance~ a Fine stiletto, item level 47.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of The Burning Below (run 264), 2026-12-31; serial 1798754191000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name frayed amulet junk~
-ShD  a Frayed amulet~
-Desc A Frayed amulet lies here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe frayed amulet junk provenance~ a Frayed amulet, item level 47.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of The Burning Below (run 264), 2026-12-31; serial 1798754250000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound buckler common~
-ShD  a Sound buckler~
-Desc A Sound buckler lies here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound buckler common provenance~ a Sound buckler, item level 47.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of The Burning Below (run 264), 2026-12-31; serial 1798754356000.
 ~
 End
 

@@ -33364,3 +33364,15 @@
 1798755419	spotted	Astarti	47	4709	dresden_xmas.are	1124	component	57	a trolls fingernail	35290	2	scatter	arrive
 1798755420	passed	Astarti	47	4707	dresden_xmas.are	1124	component	57	a trolls fingernail	35291	1	2	scatter	4709	left
 1798755424	cmd	Astarti	47	4720	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 17 training sessions and 21 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798755426	cmd	Astarti	47	4720	dresden_xmas.are	standing	98	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       96%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798755427	cmd	Astarti	47	4720	dresden_xmas.are	standing	98	0	-	practice	moonbeam max	But there is no one here to teach you!	-	-
+1798755429	cmd	Astarti	47	4720	dresden_xmas.are	standing	98	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798755433	cmd	Astarti	47	4717	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 17 training sessions and 21 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798755434	cmd	Astarti	47	4717	dresden_xmas.are	standing	98	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       96%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798755435	cmd	Astarti	47	4717	dresden_xmas.are	standing	98	0	-	practice	moonbeam max	But there is no one here to teach you!	-	-
+1798755437	cmd	Astarti	47	4717	dresden_xmas.are	standing	98	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 49 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798755443	area	Astarti	47	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	51	walkto
+1798755451	area	Astarti	47	2438	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	8	walkto
+1798755457	area	Astarti	47	300	plains.are	dresden_xmas.are	plains.are	6	walkto
+1798755458	area	Astarti	47	61	connect.are	plains.are	connect.are	1	walkto
+1798755459	area	Astarti	47	7500	astral.are	connect.are	astral.are	1	walkto
