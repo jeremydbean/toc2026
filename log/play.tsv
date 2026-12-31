@@ -56939,3 +56939,16 @@
 1798722475	census	-	0	0	-	herbs=125/150 components=78/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=26 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
 1798722517	laid	-	0	0	-	1215	herb	46	a juniper berry	9342	galaxy.are	scatter
 1798722517	laid	-	0	0	-	1216	component	68	a gorgon's horn	29263	korzath2.are	scatter
+1798722527	cmd	Astarti	41	40061	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798722528	cmd	Astarti	41	40061	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798722530	cmd	Astarti	41	40062	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798722531	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798722533	cmd	Astarti	41	40064	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798722534	cmd	Astarti	41	40065	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798722536	cmd	Astarti	41	40066	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798722537	cmd	Astarti	41	40067	dungeon.are	standing	100	0	-	east		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798722539	cmd	Astarti	41	40075	dungeon.are	standing	100	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798722540	cmd	Astarti	41	40076	dungeon.are	standing	100	0	-	north		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.  Stepping stones hang in	-	+
+1798722541	cmd	Astarti	41	40076	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798722542	cmd	Astarti	41	40076	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'		-	-
+1798722545	cmd	Astarti	41	40076	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'	You touch Mirka the Stair-Bound and devour his life force. // Your touch mauls Mirka the Stair-Bound.	-	-
