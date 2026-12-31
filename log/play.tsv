@@ -54240,3 +54240,25 @@
 1798710543	cmd	Astarti	38	40063	dungeon.are	standing	40	0	-	east		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.  This is a healing room.	-	+
 1798710544	cmd	Astarti	38	40063	dungeon.are	standing	40	0	-	sleep		You go to sleep.	-	-
 1798710646	skill	Astarti	38	40063	dungeon.are	meditation	77	78	success	(char)
+1798710846	cmd	Astarti	38	40063	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798710847	cmd	Astarti	38	40063	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798710850	cmd	Astarti	38	40064	dungeon.are	standing	100	0	-	west		A hall of black glass //   Every so often the floor trembles, and dust sifts down.  Old chains hang // from the walls, their links fused together by heat.	-	+
+1798710852	cmd	Astarti	38	40065	dungeon.are	standing	100	0	-	north		A smoking corridor //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.  Vents in the floor	-	+
+1798710853	cmd	Astarti	38	40066	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  Embers	-	+
+1798710854	cmd	Astarti	38	40067	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1798710856	cmd	Astarti	38	40068	dungeon.are	standing	100	0	-	north		A furnace-hot vault //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1798710857	cmd	Astarti	38	40069	dungeon.are	standing	100	0	-	north		A smoking fissure //   A channel of molten rock glows sullen red along one wall.  The stink of // sulphur hangs heavy here.	-	+
+1798710859	cmd	Astarti	38	40072	dungeon.are	standing	100	0	-	east		A chamber of cracked basalt //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1798710860	cmd	Astarti	38	40073	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798710862	cmd	Astarti	38	40074	dungeon.are	standing	100	0	-	south		A ruined forge //   The stink of sulphur hangs heavy here.  The stone underfoot is warm, and // in places hot to the touch.	-	+
+1798710863	cmd	Astarti	38	40075	dungeon.are	standing	100	0	-	south		A chamber of cracked basalt //   The stink of sulphur hangs heavy here.  A broken anvil lies half sunk in // hardened slag.	-	+
+1798710865	cmd	Astarti	38	40076	dungeon.are	standing	100	0	-	east		A smoking fissure //   Embers drift past on a hot wind from somewhere deeper.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1798710866	cmd	Astarti	38	40077	dungeon.are	standing	100	0	-	east		A cavern of ash //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1798710867	cmd	Astarti	38	40077	dungeon.are	standing	100	0	-	kill	foe	Your stab misses The flaming beast from hell. // Your stab misses The flaming beast from hell. // Your stab devastates The flaming beast from hell!	-	-
+1798710870	cmd	Astarti	38	40077	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798710870	cmd	Astarti	38	40077	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch wounds The flaming beast from hell.	-	-
+1798710873	cmd	Astarti	38	40077	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'		-	-
+1798710877	cmd	Astarti	38	40077	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch grazes The flaming beast from hell.	-	-
+1798710880	cmd	Astarti	38	40077	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'		-	-
+1798710883	cmd	Astarti	38	40077	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch grazes The flaming beast from hell.	-	-
+1798710886	cmd	Astarti	38	40077	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'		-	-
