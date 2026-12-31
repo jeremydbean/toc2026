@@ -32561,3 +32561,14 @@
 1798751933	cmd	Astarti	47	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
 1798751934	cmd	Astarti	47	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
 1798751935	cmd	Astarti	47	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798751938	cmd	Astarti	47	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798751938	cmd	Astarti	47	4216	dresden_xmas.are	standing	100	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798751941	cmd	Astarti	47	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798751941	cmd	Astarti	47	4216	dresden_xmas.are	standing	100	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798751944	cmd	Astarti	47	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798751944	cmd	Astarti	47	4216	dresden_xmas.are	standing	100	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798751947	cmd	Astarti	47	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798751947	area	Astarti	47	40030	dungeon.are	dresden_xmas.are	dungeon.are	17	dungeon
+1798751947	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	dungeon	return	You make your way back down to your party. // The foot of the cinder stair //   Every so often the floor trembles, and dust sifts down.  The air shimmers	-	+
+1798751952	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798751957	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
