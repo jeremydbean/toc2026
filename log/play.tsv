@@ -47015,3 +47015,14 @@
 1798682117	cmd	Astarti	30	40102	dungeon.are	fighting	82	0	fight	hold	diploma	You stop using a scroll of recall. // You hold a mud school diploma in your hands.	-	-
 1798682117	cmd	Astarti	30	40102	dungeon.are	fighting	82	0	fight	dungeon	leave	Not while you are fighting.	-	-
 1798682118	cmd	Astarti	30	40101	dungeon.are	fighting	82	0	fight	flee		The heart of the rift //   Sound comes a moment late, as if the air must think about carrying it. // Shards of rock hang in the air, turning slowly, never falling.  A pit of	-	+
+1798682118	cmd	Astarti	30	40101	dungeon.are	standing	82	0	-	flee		You aren't fighting anyone.	-	-
+1798682118	cmd	Astarti	30	40101	dungeon.are	standing	82	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 30 (15/20 cleared), 52 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +3.4 levels (cap 0), 6708 experience, 339 quest points.	-	+
+1798682119	item	Astarti	30	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=60 cond=100 inside=0	dungeon
+1798682119	cmd	Astarti	30	39800	dungeon.are	standing	82	8	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798682125	cmd	Astarti	30	39800	dungeon.are	standing	82	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 30 // B) Frayed sandals -- Junk, item level 30 (worn) //                        A            B	-	+
+1798682127	cmd	Astarti	30	39800	dungeon.are	standing	82	0	-	compare	'frayed vambraces'	A) Frayed vambraces -- Junk, item level 29 // B) sleeves of the Sage -- Magic, item level 30 (worn) //                        A            B	-	+
+1798682129	cmd	Astarti	30	39800	dungeon.are	standing	82	0	-	compare	'cracked sandals'	A) Cracked sandals -- Junk, item level 29 // B) Frayed sandals -- Junk, item level 30 (worn) //                        A            B	-	+
+1798682131	cmd	Astarti	30	39800	dungeon.are	standing	82	0	-	compare	'rusted jerkin'	A) a Rusted jerkin -- Junk, item level 29 // B) Wrathmail, a hauberk -- Rare, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798682132	cmd	Astarti	30	39800	dungeon.are	standing	82	0	-	compare	'battleworn sabatons'	A) Battleworn sabatons -- Junk, item level 29 // B) Frayed sandals -- Junk, item level 30 (worn) //                        A            B	-	+
+1798682134	cmd	Astarti	30	39800	dungeon.are	standing	82	0	-	compare	'frayed boots'	A) Frayed boots -- Junk, item level 29 // B) Frayed sandals -- Junk, item level 30 (worn) //                        A            B	-	+
+1798682135	cmd	Astarti	30	39800	dungeon.are	standing	84	0	-	compare	'sturdy kite shield'	A) a Sturdy kite shield -- Common, item level 29 // B) a Battleworn shield -- Junk, item level 30 (worn) //                        A            B	-	+
