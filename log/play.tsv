@@ -50367,3 +50367,15 @@
 1798692746	cmd	Ravagger	23	8914	grove.are	fighting	80	0	fight	spells		You know no spells.	-	-
 1798692749	cmd	Ravagger	23	8914	grove.are	fighting	77	0	fight	help		SUMMARY // MOVEMENT                            GROUP // north south east west up down       follow group gtell split	-	+
 1798692760	cmd	Ravagger	23	8914	grove.are	fighting	75	0	fight	skills		Level  1: dagger              33%      hand to hand        89%       //           recall              75%       // Level  3: kick                69%      	-	+
+1798692775	cmd	Ravagger	23	8914	grove.are	fighting	75	0	fight	kick		Your kick misses a druidess.	-	-
+1798692777	cmd	Ravagger	23	8914	grove.are	fighting	75	0	fight	trip		You trip a druidess and a druidess goes down! // Your trip scratches a druidess.	-	-
+1798692783	cmd	Ravagger	23	8914	grove.are	fighting	75	0	fight	inventory		You are carrying: // ( 4) a potion of true sight // (14) a big pot pie	-	+
+1798692785	cmd	Ravagger	23	8914	grove.are	fighting	75	0	fight	equipment		You are using: // <used as light>     an oil lamp // <worn on finger>    an Ofcol signet ring	-	+
+1798692795	cmd	Ravagger	23	8914	grove.are	fighting	69	0	fight	remove	clay	You stop using a claymore.	-	-
+1798692796	got	Ravagger	23	8914	grove.are	8914	some purplish herbs	pill	1	16	autoloot	corpse of a druidess
+1798692796	coin	Ravagger	23	8914	grove.are	+100	loot	autoloot	corpse of a druidess	15332555
+1798692796	coin	Ravagger	23	8914	grove.are	+1	loot	autoloot	corpse of a druidess	15332556
+1798692796	coin	Ravagger	23	8914	grove.are	+22	loot	(violence)	corpse of a druidess	15332578
+1798692814	cmd	Ravagger	23	8914	grove.are	standing	69	0	-	drop	clay	You drop a claymore.	-	-
+1798692818	coin	Ravagger	23	8914	grove.are	+34	loot	sacrifice	-	15332612
+1798692818	cmd	Ravagger	23	8914	grove.are	standing	74	0	-	sacrifice	clay	The Gods give you 34 copper coins for your sacrifice.	-	-
