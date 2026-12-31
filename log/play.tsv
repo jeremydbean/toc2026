@@ -56841,3 +56841,22 @@
 1798722100	laid	-	0	0	-	1198	component	78	a vial of demons blood	6403	sea.are	scatter
 1798722101	cmd	Astarti	41	40061	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798722102	cmd	Astarti	41	40061	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798722109	cmd	Astarti	41	40061	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798722109	cmd	Astarti	41	40062	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798722110	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798722112	cmd	Astarti	41	40064	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798722113	cmd	Astarti	41	40065	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798722115	cmd	Astarti	41	40071	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Light bends around // the corners of the room and pools on the ceiling.	-	+
+1798722116	cmd	Astarti	41	40072	dungeon.are	standing	100	0	-	south		A chamber with no walls //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1798722117	cmd	Astarti	41	40072	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1798722117	cmd	Astarti	41	40072	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1798722118	cmd	Astarti	41	40073	dungeon.are	standing	100	0	-	east		A sealed starvault //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.  An iron-bound	-	+
+1798722119	cmd	Astarti	41	40073	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798722119	cmd	Astarti	41	40073	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798722119	got	Astarti	41	40073	dungeon.are	39834	a Superior amulet	armor	41	1255092	get	an iron-bound chest
+1798722119	coin	Astarti	41	40073	dungeon.are	+1880000	loot	get	an iron-bound chest	3347486458
+1798722119	cmd	Astarti	41	40073	dungeon.are	standing	100	0	-	get	all chest	You get a Superior amulet from an iron-bound chest. // About the same as an amulet. // You get 188 gold coins from an iron-bound chest.	-	-
+1798722121	cmd	Astarti	41	40072	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1798722122	cmd	Astarti	41	40071	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Light bends around // the corners of the room and pools on the ceiling.	-	+
+1798722123	cmd	Astarti	41	40065	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798722124	cmd	Astarti	41	40066	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
