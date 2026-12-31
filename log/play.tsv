@@ -55519,3 +55519,18 @@
 1798716656	cmd	Astarti	40	40031	dungeon.are	fighting	77	0	fight	cast	'chill touch'	The Astral Guardian turns blue and shivers. // Your chilling touch scratches The Astral Guardian.	-	-
 1798716659	cmd	Astarti	40	40031	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The Astral Guardian turns blue and shivers. // Your chilling touch hits The Astral Guardian.	-	-
 1798716663	cmd	Astarti	40	40031	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The Astral Guardian turns blue and shivers. // Your chilling touch mauls The Astral Guardian.	-	-
+1798716666	cmd	Astarti	40	40031	dungeon.are	fighting	76	0	fight	cast	'chill touch'	Your chilling touch grazes The Astral Guardian.	-	-
+1798716669	coin	Astarti	40	40031	dungeon.are	+2	loot	autoloot	corpse of The Astral Guardian	3337813476
+1798716669	coin	Astarti	40	40031	dungeon.are	+76	loot	cast	corpse of The Astral Guardian	3337813552
+1798716669	cmd	Astarti	40	40031	dungeon.are	fighting	75	1	fight	cast	'chill touch'	The Astral Guardian turns blue and shivers. // Your chilling touch injures The Astral Guardian. // The Astral Guardian is DEAD!!	-	+
+1798716672	cmd	Astarti	40	40031	dungeon.are	standing	75	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 40 (1/21 cleared), 197 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798716672	cmd	Astarti	40	40031	dungeon.are	standing	75	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798716673	cmd	Astarti	40	40032	dungeon.are	standing	75	0	-	east		A hall of upside-down pillars //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.	-	+
+1798716674	cmd	Astarti	40	40032	dungeon.are	standing	75	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1798716676	cmd	Astarti	40	40032	dungeon.are	standing	75	0	-	cast	'cause serious' foe	Your spell devastates an Orgeem Imp!	-	-
+1798716679	cmd	Astarti	40	40032	dungeon.are	fighting	75	0	fight	cast	'cause serious'	Your spell hits an Orgeem Imp.	-	-
+1798716681	cmd	Astarti	40	40032	dungeon.are	fighting	73	0	fight	cast	'cause serious'	Your spell scratches an Orgeem Imp.	-	-
+1798716684	laid	-	0	0	-	996	herb	49	a pomegranate	5151	drow1.are	scatter
+1798716684	laid	-	0	0	-	997	component	87	a vial of grey ooze	4629	dresden_xmas.are	scatter
+1798716684	cmd	Astarti	40	40032	dungeon.are	fighting	73	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798716687	cmd	Astarti	40	40032	dungeon.are	fighting	71	0	fight	cast	'cause serious'	Your spell scratches an Orgeem Imp.	-	-
