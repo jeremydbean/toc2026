@@ -50164,3 +50164,10 @@
 1798692213	cmd	Astarti	34	40030	dungeon.are	standing	52	0	-	east		The foot of the hidden stair //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.  The trapdoor you came	-	+
 1798692214	cmd	Astarti	34	40031	dungeon.are	standing	52	0	-	south		A Healing Room //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1798692215	cmd	Astarti	34	40031	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
+1798692216	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	drink	pop	It is already empty.	-	-
+1798692221	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	drop	pop	You drop a can of PopCoke.	-	-
+1798692224	coin	Ravagger	23	2439	dresden_xmas.are	+46	loot	sacrifice	-	15332417
+1798692224	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	sacrifice	pop	The Gods give you 46 copper coins for your sacrifice.	-	-
+1798692225	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: // ( 4) (Magical) a potion of true sight // (14) a big pot pie	-	+
+1798692233	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	compare	cloak	A) a silvery cloak (level 18) // B) brass plate (level 18), worn // Slot: body.  Your damage comes from weapons.	-	+
+1798692244	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	drop	cloak	You drop a silvery cloak.	-	-
