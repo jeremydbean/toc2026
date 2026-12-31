@@ -47937,3 +47937,12 @@
 1798685698	cmd	Astarti	31	40201	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch the ghost and devour his life force. // Your touch injures the ghost.	-	-
 1798685701	cmd	Astarti	31	40201	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'		-	-
 1798685704	cmd	Astarti	31	40201	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch the ghost and devour his life force. // Your touch injures the ghost.	-	-
+1798685707	cmd	Astarti	31	40201	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch the ghost and devour his life force. // Your touch scratches the ghost.	-	-
+1798685710	cmd	Astarti	31	40201	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch the ghost and devour his life force. // Your touch wounds the ghost.	-	-
+1798685713	cmd	Astarti	31	40201	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798685717	cmd	Astarti	31	40201	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch the ghost and devour his life force. // Your touch hits the ghost.	-	-
+1798685720	cmd	Astarti	31	40201	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the ghost!	-	-
+1798685723	level	Astarti	32	40201	dungeon.are	31	32	Necro	2	64085	3110	cast
+1798685723	coin	Astarti	32	40201	dungeon.are	+1	loot	autoloot	corpse of the ghost	3299325559
+1798685723	coin	Astarti	32	40201	dungeon.are	+54	loot	cast	corpse of the ghost	3299325613
+1798685723	cmd	Astarti	32	40201	dungeon.are	fighting	90	42	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the ghost! // The ghost is DEAD!! // You receive 100 experience points.	-	+
