@@ -55474,3 +55474,23 @@
 1798716525	laid	-	0	0	-	979	herb	39	a chervil leaf	16062	pirate.are	scatter
 1798716525	laid	-	0	0	-	980	component	86	an inert gelatinous cube	7049	sewer.are	scatter
 1798716567	laid	-	0	0	-	981	component	85	a vial of crushed tarrasque scale	29554	lud.are	scatter
+1798716573	cmd	Astarti	40	40001	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798716574	cmd	Astarti	40	40001	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798716576	cmd	Astarti	40	40000	dungeon.are	standing	100	0	-	south		The edge of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.  The	-	+
+1798716578	cmd	Astarti	40	40002	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798716579	cmd	Astarti	40	40006	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798716581	cmd	Astarti	40	40011	dungeon.are	standing	100	0	-	north		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798716582	cmd	Astarti	40	40013	dungeon.are	standing	100	0	-	north		A hall of upside-down pillars //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798716584	cmd	Astarti	40	40017	dungeon.are	standing	100	0	-	east		A stair of floating stones //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  Stepping stones	-	+
+1798716585	cmd	Astarti	40	40017	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798716585	cmd	Astarti	40	40017	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Arnulf the Wrathful!	-	-
+1798716588	cmd	Astarti	40	40017	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind decimates Arnulf the Wrathful!	-	-
+1798716592	cmd	Astarti	40	40017	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Arnulf the Wrathful!	-	-
+1798716595	cmd	Astarti	40	40017	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind grazes Arnulf the Wrathful.	-	-
+1798716598	cmd	Astarti	40	40017	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind maims Arnulf the Wrathful!	-	-
+1798716602	cmd	Astarti	40	40017	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS Arnulf the Wrathful!	-	-
+1798716605	got	Astarti	40	40017	dungeon.are	39834	an Arcane amulet of the Owl	armor	40	1224480	autoloot	corpse of Arnulf the Wrathful
+1798716605	got	Astarti	40	40017	dungeon.are	39952	a cut gloomstone	treasure	12	183744	autoloot	corpse of Arnulf the Wrathful
+1798716605	coin	Astarti	40	40017	dungeon.are	+2	loot	autoloot	corpse of Arnulf the Wrathful	3337813396
+1798716605	coin	Astarti	40	40017	dungeon.are	+78	loot	cast	corpse of Arnulf the Wrathful	3337813474
+1798716605	cmd	Astarti	40	40017	dungeon.are	fighting	89	2	fight	cast	'dust devil'	Your shrieking wind MANGLES Arnulf the Wrathful! // Arnulf the Wrathful is DEAD!! // You receive 210 experience points.	-	+
