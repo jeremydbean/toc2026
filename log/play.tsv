@@ -31470,3 +31470,6 @@
 1798746793	cmd	Astarti	46	40004	dungeon.are	standing	54	0	-	west		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
 1798746795	cmd	Astarti	46	40003	dungeon.are	standing	54	0	-	west		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.  This is a healing	-	+
 1798746796	cmd	Astarti	46	40003	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1798746973	cmd	Astarti	46	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798746975	skill	Astarti	46	40003	dungeon.are	sanctuary	75	77	mistake	cast
+1798746975	cmd	Astarti	46	40003	dungeon.are	standing	100	0	-	cast	'sanctuary'	You lost your concentration. // You learn from your mistakes, and your sanctuary skill improves.	-	-
