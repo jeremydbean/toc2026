@@ -33591,3 +33591,32 @@
 1798756520	cmd	Astarti	47	40161	dungeon.are	standing	50	0	-	north		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.  This is	-	+
 1798756521	cmd	Astarti	47	40161	dungeon.are	standing	50	0	-	fill	skin spring	Your container is full.	-	-
 1798756522	cmd	Astarti	47	40161	dungeon.are	standing	50	0	-	sleep		You go to sleep.	-	-
+1798756634	cmd	Astarti	47	40161	dungeon.are	sleeping	77	0	-	wake		You wake and stand up.	-	-
+1798756635	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798756635	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798756635	state	Astarti	47	40161	dungeon.are	lvl=47 hp=821/1056 mana=3314/3852 mv=752/752 align=0 exp=95662 coin=3377238856 bank=0 qp=8534 prac=21 train=17 stash=2/50 remorts=2
+1798756635	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	score		| Name:      Astarti | Level:           47 | Class:     Necromancer | // | Played:   70 hours | Sex:           Male | Guild:           Necro | // | Age:      20 years | Race:         Human | Castle:           None |	-	+
+1798756635	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       96%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798756636	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 47 (3/18 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 325 experience, 0 quest points.	-	+
+1798756636	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798756638	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	fill	skin spring	Your container is full.	-	-
+1798756639	cmd	Astarti	47	40161	dungeon.are	standing	77	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798756641	cmd	Astarti	47	40165	dungeon.are	standing	77	0	-	east		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798756643	cmd	Astarti	47	40165	dungeon.are	standing	77	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An ominous mummy. // Your tentacle MANGLES An ominous mummy!	-	+
+1798756645	cmd	Astarti	47	40165	dungeon.are	fighting	77	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An ominous mummy. // Your tentacle decimates An ominous mummy!	-	+
+1798756648	cmd	Astarti	47	40165	dungeon.are	fighting	75	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An ominous mummy and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ An ominous mummy!	-	-
+1798756651	cmd	Astarti	47	40165	dungeon.are	fighting	75	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798756651	cmd	Astarti	47	40165	dungeon.are	fighting	75	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798756651	cmd	Astarti	47	40165	dungeon.are	fighting	75	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
+1798756654	cmd	Astarti	47	40165	dungeon.are	fighting	73	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798756655	cmd	Astarti	47	40165	dungeon.are	fighting	73	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798756655	cmd	Astarti	47	40165	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES An ominous mummy!	-	-
+1798756658	cmd	Astarti	47	40165	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'		-	-
+1798756661	cmd	Astarti	47	40165	dungeon.are	fighting	71	0	fight	damagenumbers		Actual Damage Numbers will appear.	-	-
+1798756661	cmd	Astarti	47	40165	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** An ominous mummy! [-58]	-	-
+1798756664	cmd	Astarti	47	40165	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind injures An ominous mummy. [-14]	-	-
+1798756667	cmd	Astarti	47	40165	dungeon.are	fighting	66	0	fight	cast	'dust devil'	Your shrieking wind MANGLES An ominous mummy! [-55]	-	-
+1798756670	cmd	Astarti	47	40165	dungeon.are	fighting	66	0	fight	cast	'dust devil'	Your shrieking wind grazes An ominous mummy. [-6]	-	-
+1798756673	cmd	Astarti	47	40165	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches An ominous mummy. [-4]	-	-
+1798756675	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=1 secs=900
+1798756676	cmd	Astarti	47	40165	dungeon.are	fighting	62	0	fight	cast	'cause serious'	Your spell mauls An ominous mummy. [-23]	-	-
