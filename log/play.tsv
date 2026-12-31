@@ -33723,3 +33723,20 @@
 1798757356	cmd	Astarti	48	40206	dungeon.are	fighting	63	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the Death Knight! [-27] // Your grasping hands hits the Death Knight. [-12]	-	+
 1798757359	cmd	Astarti	48	40206	dungeon.are	fighting	63	0	fight	cast	'vampiric touch'	You touch the Death Knight and devour his life force. // Your touch devastates the Death Knight! [-29]	-	-
 1798757362	cmd	Astarti	48	40206	dungeon.are	fighting	63	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death Knight and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< the Death Knight! [-216]	-	-
+1798757365	cmd	Astarti	48	40206	dungeon.are	fighting	63	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798757368	coin	Astarti	48	40206	dungeon.are	+2	loot	autoloot	corpse of the Death Knight	3377239238
+1798757368	coin	Astarti	48	40206	dungeon.are	+90	loot	cast	corpse of the Death Knight	3377239328
+1798757368	cmd	Astarti	48	40206	dungeon.are	fighting	63	2	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death Knight and they jiggle and shake. // Your shock sphere === OBLITERATES === the Death Knight! [-136]	-	+
+1798757371	cmd	Astarti	48	40206	dungeon.are	standing	63	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 48 (2/20 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 982 experience, 51 quest points.	-	+
+1798757372	cmd	Astarti	48	40207	dungeon.are	standing	63	0	-	east		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798757372	cmd	Astarti	48	40207	dungeon.are	standing	63	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes A Death Knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Death Knight! [-159]	-	-
+1798757375	cmd	Astarti	48	40207	dungeon.are	fighting	60	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798757377	cmd	Astarti	48	40207	dungeon.are	fighting	60	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
+1798757380	cmd	Astarti	48	40207	dungeon.are	fighting	60	0	fight	cast	'vampiric touch'		-	-
+1798757383	cmd	Astarti	48	40207	dungeon.are	fighting	60	0	fight	cast	'chill touch'	A Death Knight turns blue and shivers. // Your chilling touch decimates A Death Knight! [-27]	-	-
+1798757386	cmd	Astarti	48	40207	dungeon.are	fighting	58	0	fight	cast	'cause serious'	Your spell hits A Death Knight. [-11]	-	-
+1798757389	cmd	Astarti	48	40207	dungeon.are	fighting	56	0	fight	cast	'chill touch'	A Death Knight turns blue and shivers. // Your chilling touch injures A Death Knight. [-15]	-	-
+1798757392	cmd	Astarti	48	40207	dungeon.are	fighting	54	0	fight	cast	'energy drain'	Your alignment has lowered by 50. // Wow....what a rush! // Your energy drain wounds A Death Knight. [-20]	-	-
+1798757396	cmd	Astarti	48	40207	dungeon.are	fighting	53	0	fight	cast	'chill touch'	A Death Knight turns blue and shivers. // Your chilling touch scratches A Death Knight. [-3]	-	-
+1798757399	cmd	Astarti	48	40207	dungeon.are	fighting	50	0	fight	cast	'cause light'	Your spell scratches A Death Knight. [-1]	-	-
+1798757402	cmd	Astarti	48	40207	dungeon.are	fighting	47	0	fight	cast	'energy drain'		-	-
