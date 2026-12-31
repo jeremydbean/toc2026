@@ -58880,3 +58880,10 @@
 1798734259	cmd	Astarti	44	40032	dungeon.are	standing	52	0	-	west		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798734260	cmd	Astarti	44	40031	dungeon.are	standing	52	0	-	west		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  This is a	-	+
 1798734261	cmd	Astarti	44	40031	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
+1798734596	cmd	Astarti	44	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798734597	cmd	Astarti	44	40031	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798734599	cmd	Astarti	44	40032	dungeon.are	standing	100	0	-	east		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798734600	cmd	Astarti	44	40033	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798734602	cmd	Astarti	44	40043	dungeon.are	standing	100	0	-	south		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1798734603	cmd	Astarti	44	40044	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A torchlit tunnel	-	+
+1798734604	cmd	Astarti	44	40044	dungeon.are	standing	99	0	-	kill	foe	Your punch misses The sailor. // The sailor parries your attack. // The sailor parries your attack.	-	-
