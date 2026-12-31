@@ -2623,5 +2623,39 @@ test("looting own corpse uses wear upgrade and ignores naked Upgrade lines from 
   yes(not has(s, "wear 'cracked stiletto'"), "does not equip cracked junk weapon from own corpse")
 end)
 
+test("gain list parses ampersand group names ('life & undeath') and walkto doesn't time out while moving", function()
+  local b = bot()
+  b.ap.running = true
+  b.ap:gmcp("Char.Status", { level = 47, class = "necromancer" })
+  b.ap.trains = 10
+  b.ap.practices = 45
+  b.room(4710)
+  b.ap:start_errand("practice", { gms = { { 4710, "soul trapper" }, { 7599, "salir" } }, gm_idx = 1 })
+  b.ap.errand.arrived = true
+  b.ap.errand.checked_gain = true
+  b.ap.gm_gains = {}
+  b.ap.reading_gain_until = b.ap:now() + 5
+  b.ap:line("life & undeath     7")
+  b.take()
+  b.ap:run_errand(b.ap:now())
+  local s = b.take()
+  yes(has(s, "gain life & undeath"), "gains full 'life & undeath' group name including ampersand")
+
+  -- Advance to Salir (7599) and simulate a 35-second walk where rooms keep changing.
+  b.ap.errand.gm_idx = 2
+  b.ap.errand.arrived = false
+  b.ap.errand.walkto_sent = false
+  b.room(39800)
+  b.take()
+  b.ap:run_errand(b.ap:now())
+  yes(has(b.take(), "walkto salir"), "starts walkto salir")
+  for step = 1, 7 do
+    b.tick(5)
+    b.room(7500 + step)
+    b.ap:run_errand(b.ap:now())
+  end
+  yes(not b.ap.errand.skip_gm, "does not time out walkto salir after 35s while still making room progress")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
