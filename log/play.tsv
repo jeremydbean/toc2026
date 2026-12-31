@@ -53892,3 +53892,47 @@
 1798709454	item	Astarti	38	40066	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798709454	cmd	Astarti	38	40066	dungeon.are	fighting	50	0	fight	cast	'cause light'	Your spell scratches The enslaved red dragon.	-	-
 1798709457	cmd	Astarti	38	40066	dungeon.are	fighting	50	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798709460	cmd	Astarti	38	40066	dungeon.are	fighting	49	0	fight	cast	'cause light'	Your spell scratches The enslaved red dragon.	-	-
+1798709464	cmd	Astarti	38	40066	dungeon.are	fighting	46	0	fight	cast	'cause light'	Your spell grazes The enslaved red dragon.	-	-
+1798709465	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=6 secs=900
+1798709467	cmd	Astarti	38	40066	dungeon.are	fighting	44	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798709470	cmd	Astarti	38	40066	dungeon.are	fighting	42	0	fight	cast	'cause light'	Your spell scratches The enslaved red dragon.	-	-
+1798709474	cmd	Astarti	38	40066	dungeon.are	fighting	42	0	fight	cast	'chill touch'	The enslaved red dragon turns blue and shivers. // Your chilling touch grazes The enslaved red dragon.	-	-
+1798709477	cmd	Astarti	38	40066	dungeon.are	fighting	41	0	fight	cast	'chill touch'	The enslaved red dragon turns blue and shivers. // Your chilling touch injures The enslaved red dragon.	-	-
+1798709480	cmd	Astarti	38	40066	dungeon.are	fighting	38	0	fight	cast	'chill touch'	Your chilling touch scratches The enslaved red dragon.	-	-
+1798709483	cmd	Astarti	38	40066	dungeon.are	fighting	38	0	fight	cast	'chill touch'	Your chilling touch injures The enslaved red dragon.	-	-
+1798709485	coin	Astarti	38	40066	dungeon.are	+1	loot	autoloot	corpse of The enslaved red dragon	3327541087
+1798709485	coin	Astarti	38	40066	dungeon.are	+74	loot	(violence)	corpse of The enslaved red dragon	3327541161
+1798709486	cmd	Astarti	38	40066	dungeon.are	standing	36	0	-	dungeon		The Burning Below, floor 3 of 4 at level 38 (4/17 cleared), 133 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4436 experience, 264 quest points.	-	+
+1798709486	cmd	Astarti	38	40065	dungeon.are	standing	36	0	-	south		A smoking corridor //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.  Vents in the floor	-	+
+1798709488	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1798709491	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'cinderweave leggings'	A) the Cinderweave leggings -- Epic, item level 38 (+1 hidden) // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798709492	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'stout circlet oak'	A) a Stout circlet of the Oak -- Magic, item level 38 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798709494	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'arcane torc branani'	A) an Arcane torc of Branani -- Magic, item level 37 // B) an amulet -- Magic, item level 17 (worn) //                        A            B	-	+
+1798709496	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'superior band'	A) a Superior band -- Magic, item level 37 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1798709497	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'plain legguards'	A) Plain legguards -- Common, item level 37 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798709499	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'doommantle cape'	A) Doommantle, a cape -- Rare, item level 37 (+1 hidden) // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798709501	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'plain jerkin'	A) a Plain jerkin -- Common, item level 36 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798709503	cmd	Astarti	38	39800	dungeon.are	standing	35	0	-	compare	'grim ring'	A) a Grim ring -- Magic, item level 36 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1798709505	cmd	Astarti	38	39800	dungeon.are	standing	35	3	-	wear	upgrade	You stop using Embercrown of Draga. // You wear a Stout circlet of the Oak on your head. // You stop using an amulet.	-	+
+1798709505	item	Astarti	38	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798709505	item	Astarti	38	39800	dungeon.are	39834	an Arcane torc of Branani	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798709505	item	Astarti	38	39800	dungeon.are	39833	a Superior band	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798709505	item	Astarti	38	39800	dungeon.are	39825	Plain legguards	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798709505	item	Astarti	38	39800	dungeon.are	39823	a Plain jerkin	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798709505	item	Astarti	38	39800	dungeon.are	39833	a Grim ring	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798709505	coin	Astarti	38	39800	dungeon.are	+5066286	other	salvage	-	3332607447
+1798709505	cmd	Astarti	38	39800	dungeon.are	standing	33	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 5p 6g 62s 86c.	-	-
+1798709506	cmd	Astarti	38	39800	dungeon.are	standing	33	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798709506	area	Astarti	38	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	6498	walkto
+1798709511	spotted	Astarti	38	4208	dresden_xmas.are	1085	herb	52	an asparagus shoot	62889	5	scatter	arrive
+1798709513	coin	Astarti	38	4208	dresden_xmas.are	-750000	spent	heal	-	3331857447
+1798709513	cmd	Astarti	38	4208	dresden_xmas.are	standing	33	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798709517	passed	Astarti	38	4207	dresden_xmas.are	1085	herb	52	an asparagus shoot	62895	6	5	scatter	4208	left
+1798709517	cmd	Astarti	38	4207	dresden_xmas.are	standing	33	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798709519	cmd	Astarti	38	4202	dresden_xmas.are	standing	33	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798709520	cmd	Astarti	38	4201	dresden_xmas.are	standing	33	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798709521	cmd	Astarti	38	2427	dresden_xmas.are	standing	33	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798709523	cmd	Astarti	38	2404	dresden_xmas.are	standing	33	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798709524	cmd	Astarti	38	2401	dresden_xmas.are	standing	33	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798709525	cmd	Astarti	38	4649	dresden_xmas.are	standing	33	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
