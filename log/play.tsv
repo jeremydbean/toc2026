@@ -56970,3 +56970,6 @@
 1798722688	cmd	Astarti	41	40076	dungeon.are	fighting	31	0	fight	cast	'vampiric touch'		-	-
 1798722703	laid	-	0	0	-	1221	herb	44	a sprig of aconite	3819	ratslair.are	scatter
 1798722703	laid	-	0	0	-	1222	herb	45	a sarsaparilla vine	3814	ratslair.are	scatter
+1798722723	item	Astarti	41	40076	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	violence_update
+1798722723	death	Astarti	41	40076	dungeon.are	mob 39811 Mirka the Stair-Bound	killer_lvl=41 last=66 magic hp_before=30 from=39811 age=0s big=66 magic from=39811 age=0s max_hp=961 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=66 burst_secs=0 cause=(violence)
+1798722723	area	Astarti	41	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	2976	death

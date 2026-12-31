@@ -4488,3 +4488,8 @@
 4488	1798711086	snapshot	committed	P6b32f0c710975566	Astarti	-	level	-	Astarti.20261231_095806.level fnv f7027143 146330 bytes	7a6a53ba
 4489	1798715137	snapshot	committed	P6b32f0c710975566	Astarti	-	level	-	Astarti.20261231_110537.level fnv 8321cb11 147438 bytes	4ea779e2
 4490	1798718241	snapshot	committed	P6b32f0c710975566	Astarti	-	level	-	Astarti.20261231_115721.level fnv 3a784145 150258 bytes	47083213
+4491	1798722723	snapshot	committed	P6b32f0c710975566	Astarti	-	prepenalty	-	Astarti.20261231_131203.prepenalty fnv 68710723 147779 bytes	de142bfc
+4492	1798722723	snapshot	committed	P6b32f0c710975566	Astarti	-	death	-	Astarti.20261231_131203.death fnv 7e47110d 147779 bytes	46aa50c2
+4493	1798722723	request	pending	P6b32f0c710975566	Astarti	death:c6b3654a301db06	death	(violence_update)	corpse c6b3654a301db06 in room 40076	32efb74b
+4494	1798722723	corpse	created	P6b32f0c710975566	Astarti	c6b3654a301db06	death	-	made in room 40076 holding 112 objects; death snapshot Astarti.20261231_131203.death	b8db8b94
+4495	1798722723	request	committed	P6b32f0c710975566	Astarti	death:c6b3654a301db06	death	-	their save reached the disk	2dcd8c25
