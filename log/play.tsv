@@ -57272,3 +57272,5 @@
 1798727561	cmd	Astarti	41	40061	dungeon.are	standing	18	0	-	west		A Healing Room //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.  This is a healing	-	+
 1798727562	cmd	Astarti	41	40061	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798727567	stall	-	0	0	-	3464ms	slowest char_update 3462ms	command - 0ms	1 players	0 more since
+1798727672	cmd	Astarti	41	40061	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798727673	cmd	Astarti	41	40061	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
