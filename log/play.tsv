@@ -57059,3 +57059,30 @@
 1798725175	census	-	0	0	-	herbs=150/150 components=99/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=9 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1798725190	laid	-	0	0	-	1263	component	60	a rakshasa's claw	9602	newthalo.are	scatter
 1798725261	session	Astarti	41	40063	dungeon.are	linkdead	11323s	+2 levels	+4812 exp	+11464208 copper	45 kills	1 deaths	0 quests	1895 commands	15 refused	coin: loot 4p 30g 10s 6c, other 12p 7g 64s 34c, spent 75g	spent on: heal 75g	exp: dungeon +4919, skilluse +36, flee -20, death -123
+1798726986	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1798726986	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798726986	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798726987	state	Astarti	41	40063	dungeon.are	lvl=41 hp=886/886 mana=3533/3533 mv=704/704 align=0 exp=83855 coin=3347486458 bank=0 qp=7868 prac=43 train=18 stash=2/50 remorts=2
+1798726987	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	score		| Name:      Astarti | Level:           41 | Class:     Necromancer | // | Played:   62 hours | Sex:           Male | Guild:           Necro | // | Age:      20 years | Race:         Human | Castle:           None |	-	+
+1798726987	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798726987	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 41 (17/18 cleared), 25 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 4919 experience, 209 quest points.	-	+
+1798726988	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798726990	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798726994	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798726999	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798727002	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798727002	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 41 (17/18 cleared), 25 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 4919 experience, 209 quest points.	-	+
+1798727003	cmd	Astarti	41	40064	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798727003	cmd	Astarti	41	40065	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798727004	cmd	Astarti	41	40066	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798727005	cmd	Astarti	41	40067	dungeon.are	standing	100	0	-	east		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798727006	cmd	Astarti	41	40075	dungeon.are	standing	100	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798727008	cmd	Astarti	41	40076	dungeon.are	standing	100	0	-	north		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.  Stepping stones hang in	-	+
+1798727009	cmd	Astarti	41	40076	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798727009	cmd	Astarti	41	40076	dungeon.are	standing	100	0	-	kill	foe	Mirka the Stair-Bound dodges your attack. // Mirka the Stair-Bound dodges your attack.	-	-
+1798727012	cmd	Astarti	41	40076	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES Mirka the Stair-Bound!	-	-
+1798727015	cmd	Astarti	41	40076	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind mauls Mirka the Stair-Bound.	-	-
+1798727017	cmd	Astarti	41	40076	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind wounds Mirka the Stair-Bound.	-	-
+1798727020	cmd	Astarti	41	40076	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES Mirka the Stair-Bound!	-	-
+1798727023	cmd	Astarti	41	40076	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind maims Mirka the Stair-Bound!	-	-
+1798727026	cmd	Astarti	41	40076	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind decimates Mirka the Stair-Bound!	-	-
