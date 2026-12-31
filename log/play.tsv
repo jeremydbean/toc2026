@@ -50185,3 +50185,14 @@
 1798692304	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	pray		You bow your head in prayer.  The world falls away in a curl of incense, and you open your eyes somewhere else. // The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the	-	+
 1798692345	refused	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	(unknown)		Huh? Did you mean CHAT?	refusal:unknown-command	-
 1798692365	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=57 mobs_fought=8 secs=900
+1798692385	cmd	Astarti	34	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798692386	cmd	Astarti	34	40031	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798692388	cmd	Astarti	34	40030	dungeon.are	standing	100	0	-	north		The foot of the hidden stair //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.  The trapdoor you came	-	+
+1798692389	cmd	Astarti	34	40034	dungeon.are	standing	100	0	-	west		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798692391	cmd	Astarti	34	40042	dungeon.are	standing	100	0	-	north		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798692392	cmd	Astarti	34	40042	dungeon.are	standing	99	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798692393	cmd	Astarti	34	40042	dungeon.are	standing	99	0	-	kill	foe	Your stab misses The sleepy pirate. // The sleepy pirate parries your attack. // The sleepy pirate dodges your attack.	-	-
+1798692395	cmd	Astarti	34	40042	dungeon.are	fighting	95	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798692396	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	14	-	say	What do I need when its pitch black? I have an oil lamp that is lit.	You say 'What do I need when its pitch black? I have an oil lamp that is lit.' // The Oracle gazes at you, then closes her eyes, considering your question.	-	-
+1798692398	cmd	Astarti	34	40042	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell wounds The sleepy pirate.	-	-
+1798692401	cmd	Astarti	34	40042	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell devastates The sleepy pirate!	-	-
