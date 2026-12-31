@@ -49694,3 +49694,15 @@
 1798691495	cmd	Ravagger	23	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798691502	cmd	Ravagger	23	39800	dungeon.are	standing	100	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
 1798691512	cmd	Ravagger	23	39800	dungeon.are	standing	100	0	-	list	marks	Hollis Vane trades for Dungeon Marks; you have 4. // [Marks] Ware // [   40] pouch    a gem pouch: 3 gems of your level.	-	+
+1798691527	area	Ravagger	23	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	32	west
+1798691527	cmd	Ravagger	23	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798691528	cmd	Ravagger	23	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798691529	cmd	Ravagger	23	2410	dresden_xmas.are	standing	100	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1798691531	cmd	Ravagger	23	2411	dresden_xmas.are	standing	100	0	-	up		It is pitch black ... 	-	-
+1798691533	cmd	Ravagger	23	2410	dresden_xmas.are	standing	100	0	-	down		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1798691534	cmd	Ravagger	23	2401	dresden_xmas.are	standing	100	0	-	down		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798691536	coin	Ravagger	23	2401	dresden_xmas.are	-1000000	spent	stolen	Santa's elf	16618763
+1798691537	cmd	Ravagger	23	2403	dresden_xmas.are	standing	100	0	-	east		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798691541	cmd	Ravagger	23	2403	dresden_xmas.are	standing	100	0	-	scan		a reindeer                         -to the North. // Tinsel the Winter Veil gift elf          -to the South. // Santa's elf                        -to the West.	-	-
+1798691543	cmd	Ravagger	23	2420	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798691544	cmd	Astarti	33	40031	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
