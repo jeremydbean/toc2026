@@ -48547,3 +48547,25 @@
 1798687585	cmd	Astarti	32	40191	dungeon.are	standing	16	0	-	sleep		You go to sleep.	-	-
 1798687740	cmd	Astarti	32	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798687741	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798687746	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798687746	cmd	Astarti	32	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798687748	cmd	Astarti	32	40193	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798687749	cmd	Astarti	32	40194	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798687751	cmd	Astarti	32	40195	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798687752	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798687753	cmd	Astarti	32	40197	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798687755	cmd	Astarti	32	40198	dungeon.are	standing	100	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798687756	cmd	Astarti	32	40198	dungeon.are	standing	100	0	-	kill	foe	A Death Knight parries your attack. // A Death Knight parries your attack.	-	-
+1798687759	cmd	Astarti	32	40198	dungeon.are	fighting	91	0	fight	cast	'cause serious'	Your spell hits A Death Knight.	-	-
+1798687761	cmd	Astarti	32	40198	dungeon.are	fighting	86	0	fight	cast	'cause serious'	Your spell mauls A Death Knight.	-	-
+1798687764	cmd	Astarti	32	40198	dungeon.are	fighting	81	0	fight	cast	'cause serious'	Your spell scratches A Death Knight.	-	-
+1798687767	cmd	Astarti	32	40198	dungeon.are	fighting	81	0	fight	cast	'cause serious'	Your spell grazes A Death Knight.	-	-
+1798687770	cmd	Astarti	32	40198	dungeon.are	fighting	73	0	fight	cast	'cause serious'	Your spell scratches A Death Knight.	-	-
+1798687773	cmd	Astarti	32	40198	dungeon.are	fighting	69	0	fight	cast	'cause serious'	Your spell scratches A Death Knight.	-	-
+1798687776	cmd	Astarti	32	40198	dungeon.are	fighting	62	0	fight	cast	'cause serious'	Your spell scratches A Death Knight.	-	-
+1798687779	cmd	Astarti	32	40198	dungeon.are	fighting	54	0	fight	cast	'cause serious'	Your spell mauls A Death Knight.	-	-
+1798687783	cmd	Astarti	32	40198	dungeon.are	fighting	54	0	fight	cast	'cause serious'	Your spell scratches A Death Knight.	-	-
+1798687786	cmd	Astarti	32	40198	dungeon.are	fighting	49	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798687789	cmd	Astarti	32	40198	dungeon.are	fighting	46	0	fight	time		It is 12 o'clock am, Day of the Sun, 27th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 03:29:49 2026	-	+
+1798687789	cmd	Astarti	32	40198	dungeon.are	fighting	46	0	fight	cast	'cause serious'	Your spell mauls A Death Knight.	-	-
+1798687792	cmd	Astarti	32	40198	dungeon.are	fighting	37	0	fight	cast	'cause serious'	Your spell hits A Death Knight.	-	-
