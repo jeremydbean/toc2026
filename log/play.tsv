@@ -58751,3 +58751,28 @@
 1798733575	cmd	Astarti	44	40032	dungeon.are	standing	13	0	-	west		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798733576	cmd	Astarti	44	40031	dungeon.are	standing	13	0	-	west		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  This is a	-	+
 1798733578	cmd	Astarti	44	40031	dungeon.are	standing	13	0	-	sleep		You go to sleep.	-	-
+1798733947	cmd	Astarti	44	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798733948	cmd	Astarti	44	40031	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798733953	cmd	Astarti	44	40031	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798733958	cmd	Astarti	44	40031	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798733958	cmd	Astarti	44	40032	dungeon.are	standing	100	0	-	east		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798733959	cmd	Astarti	44	40033	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798733961	cmd	Astarti	44	40034	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798733962	cmd	Astarti	44	40052	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798733963	cmd	Astarti	44	40052	dungeon.are	standing	100	0	-	kill	foe	Your punch misses The sailor. // The sailor dodges your attack. // Your punch misses The sailor.	-	-
+1798733966	cmd	Astarti	44	40052	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798733966	cmd	Astarti	44	40052	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798733967	cmd	Astarti	44	40052	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch mauls The sailor.	-	-
+1798733970	cmd	Astarti	44	40052	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch devastates The sailor!	-	-
+1798733973	cmd	Astarti	44	40052	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch scratches The sailor.	-	-
+1798733976	cmd	Astarti	44	40052	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch scratches The sailor.	-	-
+1798733979	cmd	Astarti	44	40052	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch mauls The sailor.	-	-
+1798733983	cmd	Astarti	44	40052	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch scratches The sailor.	-	-
+1798733986	cmd	Astarti	44	40052	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch grazes The sailor.	-	-
+1798733989	cmd	Astarti	44	40052	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch injures The sailor.	-	-
+1798733992	cmd	Astarti	44	40052	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch hits The sailor.	-	-
+1798733995	cmd	Astarti	44	40052	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch hits The sailor.	-	-
+1798733999	cmd	Astarti	44	40052	dungeon.are	fighting	100	0	fight	time		It is 4 o'clock am, Day of Thunder, 24th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 16:19:59 2026	-	+
+1798733999	cmd	Astarti	44	40052	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch hits The sailor.	-	-
+1798734002	cmd	Astarti	44	40052	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'		-	-
+1798734005	cmd	Astarti	44	40052	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch grazes The sailor.	-	-
