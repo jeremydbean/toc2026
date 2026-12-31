@@ -57763,3 +57763,7 @@
 1798729348	cmd	Astarti	42	40018	dungeon.are	standing	43	0	-	north		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798729349	cmd	Astarti	42	40018	dungeon.are	standing	43	0	-	fill	skin spring	Your container is full.	-	-
 1798729351	cmd	Astarti	42	40018	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
+1798729531	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	wizhelp		132 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
+1798729539	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	help	seal	SEAL // Syntax: seal <direction> // Toggles a wizard lock on that exit of your room.  Staff only (trust 65).	-	+
+1798729557	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	who		[70 Night   IMP   ] Eclipse is waiting to hear back on issues from you // [42 Human   Necro ] Astarti the Controller of Corpses // Players found: 2	-	-
+1798729562	session	Eclipse	70	9988	valhalla.are	quit	911s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	27 commands	0 refused	coin: none	spent on: none	exp: none
