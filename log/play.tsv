@@ -32492,3 +32492,20 @@
 1798751786	cmd	Astarti	47	40056	dungeon.are	fighting	66	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch grazes the hellhound.	-	-
 1798751789	cmd	Astarti	47	40056	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches the hellhound.	-	-
 1798751792	cmd	Astarti	47	40056	dungeon.are	fighting	64	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch hits the hellhound.	-	-
+1798751795	cmd	Astarti	47	40056	dungeon.are	fighting	64	0	fight	cast	'chill touch'	Your chilling touch scratches the hellhound.	-	-
+1798751798	cmd	Astarti	47	40056	dungeon.are	fighting	64	0	fight	cast	'chill touch'	Your chilling touch hits the hellhound.	-	-
+1798751801	cmd	Astarti	47	40056	dungeon.are	fighting	64	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch injures the hellhound.	-	-
+1798751804	cmd	Astarti	47	40056	dungeon.are	fighting	62	0	fight	time		It is 1 o'clock pm, Day of the Bull, 1st the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 21:16:44 2026	-	+
+1798751805	cmd	Astarti	47	40056	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Your chilling touch hits the hellhound.	-	-
+1798751807	cmd	Astarti	47	40056	dungeon.are	fighting	62	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch devastates the hellhound!	-	-
+1798751810	cmd	Astarti	47	40056	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch decimates the hellhound!	-	-
+1798751814	cmd	Astarti	47	40056	dungeon.are	fighting	61	0	fight	cast	'chill touch'	Your chilling touch injures the hellhound.	-	-
+1798751817	coin	Astarti	47	40056	dungeon.are	+2	loot	autoloot	corpse of the hellhound	3366411340
+1798751817	coin	Astarti	47	40056	dungeon.are	+86	loot	cast	corpse of the hellhound	3366411426
+1798751817	cmd	Astarti	47	40056	dungeon.are	fighting	60	1	fight	cast	'chill touch'	The hellhound turns blue and shivers. // Your chilling touch decimates the hellhound! // The hellhound is DEAD!!	-	+
+1798751820	cmd	Astarti	47	40056	dungeon.are	standing	60	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (15/22 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3443 experience, 128 quest points.	-	+
+1798751820	cmd	Astarti	47	40056	dungeon.are	standing	60	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798751820	cmd	Astarti	47	40048	dungeon.are	standing	60	0	-	north		A sulphur-choked passage //   The walls are streaked with soot in the shape of reaching hands.  A // channel of molten rock glows sullen red along one wall.	-	+
+1798751822	cmd	Astarti	47	40034	dungeon.are	standing	60	0	-	north		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.	-	+
+1798751823	cmd	Astarti	47	40044	dungeon.are	standing	60	0	-	west		A ruined forge //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798751824	cmd	Astarti	47	40044	dungeon.are	standing	60	0	-	cast	'cause serious' foe	Your spell injures An Ember Drake.	-	-
