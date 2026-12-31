@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798719798
+LogO 1798719856
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 217565
+Plyd 217623
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,8 +100,8 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 168 513 41
-MeleeRatio 1050 509
+SkillDamage 165 514 41
+MeleeRatio 1015 510
 Scro 22
 Room 39800
 Dungeon 262 1798715286 20817 779 455
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  563 958 2945 3577 704 704
+HMV  633 958 2999 3577 704 704
 NewGold 97
 NewPlat 3344
-NewCopp 28
+NewCopp 108
 NewSilv 79
 BankCP 0
 IntTime 1798673374
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3372
+AchKills 3373
 AchQuests 0
 AchDeaths 13
 AchExplore 0
@@ -225,7 +225,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798719798
+LastOut  1798719856
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -237,7 +237,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7868
-Exp  82676
+Exp  82776
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -266,7 +266,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 43
 Trai 18
 Tutorial 1 1828799
@@ -358,10 +358,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  40  20 -20  17          0          0
-AffD 'shield'  39  37 -20  17          0          0
-AffD 'haste'   2  47   4   2    2097152          0
-AffD 'sanctuary'  10  47   0   0        128          0
+AffD 'armor'  40  19 -20  17          0          0
+AffD 'shield'  39  36 -20  17          0          0
+AffD 'haste'   2  46   4   2    2097152          0
+AffD 'sanctuary'  10  46   0   0        128          0
 End
 
 #O
@@ -2070,6 +2070,36 @@ Cond 100
 Repd 0
 Val  41 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name cracked buckler junk~
+ShD  a Cracked buckler~
+Desc A Cracked buckler lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe cracked buckler junk provenance~ a Cracked buckler, item level 41.
+Quality: junk; made for a necromancer.
+Found by Astarti on floor 3 of Where the Stars Went Out (run 262), 2026-12-31; serial 1798719836000.
+~
+End
+
+#O
+Vnum 12
+Nest 0
+ShD  the head of A Black Guardian~
+Desc The severed head of A Black Guardian is lying here.~
+Wear -1
+Time 7
+Cost 0
+Cond 25
+Repd 0
 End
 
 #STASH
