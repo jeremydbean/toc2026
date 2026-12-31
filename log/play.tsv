@@ -53501,3 +53501,36 @@
 1798707468	cmd	Astarti	37	40036	dungeon.are	standing	53	0	-	north		A Healing Room //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.  This is a healing room.  Nothing is placed	-	+
 1798707470	cmd	Astarti	37	40036	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
 1798707665	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=7 secs=900
+1798708019	cmd	Astarti	37	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798708020	cmd	Astarti	37	40036	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798708022	cmd	Astarti	37	40041	dungeon.are	standing	100	0	-	west		A smoking fissure //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
+1798708024	cmd	Astarti	37	40043	dungeon.are	standing	100	0	-	west		A scorched tunnel //   Embers drift past on a hot wind from somewhere deeper.  Old chains hang // from the walls, their links fused together by heat.	-	+
+1798708025	cmd	Astarti	37	40047	dungeon.are	standing	100	0	-	west		A cooling lava tube //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.	-	+
+1798708026	cmd	Astarti	37	40047	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798708027	cmd	Astarti	37	40047	dungeon.are	standing	100	0	-	kill	foe	The Great Red Dragon parries your attack. // Your stab injures the Great Red Dragon. // The Great Red Dragon parries your attack.	-	-
+1798708029	cmd	Astarti	37	40047	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind injures the Great Red Dragon.	-	-
+1798708032	cmd	Astarti	37	40047	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind scratches the Great Red Dragon.	-	-
+1798708035	cmd	Astarti	37	40047	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind hits the Great Red Dragon.	-	-
+1798708038	cmd	Astarti	37	40047	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the Great Red Dragon!	-	-
+1798708041	cmd	Astarti	37	40047	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind injures the Great Red Dragon.	-	-
+1798708044	cmd	Astarti	37	40047	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind injures the Great Red Dragon.	-	-
+1798708047	cmd	Astarti	37	40047	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind devastates the Great Red Dragon!	-	-
+1798708051	cmd	Astarti	37	40047	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the Great Red Dragon!	-	-
+1798708054	cmd	Astarti	37	40047	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind grazes the Great Red Dragon.	-	-
+1798708057	cmd	Astarti	37	40047	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind hits the Great Red Dragon.	-	-
+1798708060	cmd	Astarti	37	40047	dungeon.are	fighting	88	0	fight	time		It is 3 o'clock am, Day of the Sun, 6th the Month of the Spring. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 09:07:40 2026	-	+
+1798708060	cmd	Astarti	37	40047	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind devastates the Great Red Dragon!	-	-
+1798708063	cmd	Astarti	37	40047	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind hits the Great Red Dragon.	-	-
+1798708066	cmd	Astarti	37	40047	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the Great Red Dragon!	-	-
+1798708069	cmd	Astarti	37	40047	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind maims the Great Red Dragon!	-	-
+1798708072	cmd	Astarti	37	40047	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind decimates the Great Red Dragon!	-	-
+1798708075	got	Astarti	37	40047	dungeon.are	39837	a strong healing draught	potion	37	283161	autoloot	corpse of the Great Red Dragon
+1798708075	coin	Astarti	37	40047	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	3325800582
+1798708075	coin	Astarti	37	40047	dungeon.are	+70	loot	cast	corpse of the Great Red Dragon	3325800652
+1798708075	cmd	Astarti	37	40047	dungeon.are	fighting	86	2	fight	cast	'dust devil'	Your shrieking wind MUTILATES the Great Red Dragon! // The Great Red Dragon is DEAD!! // You receive 100 experience points.	-	+
+1798708078	cmd	Astarti	37	40047	dungeon.are	standing	86	0	-	dungeon		The Burning Below, floor 2 of 4 at level 36 (18/27 cleared), 156 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798708079	cmd	Astarti	37	40047	dungeon.are	standing	86	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798708079	cmd	Astarti	37	40051	dungeon.are	standing	86	0	-	north		A smoking fissure //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1798708080	cmd	Astarti	37	40053	dungeon.are	standing	86	0	-	north		A stair going down //   The walls are streaked with soot in the shape of reaching hands.  Ash // drifts down from cracks in the ceiling like grey snow.  Steps of black	-	+
+1798708082	cmd	Astarti	37	40053	dungeon.are	standing	86	0	-	cast	'chill touch' foe	Your chilling touch grazes Fengar the Gatekeeper.	-	-
+1798708084	cmd	Astarti	37	40053	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch grazes Fengar the Gatekeeper.	-	-
