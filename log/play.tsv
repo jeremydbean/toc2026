@@ -59825,3 +59825,24 @@
 1798740425	cmd	Astarti	44	40062	dungeon.are	standing	34	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798740426	cmd	Astarti	44	40062	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
 1798740475	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
+1798740670	cmd	Astarti	44	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798740671	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798740676	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798740676	cmd	Astarti	44	40063	dungeon.are	standing	100	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798740677	cmd	Astarti	44	40064	dungeon.are	standing	100	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798740678	cmd	Astarti	44	40065	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A kennel of iron cages	-	+
+1798740680	cmd	Astarti	44	40066	dungeon.are	standing	98	0	-	south		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798740681	cmd	Astarti	44	40076	dungeon.are	standing	98	0	-	east		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798740682	cmd	Astarti	44	40076	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798740683	cmd	Astarti	44	40076	dungeon.are	standing	98	0	-	kill	foe	Your punch misses a goblin captain. // Your punch misses a goblin captain.	-	-
+1798740685	cmd	Astarti	44	40076	dungeon.are	fighting	96	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798740686	cmd	Astarti	44	40076	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch scratches a goblin captain.	-	-
+1798740689	cmd	Astarti	44	40076	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'		-	-
+1798740692	cmd	Astarti	44	40076	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch grazes a goblin captain.	-	-
+1798740695	cmd	Astarti	44	40076	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch MUTILATES a goblin captain!	-	-
+1798740698	cmd	Astarti	44	40076	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch scratches a goblin captain.	-	-
+1798740701	cmd	Astarti	44	40076	dungeon.are	fighting	94	2	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch hits a goblin captain.	-	-
+1798740705	cmd	Astarti	44	40076	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch decimates a goblin captain!	-	-
+1798740708	cmd	Astarti	44	40076	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch wounds a goblin captain.	-	-
+1798740711	cmd	Astarti	44	40076	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'		-	-
+1798740714	cmd	Astarti	44	40076	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch a goblin captain and devour his life force. // Your touch grazes a goblin captain.	-	-
