@@ -49843,3 +49843,36 @@
 1798691728	cmd	Astarti	33	40051	dungeon.are	fighting	42	0	fight	cast	'dust devil'	Your shrieking wind wounds the gangster.	-	-
 1798691730	cmd	Ravagger	23	2505	dresden_xmas.are	standing	100	0	-	list		You can't buy anything here. // Someone gestures to the small evergreen decorated behind the counter. 'Happy Winter Veil!'	-	-
 1798691731	cmd	Astarti	33	40051	dungeon.are	fighting	40	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the gangster!	-	-
+1798691734	skill	Astarti	33	40051	dungeon.are	dust devil	91	92	success	cast
+1798691734	cmd	Astarti	33	40051	dungeon.are	fighting	36	0	fight	cast	'dust devil'	Your shrieking wind injures the gangster. // You have become better at dust devil!	-	-
+1798691738	cmd	Astarti	33	40051	dungeon.are	fighting	34	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the gangster!	-	-
+1798691738	got	Astarti	33	40051	dungeon.are	39837	a strong healing draught	potion	33	252549	autoloot	corpse of the gangster
+1798691738	coin	Astarti	33	40051	dungeon.are	+1	loot	autoloot	corpse of the gangster	3310310103
+1798691738	coin	Astarti	33	40051	dungeon.are	+66	loot	(violence)	corpse of the gangster	3310310169
+1798691739	area	Ravagger	23	9400	mobfact.are	dresden_xmas.are	mobfact.are	212	east
+1798691739	cmd	Ravagger	23	9400	mobfact.are	standing	100	0	-	east		Entrance to the Mob Factory //   You find that you have entered a strange factory. This factory doesn't // make cars or computers or something - it makes mobs! The sound of	-	+
+1798691741	cmd	Astarti	33	40051	dungeon.are	standing	34	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (10/18 cleared), 186 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1798691741	cmd	Astarti	33	40051	dungeon.are	standing	34	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798691741	cmd	Astarti	33	40051	dungeon.are	standing	67	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798691742	area	Ravagger	23	2505	dresden_xmas.are	mobfact.are	dresden_xmas.are	3	west
+1798691742	cmd	Ravagger	23	2505	dresden_xmas.are	standing	100	0	-	west		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1798691743	cmd	Ravagger	23	2506	dresden_xmas.are	standing	100	0	-	north		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1798691744	cmd	Astarti	33	40037	dungeon.are	standing	67	0	-	north		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798691745	cmd	Astarti	33	40037	dungeon.are	standing	67	0	-	kill	foe	Your stab wounds the captain. // Your stab hits the captain. // The captain parries your attack.	-	-
+1798691746	cmd	Ravagger	23	2505	dresden_xmas.are	standing	100	0	-	south		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1798691748	cmd	Astarti	33	40037	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your spell grazes the captain.	-	-
+1798691748	cmd	Ravagger	23	2514	dresden_xmas.are	standing	100	0	-	west		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1798691750	cmd	Astarti	33	40037	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your spell hits the captain.	-	-
+1798691751	cmd	Ravagger	23	2514	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798691752	cmd	Ravagger	23	2481	dresden_xmas.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798691753	cmd	Astarti	33	40037	dungeon.are	fighting	65	0	fight	cast	'cause serious'	Your spell injures the captain.	-	-
+1798691754	cmd	Ravagger	23	2480	dresden_xmas.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798691756	cmd	Ravagger	23	2489	dresden_xmas.are	standing	100	0	-	north		Trinket Shop. //   You enter a small shop that is crammed with all sorts of strange things. // Exotic weapons, toys from far away lands, and all sorts of interesting	-	+
+1798691756	cmd	Astarti	33	40037	dungeon.are	fighting	62	0	fight	cast	'cause serious'	Your spell injures the captain.	-	-
+1798691758	cmd	Ravagger	23	2489	dresden_xmas.are	standing	100	0	-	list		[Lv Price] Item // [10     7p 50g] an old scroll. // [ 0     1g 38s] an oil lamp.	-	+
+1798691759	cmd	Ravagger	23	2480	dresden_xmas.are	standing	100	0	-	south		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798691759	cmd	Ravagger	23	2479	dresden_xmas.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798691759	cmd	Astarti	33	40037	dungeon.are	fighting	62	0	fight	cast	'cause serious'	Your spell hits the captain.	-	-
+1798691760	cmd	Ravagger	23	2488	dresden_xmas.are	standing	100	0	-	north		Bakery. //   The smell of baking bread assails your senses as you enter this shop.  Your // mouth begins to water as you look over the selections.	-	+
+1798691762	cmd	Ravagger	23	2488	dresden_xmas.are	standing	100	0	-	list		[Lv Price] Item // [ 0    34s 10c] a blueberry danish. // [ 0    45s 10c] Soulcrusher's sfhg cookies.	-	+
+1798691763	cmd	Astarti	33	40037	dungeon.are	fighting	58	0	fight	cast	'cause serious'	Your spell scratches the captain.	-	-
