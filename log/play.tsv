@@ -52257,3 +52257,9 @@
 1798702576	cmd	Astarti	36	40109	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798702577	cmd	Astarti	36	40111	dungeon.are	standing	100	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  A faint draught stirs	-	+
 1798702579	cmd	Astarti	36	40113	dungeon.are	standing	100	0	-	east		A fortified gate //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798702580	cmd	Astarti	36	40114	dungeon.are	standing	100	0	-	east		The bandit lord's hall //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  A throne	-	+
+1798702581	cmd	Astarti	36	40114	dungeon.are	standing	100	0	-	kill	ironjaw	Your stab maims Ironjaw Brask the Ransom-Taker! // Ironjaw Brask the Ransom-Taker dodges your attack.	-	-
+1798702584	cmd	Astarti	36	40114	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'	You touch Ironjaw Brask the Ransom-Taker and devour his life force. // Your touch hits Ironjaw Brask the Ransom-Taker.	-	-
+1798702587	cmd	Astarti	36	40114	dungeon.are	fighting	92	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798702587	cmd	Astarti	36	40114	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'		-	-
+1798702590	cmd	Astarti	36	40114	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch Ironjaw Brask the Ransom-Taker and devour his life force. // Your touch mauls Ironjaw Brask the Ransom-Taker.	-	-
