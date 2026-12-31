@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-30.1"
+AP.VERSION = "2026-12-31.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -2699,9 +2699,12 @@ function AP:line(text)
     self.tk_needed = false
     self.tk_tries = 0
     self.corpse_room = nil
+    self.looting_own_corpse_until = self:now() + 3
+    self.last_item = nil
     self:say("telekinesis retrieved my corpse: looting and re-wearing gear.")
     self:send("get all corpse")
     self:send("wear all")
+    self:send("wear upgrade")
     self:send("drop corpse")
     self:wait(2)
     return
@@ -2923,11 +2926,25 @@ function AP:line(text)
     self.last_item_picked = false
   elseif string.match(text, "^You get .+ from ") and not string.match(text, "^You get %d+ %a+ coins?")
       and not string.match(text, "^You get %d+ %a+ coins? from") then
-    self.last_item = string.match(text, "^You get (.+) from ")
-    self.last_item_picked = true
-    local low_it = self.last_item:lower()
-    if string.find(low_it, "four-leaf clover", 1, true) then self.clovers = (self.clovers or 0) + 1 end
-    if string.find(low_it, "wrapped gift", 1, true) then self.gifts = (self.gifts or 0) + 1 end
+    local from_own_corpse = self:now() &lt; (self.looting_own_corpse_until or 0)
+    if not from_own_corpse and self.char_name and self.char_name ~= "" then
+      local low_t = text:lower()
+      if string.find(low_t, "from the corpse of " .. self.char_name:lower(), 1, true) then
+        from_own_corpse = true
+      end
+    end
+    if from_own_corpse then
+      -- Ignore Upgrade: lines emitted while looting our own corpse naked;
+      -- `wear all` + `wear upgrade` handles re-equipping best gear cleanly.
+      self.last_item = nil
+      self.last_item_picked = nil
+    else
+      self.last_item = string.match(text, "^You get (.+) from ")
+      self.last_item_picked = true
+      local low_it = self.last_item:lower()
+      if string.find(low_it, "four-leaf clover", 1, true) then self.clovers = (self.clovers or 0) + 1 end
+      if string.find(low_it, "wrapped gift", 1, true) then self.gifts = (self.gifts or 0) + 1 end
+    end
   elseif string.match(text, "^You get .+%.$") and not string.match(text, "^You get %d+ %a+ coins?") then
     self.last_item = string.match(text, "^You get (.+)%.$")
     self.last_item_picked = true
@@ -3777,8 +3794,11 @@ function AP:decide(now)
     -- If we walked onto our corpse and an aggro foe engaged us immediately,
     -- grab and re-wear our gear first so we don't flee or die naked.
     if self.corpse_room and self.room == self.corpse_room then
+      self.looting_own_corpse_until = self:now() + 3
+      self.last_item = nil
       self:send("get all corpse")
       self:send("wear all")
+      self:send("wear upgrade")
       self:say("corpse looted under fire.")
       self.corpse_room = nil
       self:wait(1.5)
@@ -5165,8 +5185,11 @@ function AP:decide_dungeon(now)
 
   -- Standing on our own corpse: grab and wear gear immediately before engaging foes or leaving.
   if self.corpse_room and self.room == self.corpse_room then
+    self.looting_own_corpse_until = self:now() + 3
+    self.last_item = nil
     self:send("get all corpse")
     self:send("wear all")
+    self:send("wear upgrade")
     self:say("corpse looted; carrying on.")
     self.corpse_room = nil
     self:wait(2)
@@ -5451,8 +5474,11 @@ function AP:decide_dungeon(now)
   if self.corpse_room then
     local r = self:go_to(self.corpse_room)
     if r == true then
+      self.looting_own_corpse_until = self:now() + 3
+      self.last_item = nil
       self:send("get all corpse")
       self:send("wear all")
+      self:send("wear upgrade")
       self:say("corpse looted; carrying on.")
       self.corpse_room = nil
       self:wait(2)
