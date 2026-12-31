@@ -56305,3 +56305,15 @@
 1798719856	laid	-	0	0	-	1115	component	71	a goblin's finger	7517	astral.are	scatter
 1798719914	laid	-	0	0	-	1116	herb	37	a sprig of catnip	5550	ofcol.are	scatter
 1798719914	laid	-	0	0	-	1117	herb	42	a marjoram plant	609	ofcol.are	scatter
+1798720001	cmd	Astarti	41	40061	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798720002	cmd	Astarti	41	40061	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798720005	cmd	Astarti	41	40062	dungeon.are	standing	98	0	-	east		A chamber of silent bells //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798720006	cmd	Astarti	41	40063	dungeon.are	standing	98	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798720008	cmd	Astarti	41	40064	dungeon.are	standing	98	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798720009	cmd	Astarti	41	40064	dungeon.are	standing	98	0	-	kill	foe	Your stab wounds A Black Guardian. // Your stab mauls A Black Guardian. // Your stab wounds A Black Guardian.	-	-
+1798720012	cmd	Astarti	41	40064	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798720012	cmd	Astarti	41	40064	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS A Black Guardian!	-	-
+1798720015	cmd	Astarti	41	40064	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Black Guardian!	-	-
+1798720019	cmd	Astarti	41	40064	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS A Black Guardian!	-	-
+1798720022	cmd	Astarti	41	40064	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind scratches A Black Guardian.	-	-
+1798720025	cmd	Astarti	41	40064	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES A Black Guardian!	-	-
