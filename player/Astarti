@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798690439
+LogO 1798690496
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 188670
+Plyd 188727
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,12 +98,12 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 172 369 33
-MeleeRatio 1065 365
+SkillDamage 164 370 33
+MeleeRatio 1039 366
 Scro 22
 Room 39800
 Dungeon 260 1798689660 20817 779 455
-DRenown 988 988 0 20818 4 20817 9 0 0 20818 2974 9 9 4 4 8 1 0 6 1 0 2 150 150 -
+DRenown 992 992 0 20818 8 20817 9 0 0 20818 2974 9 9 4 4 8 1 0 6 1 0 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  461 806 2307 2897 640 640
+HMV  516 806 2445 2897 640 640
 NewGold 81
 NewPlat 3307
-NewCopp 1056
-NewSilv 4937
+NewCopp 1121
+NewSilv 9834
 BankCP 0
 IntTime 1798673374
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3228
+AchKills 3229
 AchQuests 0
 AchDeaths 13
 AchExplore 0
@@ -212,7 +212,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 63
 AchCount dungeon-runs 55
-AchCount dungeon-floors 114
+AchCount dungeon-floors 115
 AchCount dungeon-bosses 55
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 5
@@ -222,7 +222,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798690439
+LastOut  1798690496
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -233,8 +233,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6712
-Exp  66543
+QuestPnts 6842
+Exp  66761
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -263,7 +263,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 17
 Trai 10
 Tutorial 1 1828799
@@ -338,7 +338,7 @@ Sk 3 'sword'
 Sk 15 'whip'
 Sk 83 'dodge'
 Sk 1 'concoct'
-Sk 76 'meditation'
+Sk 77 'meditation'
 Sk 1 'scribe'
 Sk 75 'scrolls'
 Sk 75 'staves'
@@ -355,10 +355,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  31  14 -20  17          0          0
-AffD 'sanctuary'  23  27   0   0        128          0
-AffD 'haste'  23  27   4   2    2097152          0
-AffD 'shield'  23   4 -20  17          0          0
+AffD 'armor'  31  13 -20  17          0          0
+AffD 'sanctuary'  22  26   0   0        128          0
+AffD 'haste'  23  26   4   2    2097152          0
+AffD 'shield'  23   3 -20  17          0          0
 End
 
 #O
@@ -1937,6 +1937,39 @@ ExDe moth-eaten cape junk provenance~ a Moth-eaten cape, item level 33.
 Quality: junk; made for a necromancer.
 Found by Astarti on floor 1 of Redhand Stockade (run 260), 2026-12-31; serial 1798689921000.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name bloodgrip gauntlets rare~
+ShD  Bloodgrip gauntlets~
+Desc Bloodgrip gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  33
+Cost 2020392
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 33 -1 2 18 0 0
+Affect -1 33 -1 2 19 0 0
+Affect -1 33 -1 1 19 0 0
+ExDe bloodgrip gauntlets rare provenance~ Bloodgrip gauntlets, item level 33.
+Quality: rare; made for a monk.
+Found by Astarti on floor 1 of Redhand Stockade (run 260), 2026-12-31; serial 1798690468000.
+~
+End
+
+#O
+Vnum 39952
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
 End
 
 #STASH
