@@ -48652,3 +48652,21 @@
 1798688188	cmd	Astarti	32	40200	dungeon.are	fighting	18	0	fight	flee		A stair going down //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  A narrow stair	-	+
 1798688188	cmd	Astarti	32	40200	dungeon.are	standing	18	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (15/18 cleared), 142 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1798688189	cmd	Astarti	32	40200	dungeon.are	standing	18	0	-	cast	'vampiric touch' foe	Norrin the Watchful's claw maims you! // You sure are BLEEDING! // Norrin the Watchful's claw maims you!	-	+
+1798688192	cmd	Astarti	32	40199	dungeon.are	fighting	5	0	fight	flee		A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.	-	+
+1798688192	cmd	Astarti	32	40199	dungeon.are	standing	5	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (15/18 cleared), 142 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798688194	refused	Astarti	32	40199	dungeon.are	stunned	0	0	-	dungeon		You are too stunned to do that.	refusal:position	-
+1798688195	refused	Astarti	32	40199	dungeon.are	stunned	0	0	-	south		You are too stunned to do that.	refusal:position	-
+1798688196	death	Astarti	32	40199	dungeon.are	mob 39810 the banshee	killer_lvl=27 last=25 divine power hp_before=0 from=39810 age=0s big=39 claw from=39811 age=6s max_hp=848 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=180 burst_secs=7 cause=(violence)
+1798688196	area	Astarti	32	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	2164	death
+1798688200	cmd	Astarti	32	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798688201	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798688201	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798688204	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798688205	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798688208	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798688208	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798688211	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798688211	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798688214	cmd	Astarti	32	4216	dresden_xmas.are	standing	1	0	-	stand		You are already standing.	-	-
+1798688214	area	Astarti	32	40190	dungeon.are	dresden_xmas.are	dungeon.are	18	dungeon
+1798688214	cmd	Astarti	32	40190	dungeon.are	standing	1	0	-	dungeon	return	You make your way back down to your party. // The foot of the stair //   Water drips from the ceiling and pools between the flagstones.  Bones are	-	+
