@@ -55318,3 +55318,27 @@
 1798715952	laid	-	0	0	-	967	herb	46	a juniper berry	17300	highland.are	scatter
 1798715955	cmd	Astarti	40	40001	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798715956	cmd	Astarti	40	40001	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798715961	cmd	Astarti	40	40001	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798715965	cmd	Astarti	40	40001	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798715966	cmd	Astarti	40	40000	dungeon.are	standing	100	0	-	south		The edge of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.  The	-	+
+1798715967	cmd	Astarti	40	40004	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798715968	cmd	Astarti	40	40008	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798715970	cmd	Astarti	40	40010	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798715971	cmd	Astarti	40	40014	dungeon.are	standing	100	0	-	north		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1798715973	cmd	Astarti	40	40014	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798715973	cmd	Astarti	40	40014	dungeon.are	standing	100	0	-	kill	foe	Your stab injures a Shadow Daemon. // A Shadow Daemon dodges your attack. // A Shadow Daemon parries your attack.	-	-
+1798715976	cmd	Astarti	40	40014	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a Shadow Daemon!	-	-
+1798715978	cmd	Astarti	40	40014	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a Shadow Daemon!	-	-
+1798715981	cmd	Astarti	40	40014	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** a Shadow Daemon!	-	-
+1798715984	cmd	Astarti	40	40014	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a Shadow Daemon!	-	-
+1798715987	cmd	Astarti	40	40014	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind mauls a Shadow Daemon.	-	-
+1798715991	cmd	Astarti	40	40014	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind grazes a Shadow Daemon.	-	-
+1798715994	cmd	Astarti	40	40014	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind grazes a Shadow Daemon.	-	-
+1798715997	cmd	Astarti	40	40014	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS a Shadow Daemon!	-	-
+1798715998	got	Astarti	40	40014	dungeon.are	39828	Battleworn armguards	armor	40	612240	autoloot	corpse of a Shadow Daemon
+1798715998	coin	Astarti	40	40014	dungeon.are	+2	loot	autoloot	corpse of a Shadow Daemon	3336023320
+1798715998	coin	Astarti	40	40014	dungeon.are	+74	loot	(violence)	corpse of a Shadow Daemon	3336023394
+1798716000	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 39 (15/16 cleared), 209 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1662 experience, 0 quest points.	-	+
+1798716000	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798716004	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798716004	cmd	Astarti	40	40018	dungeon.are	standing	94	0	-	east		A gallery of frozen light //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
