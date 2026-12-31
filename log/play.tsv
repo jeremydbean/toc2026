@@ -54091,3 +54091,22 @@
 1798709948	cmd	Astarti	38	40063	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
 1798710202	cmd	Astarti	38	40063	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798710203	cmd	Astarti	38	40063	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798710208	cmd	Astarti	38	40063	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798710208	cmd	Astarti	38	40064	dungeon.are	standing	100	0	-	west		A hall of black glass //   Every so often the floor trembles, and dust sifts down.  Old chains hang // from the walls, their links fused together by heat.	-	+
+1798710209	cmd	Astarti	38	40065	dungeon.are	standing	100	0	-	north		A smoking corridor //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.  Vents in the floor	-	+
+1798710211	cmd	Astarti	38	40066	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  Embers	-	+
+1798710212	cmd	Astarti	38	40067	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1798710213	cmd	Astarti	38	40068	dungeon.are	standing	100	0	-	north		A furnace-hot vault //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1798710215	cmd	Astarti	38	40069	dungeon.are	standing	100	0	-	north		A smoking fissure //   A channel of molten rock glows sullen red along one wall.  The stink of // sulphur hangs heavy here.	-	+
+1798710216	cmd	Astarti	38	40072	dungeon.are	standing	100	0	-	east		A chamber of cracked basalt //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1798710218	cmd	Astarti	38	40073	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798710219	cmd	Astarti	38	40073	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798710219	cmd	Astarti	38	40073	dungeon.are	standing	100	0	-	kill	foe	A hellhound dodges your attack. // Your stab misses a hellhound. // Your stab misses a hellhound.	-	-
+1798710222	cmd	Astarti	38	40073	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'	You touch a hellhound and devour his life force. // Your touch grazes a hellhound.	-	-
+1798710225	cmd	Astarti	38	40073	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798710228	cmd	Astarti	38	40073	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'		-	-
+1798710231	cmd	Astarti	38	40073	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'		-	-
+1798710234	cmd	Astarti	38	40073	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'		-	-
+1798710237	cmd	Astarti	38	40073	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch a hellhound and devour his life force. // Your touch injures a hellhound.	-	-
+1798710240	cmd	Astarti	38	40073	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch a hellhound and devour his life force. // Your touch wounds a hellhound.	-	-
+1798710243	cmd	Astarti	38	40073	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'		-	-
