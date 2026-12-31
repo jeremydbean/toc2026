@@ -54716,3 +54716,11 @@
 1798713251	sightings	Astarti	39	40105	dungeon.are	mob	39810:170/170/10 39811:10/10/0 39812:2/2/0 39801:2/0/0 39800:2/0/0 4458:3/0/0 4459:1/0/0 4468:1/0/0 58:1/0/0 4456:2/0/0 4703:1/0/0 4704:1/0/0 4702:1/0/0 4701:1/0/0 7500:1/0/0 4202:2/0/0 4446:1/0/0 4201:1/0/0
 1798713251	sightings	Astarti	39	40105	dungeon.are	item	14:8/0 16:12/1 12:3/0 39800:8/7 17:5/0 15:5/0 13:6/0 8916:1/0 8918:1/0 39804:1/1
 1798713251	session	Astarti	39	40105	dungeon.are	linkdead	63598s	-16 levels	-92999 exp	-297794968 copper	584 kills	4 deaths	0 quests	13222 commands	8 refused	coin: loot 20p 72g 56s 46c, other 48p 42g 67s 60c, spent 366p 99g 31s 74c	spent on: stolen 362p, heal 4p 50g, repair 7s 42c, combine 49g 24s 32c	exp: dungeon +73545, skilluse +596, flee -850, death -248
+1798713938	area	Astarti	39	39800	dungeon.are	-	dungeon.are	-1	login
+1798713940	cmd	Astarti	39	39800	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798713941	cmd	Astarti	39	39800	dungeon.are	standing	99	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798713941	cmd	Astarti	39	39800	dungeon.are	standing	99	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798713941	state	Astarti	39	39800	dungeon.are	lvl=39 hp=933/936 mana=3410/3410 mv=688/688 align=0 exp=79043 coin=3331859018 bank=0 qp=7659 prac=39 train=16 stash=2/50 remorts=2
+1798713941	cmd	Astarti	39	39800	dungeon.are	standing	99	0	-	score		| Name:      Astarti | Level:           39 | Class:     Necromancer | // | Played:   58 hours | Sex:           Male | Guild:           Necro | // | Age:      19 years | Race:         Human | Castle:           None |	-	+
+1798713941	cmd	Astarti	39	39800	dungeon.are	standing	99	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         88%  cause serious       93%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798713942	cmd	Astarti	39	39800	dungeon.are	standing	99	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1012 (28 of the 300 a day allows earned today).  Bount	-	+
