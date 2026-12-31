@@ -49487,3 +49487,22 @@
 1798690678	cmd	Astarti	33	40039	dungeon.are	fighting	75	0	fight	cast	'cause serious'	You lost your concentration.	-	-
 1798690682	cmd	Astarti	33	40039	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch grazes a rogue noble.	-	-
 1798690685	cmd	Astarti	33	40039	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch MASSACRES a rogue noble!	-	-
+1798690688	cmd	Astarti	33	40039	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'		-	-
+1798690692	cmd	Astarti	33	40039	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'		-	-
+1798690695	cmd	Astarti	33	40039	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch hits a rogue noble.	-	-
+1798690698	cmd	Astarti	33	40039	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'		-	-
+1798690701	cmd	Astarti	33	40039	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch scratches a rogue noble.	-	-
+1798690704	cmd	Astarti	33	40039	dungeon.are	fighting	70	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch wounds a rogue noble.	-	-
+1798690705	got	Astarti	33	40039	dungeon.are	39829	a Plain kite shield	armor	33	505098	autoloot	corpse of a rogue noble
+1798690705	coin	Astarti	33	40039	dungeon.are	+505000	loot	autoloot	corpse of a rogue noble	3309804588
+1798690705	coin	Astarti	33	40039	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	3309804589
+1798690705	coin	Astarti	33	40039	dungeon.are	+60	loot	(violence)	corpse of a rogue noble	3309804649
+1798690707	cmd	Astarti	33	40039	dungeon.are	standing	71	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (2/18 cleared), 203 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798690708	cmd	Astarti	33	40039	dungeon.are	standing	71	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798690709	cmd	Astarti	33	40045	dungeon.are	standing	71	0	-	south		A barracks of filthy cots //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798690710	cmd	Astarti	33	40045	dungeon.are	standing	71	0	-	cast	'cause serious' foe	Your spell scratches the thief.	-	-
+1798690713	skill	Astarti	33	40045	dungeon.are	cause serious	87	88	success	cast
+1798690713	cmd	Astarti	33	40045	dungeon.are	fighting	69	0	fight	cast	'cause serious'	Your spell wounds the thief. // You have become better at cause serious!	-	-
+1798690716	cmd	Astarti	33	40045	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your spell mauls the thief.	-	-
+1798690719	cmd	Astarti	33	40045	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your spell scratches the thief.	-	-
+1798690722	cmd	Astarti	33	40045	dungeon.are	fighting	67	0	fight	cast	'cause serious'	You lost your concentration.	-	-
