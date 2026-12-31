@@ -34234,3 +34234,28 @@
 1798759742	cmd	Astarti	48	40207	dungeon.are	standing	100	0	-	east		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
 1798759743	cmd	Astarti	48	40209	dungeon.are	standing	100	0	-	south		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1798759744	cmd	Astarti	48	40210	dungeon.are	standing	100	0	-	south		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.  A faint draught stirs along	-	+
+1798759746	cmd	Astarti	48	40211	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.  A	-	+
+1798759747	cmd	Astarti	48	40212	dungeon.are	standing	100	0	-	west		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798759748	cmd	Astarti	48	40213	dungeon.are	standing	100	0	-	west		A stair going down //   Candle stubs line a ledge, every one burned to the stone.  The air is // cold and smells of wet stone and old incense.  A narrow stair winds down	-	+
+1798759750	cmd	Astarti	48	40220	dungeon.are	standing	100	0	-	down		Found for you: a Sound coif. // Not an upgrade: -3% toughness over a Stout coif of Devota. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798759751	cmd	Astarti	48	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798759753	cmd	Astarti	48	40221	dungeon.are	standing	100	0	-	east		A Healing Room //   The air is cold and smells of wet stone and old incense.  A draught moves // along the floor, though there is no door to let it in.  This is a healing	-	+
+1798759754	cmd	Astarti	48	40221	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798759755	cmd	Astarti	48	40222	dungeon.are	standing	100	0	-	north		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.  Old	-	+
+1798759756	cmd	Astarti	48	40222	dungeon.are	standing	99	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes A Death Knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Death Knight! [-195]	-	-
+1798759759	cmd	Astarti	48	40222	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798759759	cmd	Astarti	48	40222	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798759760	cmd	Astarti	48	40222	dungeon.are	fighting	95	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798759760	cmd	Astarti	48	40222	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-68]	-	-
+1798759763	cmd	Astarti	48	40222	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS A Death Knight! [-46]	-	-
+1798759766	cmd	Astarti	48	40222	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Death Knight! [-54]	-	-
+1798759769	cmd	Astarti	48	40222	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-69]	-	-
+1798759772	cmd	Astarti	48	40222	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind grazes A Death Knight. [-7]	-	-
+1798759775	cmd	Astarti	48	40222	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind grazes A Death Knight. [-5]	-	-
+1798759778	cmd	Astarti	48	40222	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind scratches A Death Knight. [-3]	-	-
+1798759781	cmd	Astarti	48	40222	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** A Death Knight! [-57]	-	-
+1798759784	cmd	Astarti	48	40222	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind hits A Death Knight. [-12]	-	-
+1798759787	cmd	Astarti	48	40222	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind devastates A Death Knight! [-29]	-	-
+1798759790	cmd	Astarti	48	40222	dungeon.are	fighting	88	0	fight	time		It is 4 o'clock am, Day of the Moon, 7th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 23:29:50 2026	-	+
+1798759790	cmd	Astarti	48	40222	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Death Knight! [-54]	-	-
+1798759793	cmd	Astarti	48	40222	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind decimates A Death Knight! [-26]	-	-
