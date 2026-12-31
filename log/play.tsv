@@ -34333,3 +34333,18 @@
 1798760133	cmd	Astarti	49	40221	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798760134	cmd	Astarti	49	40221	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798760136	cmd	Astarti	49	40235	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798760137	cmd	Astarti	49	40235	dungeon.are	standing	100	0	-	shove	foe north	You must learn this skill to use it.	-	-
+1798760139	cmd	Astarti	49	40235	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
+1798760143	cmd	Astarti	49	40235	dungeon.are	fighting	100	0	fight	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Corvath the Ironhide. // Your tentacle *** DEVASTATES *** Corvath the Ironhide! [-74]	-	+
+1798760146	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798760146	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798760146	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798760147	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798760147	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798760147	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the wraith! [-56]	-	-
+1798760150	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the wraith. [-18] // Your grasping hands wounds the wraith. [-20]	-	+
+1798760153	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the wraith. [-1] // Your grasping hands injures the wraith. [-13]	-	+
+1798760155	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
+1798760158	cmd	Astarti	49	40235	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798760161	cmd	Astarti	49	40235	dungeon.are	fighting	96	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch grazes the wraith. [-7]	-	-
+1798760164	cmd	Astarti	49	40235	dungeon.are	fighting	94	0	fight	cast	'cause serious'	Your spell devastates the wraith! [-30]	-	-
