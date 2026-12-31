@@ -31987,3 +31987,20 @@
 1798749453	cmd	Astarti	46	40031	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind mauls an Efreet.	-	-
 1798749456	cmd	Astarti	46	40031	dungeon.are	fighting	53	0	fight	cast	'dust devil'	Your shrieking wind MANGLES an Efreet!	-	-
 1798749459	cmd	Astarti	46	40031	dungeon.are	fighting	53	0	fight	cast	'dust devil'	Your shrieking wind hits an Efreet.	-	-
+1798749460	skill	Astarti	46	40031	dungeon.are	dodge	97	98	success	(violence)
+1798749462	got	Astarti	46	40031	dungeon.are	39837	a draught of deep healing	potion	46	352038	autoloot	corpse of an Efreet
+1798749462	coin	Astarti	46	40031	dungeon.are	+2	loot	autoloot	corpse of an Efreet	3362190444
+1798749462	coin	Astarti	46	40031	dungeon.are	+90	loot	cast	corpse of an Efreet	3362190534
+1798749462	cmd	Astarti	46	40031	dungeon.are	fighting	53	1	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** an Efreet! // An Efreet is DEAD!! // You receive 100 experience points.	-	+
+1798749465	cmd	Astarti	46	40031	dungeon.are	standing	53	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (5/22 cleared), 141 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2443 experience, 128 quest points.	-	+
+1798749465	cmd	Astarti	46	40031	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798749466	cmd	Astarti	46	40030	dungeon.are	standing	92	0	-	north		The foot of the cinder stair //   Every so often the floor trembles, and dust sifts down.  The air shimmers // with heat, and every breath burns.  The stair you came down has fallen	-	+
+1798749466	cmd	Astarti	46	40052	dungeon.are	standing	92	0	-	north		A cinder-strewn gallery //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
+1798749467	cmd	Astarti	46	40052	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798749469	cmd	Astarti	46	40030	dungeon.are	standing	92	0	-	south		The foot of the cinder stair //   Every so often the floor trembles, and dust sifts down.  The air shimmers // with heat, and every breath burns.  The stair you came down has fallen	-	+
+1798749470	cmd	Astarti	46	40037	dungeon.are	standing	92	0	-	west		A ruined forge //   Every so often the floor trembles, and dust sifts down.  The stink of // sulphur hangs heavy here.	-	+
+1798749472	cmd	Astarti	46	40039	dungeon.are	standing	92	0	-	north		A scorched tunnel //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.	-	+
+1798749473	cmd	Astarti	46	40039	dungeon.are	standing	92	0	-	cast	'vampiric touch' foe	You dodge The flaming beast from hell's attack.	-	-
+1798749475	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
+1798749476	cmd	Astarti	46	40039	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'		-	-
+1798749478	cmd	Astarti	46	40039	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch wounds The flaming beast from hell.	-	-
