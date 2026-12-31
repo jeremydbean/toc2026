@@ -57466,3 +57466,38 @@
 1798728779	state	Astarti	42	39800	dungeon.are	lvl=42 hp=930/930 mana=3557/3557 mv=712/712 align=0 exp=84288 coin=3347486702 bank=0 qp=7998 prac=44 train=19 stash=2/50 remorts=2
 1798728779	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	score		| Name:      Astarti | Level:           42 | Class:     Necromancer | // | Played:   62 hours | Sex:           Male | Guild:           Necro | // | Age:      20 years | Race:         Human | Castle:           None |	-	+
 1798728779	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798728782	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798728782	area	Astarti	42	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	5951	walkto
+1798728786	spotted	Astarti	42	2429	dresden_xmas.are	1065	herb	45	a sarsaparilla vine	10194	1	scatter	arrive
+1798728787	passed	Astarti	42	2430	dresden_xmas.are	1065	herb	45	a sarsaparilla vine	10195	1	1	scatter	2429	left
+1798728788	area	Astarti	42	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798728790	area	Astarti	42	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	walkto
+1798728793	cmd	Astarti	42	4702	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 19 training sessions and 44 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798728794	cmd	Astarti	42	4702	dresden_xmas.are	standing	100	0	-	practice		dodge               93%  meditation          80%  staves              75%   // You have 44 practice sessions left.	-	-
+1798728796	area	Eclipse	70	4702	dresden_xmas.are	dungeon.are	dresden_xmas.are	89	at
+1798728796	area	Eclipse	70	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1798728796	cmd	Eclipse	70	39800	dungeon.are	standing	100	0	-	at	astarti follow astarti	You now follow Astarti.	-	-
+1798728796	cmd	Astarti	42	4702	dresden_xmas.are	standing	100	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798728799	cmd	Astarti	42	4710	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798728800	cmd	Astarti	42	4710	dresden_xmas.are	standing	100	0	-	gain	undeath	The Soul Trapper tells you 'I do not know that skill.'	-	-
+1798728801	area	Eclipse	70	4710	dresden_xmas.are	dungeon.are	dresden_xmas.are	5	goto
+1798728801	cmd	Eclipse	70	4710	dresden_xmas.are	standing	100	0	-	goto	astarti	Central Courtyard // [Room: 4710]     [Sector: City]     [Flags: Safe] //   You are standing in the center of the courtyard. There is a fountain here, oozing the freshest, tastiest looking blood you have ever seen. Now would be a good time	-	+
+1798728801	cmd	Astarti	42	4710	dresden_xmas.are	standing	100	0	-	practice		shield              75%  shroud              75%  sanctuary           75%   // major globe         75%  rope trick          75%  cancellation        75%   // wands               75%  	-	+
+1798728803	cmd	Astarti	42	4710	dresden_xmas.are	standing	100	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798728806	cmd	Astarti	42	4721	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 19 training sessions and 44 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798728807	cmd	Astarti	42	4721	dresden_xmas.are	standing	100	0	-	practice		armor               77%  embalm              75%  skeletal hands      75%   // vampiric touch     100%  evil eye            75%  animate parts       75%   // curse               75%  poison              75%  tentacles            1%  	-	+
+1798728809	cmd	Astarti	42	4721	dresden_xmas.are	standing	100	0	-	practice	neutrality field max	You are now learned at neutrality field.	-	-
+1798728810	cmd	Astarti	42	4721	dresden_xmas.are	standing	100	0	-	practice	tentacles max	You are now learned at tentacles.	-	-
+1798728812	cmd	Astarti	42	4721	dresden_xmas.are	standing	100	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798728814	spotted	Astarti	42	4709	dresden_xmas.are	1124	component	57	a trolls fingernail	8685	1	scatter	arrive
+1798728814	passed	Astarti	42	4707	dresden_xmas.are	1124	component	57	a trolls fingernail	8685	0	1	scatter	4709	left
+1798728819	cmd	Astarti	42	4720	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 19 training sessions and 34 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798728821	cmd	Astarti	42	4720	dresden_xmas.are	standing	100	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798728823	cmd	Astarti	42	4720	dresden_xmas.are	standing	100	0	-	practice	infravision max	But there is no one here to teach you!	-	-
+1798728824	cmd	Astarti	42	4720	dresden_xmas.are	standing	100	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798728828	cmd	Astarti	42	4717	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 19 training sessions and 34 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798728830	cmd	Astarti	42	4717	dresden_xmas.are	standing	100	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798728831	cmd	Astarti	42	4717	dresden_xmas.are	standing	100	0	-	practice	infravision max	But there is no one here to teach you!	-	-
+1798728833	cmd	Astarti	42	4717	dresden_xmas.are	standing	100	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 49 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798728839	area	Astarti	42	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	49	walkto
+1798728839	area	Eclipse	70	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	38	walkto
