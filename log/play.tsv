@@ -45756,3 +45756,37 @@
 1798675041	cmd	Astarti	29	40062	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
 1798675068	stall	-	0	0	-	1025ms	slowest mobile_update 1021ms	command - 0ms	1 players	0 more since
 1798675265	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=7 secs=900
+1798675318	cmd	Astarti	29	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798675319	cmd	Astarti	29	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798675321	cmd	Astarti	29	40078	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798675322	cmd	Astarti	29	40078	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798675322	cmd	Astarti	29	40078	dungeon.are	standing	100	0	-	kill	foe	The guardian dodges your attack. // The guardian parries your attack. // The guardian parries your attack.	-	-
+1798675325	cmd	Astarti	29	40078	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch grazes The guardian.	-	-
+1798675328	cmd	Astarti	29	40078	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch grazes The guardian.	-	-
+1798675331	cmd	Astarti	29	40078	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798675333	cmd	Astarti	29	40078	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch hits The guardian.	-	-
+1798675336	cmd	Astarti	29	40078	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch injures The guardian.	-	-
+1798675339	cmd	Astarti	29	40078	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798675342	cmd	Astarti	29	40078	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch grazes The guardian.	-	-
+1798675346	cmd	Astarti	29	40078	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798675349	cmd	Astarti	29	40078	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch grazes The guardian.	-	-
+1798675352	cmd	Astarti	29	40078	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch hits The guardian.	-	-
+1798675355	cmd	Astarti	29	40078	dungeon.are	fighting	95	0	fight	time		It is 12 o'clock pm, Day of Freedom, 18th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 00:02:35 2026	-	+
+1798675355	cmd	Astarti	29	40078	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch The guardian and devour his life force. // Your touch grazes The guardian.	-	-
+1798675355	got	Astarti	29	40078	dungeon.are	39826	Cracked sandals	armor	29	296032	autoloot	corpse of The guardian
+1798675355	got	Astarti	29	40078	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of The guardian
+1798675355	coin	Astarti	29	40078	dungeon.are	+1	loot	autoloot	corpse of The guardian	3289275418
+1798675355	coin	Astarti	29	40078	dungeon.are	+50	loot	(violence)	corpse of The guardian	3289275468
+1798675358	cmd	Astarti	29	40078	dungeon.are	standing	96	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 29 (5/18 cleared), 165 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4641 experience, 271 quest points.	-	+
+1798675359	cmd	Astarti	29	40078	dungeon.are	standing	96	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798675359	cmd	Astarti	29	40062	dungeon.are	standing	96	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.  This is	-	+
+1798675360	cmd	Astarti	29	40063	dungeon.are	standing	96	0	-	south		A narrow bridge over nothing //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798675362	cmd	Astarti	29	40064	dungeon.are	standing	96	0	-	south		A spiral of hanging stones //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798675363	cmd	Astarti	29	40064	dungeon.are	standing	96	0	-	cast	'chill touch' foe	Your chilling touch scratches the guardian.	-	-
+1798675366	cmd	Astarti	29	40064	dungeon.are	fighting	93	0	fight	cast	'chill touch'	The guardian turns blue and shivers. // Your chilling touch MUTILATES the guardian!	-	-
+1798675369	cmd	Astarti	29	40064	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The guardian turns blue and shivers. // Your chilling touch hits the guardian.	-	-
+1798675372	cmd	Astarti	29	40064	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The guardian turns blue and shivers. // Your chilling touch grazes the guardian.	-	-
+1798675374	cmd	Astarti	29	40064	dungeon.are	fighting	89	0	fight	cast	'chill touch'	Your chilling touch grazes the guardian.	-	-
+1798675377	cmd	Astarti	29	40064	dungeon.are	fighting	89	0	fight	cast	'chill touch'	The guardian turns blue and shivers. // Your chilling touch wounds the guardian.	-	-
+1798675381	cmd	Astarti	29	40064	dungeon.are	fighting	88	0	fight	cast	'chill touch'	The guardian turns blue and shivers. // Your chilling touch scratches the guardian.	-	-
+1798675384	cmd	Astarti	29	40064	dungeon.are	fighting	86	0	fight	cast	'chill touch'	The guardian turns blue and shivers. // Your chilling touch injures the guardian.	-	-
