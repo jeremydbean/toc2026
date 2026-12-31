@@ -51278,3 +51278,9 @@
 1798697754	cmd	Astarti	35	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798697756	cmd	Astarti	35	40096	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798697758	cmd	Astarti	35	40100	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798697759	cmd	Astarti	35	40100	dungeon.are	standing	100	0	-	kill	foe	The drunk pirate parries your attack. // Your stab grazes The drunk pirate. // The drunk pirate parries your attack.	-	-
+1798697762	cmd	Astarti	35	40100	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798697762	cmd	Astarti	35	40100	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind grazes The drunk pirate.	-	-
+1798697765	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1798697765	cmd	Astarti	35	40100	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES The drunk pirate!	-	-
+1798697769	cmd	Astarti	35	40100	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The drunk pirate!	-	-
