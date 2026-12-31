@@ -57966,3 +57966,15 @@
 1798730736	cmd	Astarti	42	40016	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'		-	-
 1798730740	cmd	Astarti	42	40016	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'		-	-
 1798730743	cmd	Astarti	42	40016	dungeon.are	fighting	52	0	fight	cast	'vampiric touch'	You touch The pirate and devour his life force. // Your touch hits The pirate.	-	-
+1798730746	cmd	Astarti	42	40016	dungeon.are	fighting	53	0	fight	time		It is 11 o'clock pm, Day of the Moon, 21st the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 15:25:46 2026	-	+
+1798730746	cmd	Astarti	42	40016	dungeon.are	fighting	53	0	fight	cast	'vampiric touch'	You touch The pirate and devour his life force. // Your touch injures The pirate.	-	-
+1798730749	cmd	Astarti	42	40016	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'		-	-
+1798730752	cmd	Astarti	42	40016	dungeon.are	fighting	51	0	fight	cast	'vampiric touch'		-	-
+1798730755	coin	Astarti	42	40016	dungeon.are	+2	loot	autoloot	corpse of The pirate	3347466198
+1798730755	coin	Astarti	42	40016	dungeon.are	+82	loot	cast	corpse of The pirate	3347466280
+1798730755	cmd	Astarti	42	40016	dungeon.are	fighting	51	1	fight	cast	'vampiric touch'	You touch The pirate and devour his life force. // Your touch MUTILATES The pirate! // The pirate is DEAD!!	-	+
+1798730758	cmd	Astarti	42	40016	dungeon.are	standing	52	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 42 (8/17 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 820 experience, 0 quest points.	-	+
+1798730759	cmd	Astarti	42	40017	dungeon.are	standing	52	0	-	south		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798730759	cmd	Astarti	42	40018	dungeon.are	standing	52	0	-	east		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798730760	cmd	Astarti	42	40018	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
+1798730772	stall	-	0	0	-	3428ms	slowest mobile_update 3424ms	command - 0ms	1 players	0 more since
