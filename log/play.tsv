@@ -55171,3 +55171,21 @@
 1798715369	laid	-	0	0	-	943	component	67	a beholder's eye	29576	lud.are	scatter
 1798715415	laid	-	0	0	-	944	herb	44	a sprig of aconite	728	camelot.are	scatter
 1798715415	laid	-	0	0	-	945	herb	35	a sprig of angelica	713	camelot.are	scatter
+1798715423	cmd	Astarti	40	40001	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798715425	cmd	Astarti	40	40001	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798715427	cmd	Astarti	40	40000	dungeon.are	standing	100	0	-	south		The edge of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.  The	-	+
+1798715428	cmd	Astarti	40	40002	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798715429	cmd	Astarti	40	40006	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798715431	cmd	Astarti	40	40012	dungeon.are	standing	100	0	-	south		A gallery of frozen light //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1798715432	cmd	Astarti	40	40012	dungeon.are	standing	100	0	-	kill	foe	Your stab misses an Orgeem Imp. // Your stab wounds an Orgeem Imp. // Your stab scratches an Orgeem Imp.	-	-
+1798715435	cmd	Astarti	40	40012	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798715438	cmd	Astarti	40	40012	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798715441	cmd	Astarti	40	40012	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798715444	cmd	Astarti	40	40012	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798715444	cmd	Astarti	40	40012	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch an Orgeem Imp and devour his life force. // Your touch scratches an Orgeem Imp.	-	-
+1798715447	cmd	Astarti	40	40012	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch an Orgeem Imp and devour his life force. // Your touch injures an Orgeem Imp.	-	-
+1798715451	cmd	Astarti	40	40012	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch an Orgeem Imp and devour his life force. // Your touch grazes an Orgeem Imp.	-	-
+1798715454	cmd	Astarti	40	40012	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch an Orgeem Imp and devour his life force. // Your touch scratches an Orgeem Imp.	-	-
+1798715457	cmd	Astarti	40	40012	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch an Orgeem Imp and devour his life force. // Your touch grazes an Orgeem Imp.	-	-
+1798715460	cmd	Astarti	40	40012	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch an Orgeem Imp and devour his life force. // Your touch hits an Orgeem Imp.	-	-
+1798715463	cmd	Astarti	40	40012	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'	You touch an Orgeem Imp and devour his life force. // Your touch scratches an Orgeem Imp.	-	-
