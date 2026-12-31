@@ -57368,3 +57368,12 @@
 1798727875	cmd	Astarti	42	40092	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
 1798727875	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
 1798728106	cmd	Astarti	42	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798728107	cmd	Astarti	42	40092	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798728109	cmd	Astarti	42	40093	dungeon.are	standing	100	0	-	north		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Light bends around // the corners of the room and pools on the ceiling.  The stones here	-	+
+1798728111	cmd	Astarti	42	40094	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A cavern lit by dead stars	-	+
+1798728112	cmd	Astarti	42	40094	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798728112	cmd	Astarti	42	40094	dungeon.are	standing	98	0	-	kill	foe	The lost soul dodges your attack. // The lost soul parries your attack. // The lost soul dodges your attack.	-	-
+1798728115	cmd	Astarti	42	40094	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind maims the lost soul!	-	-
+1798728118	cmd	Astarti	42	40094	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind hits the lost soul.	-	-
+1798728121	cmd	Astarti	42	40094	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind injures the lost soul.	-	-
+1798728124	cmd	Astarti	42	40094	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind scratches the lost soul.	-	-
