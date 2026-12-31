@@ -2657,5 +2657,44 @@ test("gain list parses ampersand group names ('life & undeath') and walkto doesn
   yes(not b.ap.errand.skip_gm, "does not time out walkto salir after 35s while still making room progress")
 end)
 
+test("attack_spell probes top spells on each target and locks onto highest observed damage", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Char.Status", { level = 47, class = "necromancer" })
+  b.ap:gmcp("Char.Vitals", { hp = 500, maxhp = 500, mana = 600, maxmana = 600 })
+  b.ap.spells = {
+    ["tentacles"]      = { level = 42, mana = 70 },
+    ["shock sphere"]   = { level = 15, mana = 30 },
+    ["skeletal hands"] = { level = 13, mana = 18 },
+    ["vampiric touch"] = { level = 10, mana = 20 },
+  }
+  b.ap:gmcp("Char.Target", { fighting = true, name = "A Death Knight", damage = 0 })
+  b.take()
+
+  -- Probe 1: highest theoretical spell -> tentacles (say it deals 420 dmg)
+  b.tick(4)
+  eq(b.take()[1], "cast 'tentacles'", "probes tentacles first")
+  b.ap:gmcp("Char.Target", { fighting = true, name = "A Death Knight", damage = 420 })
+
+  -- Probe 2: second theoretical spell -> shock sphere (deals 190 dmg)
+  b.tick(4)
+  eq(b.take()[1], "cast 'shock sphere'", "probes shock sphere second")
+  b.ap:gmcp("Char.Target", { fighting = true, name = "A Death Knight", damage = 610 })
+
+  -- Probe 3: third theoretical spell -> skeletal hands (0 dmg — negative immune!)
+  b.tick(4)
+  eq(b.take()[1], "cast 'skeletal hands'", "probes skeletal hands third")
+  b.ap:gmcp("Char.Target", { fighting = true, name = "A Death Knight", damage = 610 })
+
+  -- Now all top 3 are measured: locks onto tentacles (420 > 190 > 0)!
+  b.tick(4)
+  eq(b.take()[1], "cast 'tentacles'", "locks onto highest observed damage spell (tentacles)")
+
+  -- If mana drops below 70 (can't cast tentacles), picks shock sphere (190) over immune skeletal hands (0)!
+  b.ap:gmcp("Char.Vitals", { hp = 500, maxhp = 500, mana = 50, maxmana = 600 })
+  b.tick(4)
+  eq(b.take()[1], "cast 'shock sphere'", "falls back to shock sphere (190 dmg) instead of immune skeletal hands (0 dmg)")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
