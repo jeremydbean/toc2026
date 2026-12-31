@@ -54913,3 +54913,37 @@
 1798714428	laid	-	0	0	-	908	component	86	an inert gelatinous cube	17135	highland.are	scatter
 1798714432	cmd	Astarti	39	40001	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798714433	cmd	Astarti	39	40001	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798714438	cmd	Astarti	39	40001	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798714438	cmd	Astarti	39	40005	dungeon.are	standing	100	0	-	north		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1798714439	cmd	Astarti	39	40001	dungeon.are	standing	100	0	-	south		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.  This is a	-	+
+1798714441	cmd	Astarti	39	40000	dungeon.are	standing	100	0	-	south		The edge of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.  The	-	+
+1798714442	cmd	Astarti	39	40003	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798714444	cmd	Astarti	39	40003	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798714444	cmd	Astarti	39	40003	dungeon.are	standing	100	0	-	kill	foe	The Guardian dodges your attack. // The Guardian dodges your attack. // The Guardian parries your attack.	-	-
+1798714447	cmd	Astarti	39	40003	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch MUTILATES The Guardian!	-	-
+1798714450	cmd	Astarti	39	40003	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'		-	-
+1798714452	cmd	Astarti	39	40003	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'		-	-
+1798714455	cmd	Astarti	39	40003	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch maims The Guardian!	-	-
+1798714458	cmd	Astarti	39	40003	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch decimates The Guardian!	-	-
+1798714462	cmd	Astarti	39	40003	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798714465	cmd	Astarti	39	40003	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch wounds The Guardian.	-	-
+1798714468	cmd	Astarti	39	40003	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798714471	cmd	Astarti	39	40003	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch scratches The Guardian.	-	-
+1798714474	cmd	Astarti	39	40003	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch wounds The Guardian.	-	-
+1798714477	cmd	Astarti	39	40003	dungeon.are	fighting	95	0	fight	time		It is 1 o'clock pm, Day of Thunder, 10th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 10:54:37 2026	-	+
+1798714478	cmd	Astarti	39	40003	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch grazes The Guardian.	-	-
+1798714481	cmd	Astarti	39	40003	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'		-	-
+1798714484	cmd	Astarti	39	40003	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch devastates The Guardian!	-	-
+1798714487	cmd	Astarti	39	40003	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798714490	cmd	Astarti	39	40003	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'		-	-
+1798714493	got	Astarti	39	40003	dungeon.are	39831	a Sturdy belt	armor	39	596934	autoloot	corpse of The Guardian
+1798714493	got	Astarti	39	40003	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of The Guardian
+1798714493	coin	Astarti	39	40003	dungeon.are	+2	loot	autoloot	corpse of The Guardian	3336022486
+1798714493	coin	Astarti	39	40003	dungeon.are	+76	loot	cast	corpse of The Guardian	3336022562
+1798714493	cmd	Astarti	39	40003	dungeon.are	fighting	94	1	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch devastates The Guardian! // The Guardian is DEAD!!	-	+
+1798714496	cmd	Astarti	39	40003	dungeon.are	standing	96	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 39 (4/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 491 experience, 0 quest points.	-	+
+1798714496	cmd	Astarti	39	40003	dungeon.are	standing	96	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798714497	cmd	Astarti	39	40007	dungeon.are	standing	96	0	-	south		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798714498	cmd	Astarti	39	40007	dungeon.are	standing	96	0	-	kill	foe	An Orgeem Imp dodges your attack. // Your stab misses an Orgeem Imp. // Your stab mauls an Orgeem Imp.	-	-
+1798714501	cmd	Astarti	39	40007	dungeon.are	fighting	93	0	fight	cast	'chill touch'	An Orgeem Imp turns blue and shivers. // Your chilling touch grazes an Orgeem Imp.	-	-
+1798714504	cmd	Astarti	39	40007	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch scratches an Orgeem Imp.	-	-
