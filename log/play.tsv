@@ -50558,3 +50558,25 @@
 1798693111	cmd	Ravagger	23	323	plains.are	standing	94	0	-	east		The steep foothills //   You walk in the steep foothills. It is rather hard to move here. // To the north you can see a grassy valley with wildflowers. To the west 	-	+
 1798693114	cmd	Ravagger	23	323	plains.are	standing	99	0	-	consider	dr	They're not here.	-	-
 1798693118	cmd	Ravagger	23	323	plains.are	standing	99	0	-	consider	dru	They're not here.	-	-
+1798693123	cmd	Ravagger	23	323	plains.are	standing	99	0	-	consider	aru	They're not here.	-	-
+1798693124	cmd	Ravagger	23	323	plains.are	standing	99	0	-	look		It is pitch black ... 	-	-
+1798693127	cmd	Ravagger	23	323	plains.are	standing	99	0	-	equipment		You are using: // <used as light>     something. // <worn on finger>    something.	-	+
+1798693128	cmd	Ravagger	23	323	plains.are	standing	99	0	-	inventory		You are carrying: //      Nothing.	-	-
+1798693131	cmd	Ravagger	23	330	plains.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693133	cmd	Ravagger	23	322	plains.are	standing	99	0	-	east		It is pitch black ... 	-	-
+1798693135	cmd	Ravagger	23	324	plains.are	standing	99	0	-	north		It is pitch black ... 	-	-
+1798693136	area	Ravagger	23	45	connect.are	plains.are	connect.are	25	north
+1798693136	cmd	Ravagger	23	45	connect.are	standing	99	0	-	north		It is pitch black ... 	-	-
+1798693137	area	Ravagger	23	324	plains.are	connect.are	plains.are	1	south
+1798693137	cmd	Ravagger	23	324	plains.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693139	cmd	Ravagger	23	322	plains.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693139	cmd	Ravagger	23	320	plains.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693139	cmd	Ravagger	23	315	plains.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693140	cmd	Ravagger	23	300	plains.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693140	area	Ravagger	23	3904	dresden_xmas.are	plains.are	dresden_xmas.are	3	south
+1798693140	cmd	Ravagger	23	3904	dresden_xmas.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693143	cmd	Ravagger	23	3903	dresden_xmas.are	standing	99	0	-	west		It is pitch black ... 	-	-
+1798693143	cmd	Ravagger	23	3902	dresden_xmas.are	standing	99	0	-	west		It is pitch black ... 	-	-
+1798693144	cmd	Ravagger	23	3901	dresden_xmas.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693145	cmd	Ravagger	23	3900	dresden_xmas.are	standing	99	0	-	south		It is pitch black ... 	-	-
+1798693145	cmd	Ravagger	23	2439	dresden_xmas.are	standing	99	0	-	south		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
