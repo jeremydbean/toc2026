@@ -58097,3 +58097,34 @@
 1798731611	cmd	Astarti	42	40013	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind mauls the Captain.	-	-
 1798731614	cmd	Astarti	42	40013	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the Captain!	-	-
 1798731617	cmd	Astarti	42	40013	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind mauls the Captain.	-	-
+1798731620	coin	Astarti	42	40013	dungeon.are	+2	loot	autoloot	corpse of the Captain	3347466440
+1798731620	coin	Astarti	42	40013	dungeon.are	+82	loot	cast	corpse of the Captain	3347466522
+1798731620	cmd	Astarti	42	40013	dungeon.are	fighting	69	1	fight	cast	'dust devil'	Your shrieking wind wounds the Captain. // The Captain is DEAD!! // You receive 110 experience points.	-	+
+1798731623	cmd	Astarti	42	40013	dungeon.are	standing	69	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 42 (11/17 cleared), 195 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1130 experience, 0 quest points.	-	+
+1798731623	cmd	Astarti	42	39800	dungeon.are	standing	69	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798731624	cmd	Astarti	42	39800	dungeon.are	standing	69	0	-	compare	'cracked jerkin'	A) a Cracked jerkin -- Junk, item level 42 // B) a Moth-eaten breastplate -- Junk, item level 42 (worn) //                        A            B	-	+
+1798731626	cmd	Astarti	42	39800	dungeon.are	standing	69	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798731626	item	Astarti	42	39800	dungeon.are	39823	a Cracked jerkin	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798731626	coin	Astarti	42	39800	dungeon.are	+642852	other	salvage	-	3348109374
+1798731626	cmd	Astarti	42	39800	dungeon.are	standing	69	0	-	salvage	magic all	Mirabel breaks a Cracked jerkin down at her bench. // 1 piece: 64g 28s 52c.	-	-
+1798731627	cmd	Astarti	42	39800	dungeon.are	standing	69	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798731627	area	Astarti	42	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2707	walkto
+1798731628	rare-seen	Astarti	42	2401	dresden_xmas.are	hermie	98	1324	arrive
+1798731630	cmd	Astarti	42	2401	dresden_xmas.are	standing	69	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You feel righteous.	-	+
+1798731632	rare-passed	Astarti	42	4649	dresden_xmas.are	hermie	98	1324	4	left
+1798731632	cmd	Astarti	42	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798731634	area	Astarti	42	39800	dungeon.are	dresden_xmas.are	dungeon.are	7	east
+1798731634	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798731635	cmd	Astarti	42	40013	dungeon.are	standing	100	0	-	dungeon	return	You step back through your portal. // A narrow smugglers' passage //   Somewhere a dog barks, and somebody curses it into silence.  A wanted	-	+
+1798731638	cmd	Astarti	42	40013	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798731640	got	Astarti	42	40013	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798731640	cmd	Astarti	42	40013	dungeon.are	standing	100	0	-	get	all	You get a tattered dungeon map.	-	-
+1798731641	cmd	Astarti	42	40012	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1798731642	cmd	Astarti	42	40012	dungeon.are	standing	100	0	-	cast	'dust devil' foe	Your shrieking wind devastates An Assassin!	-	-
+1798731645	cmd	Astarti	42	40012	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind injures An Assassin.	-	-
+1798731647	cmd	Astarti	42	40012	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind hits An Assassin.	-	-
+1798731650	cmd	Astarti	42	40012	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind wounds An Assassin.	-	-
+1798731653	cmd	Astarti	42	40012	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind grazes An Assassin.	-	-
+1798731656	cmd	Astarti	42	40012	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** An Assassin!	-	-
+1798731659	cmd	Astarti	42	40012	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind grazes An Assassin.	-	-
+1798731662	cmd	Astarti	42	40012	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS An Assassin!	-	-

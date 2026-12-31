@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798731608
+LogO 1798731660
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 229375
+Plyd 229427
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,7 +100,7 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 243 539 42
+SkillDamage 253 540 42
 MeleeRatio 1106 522
 Scro 22
 Room 39800
@@ -116,11 +116,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  735 930 3385 3557 712 712
-NewGold 46
-NewPlat 3347
-NewCopp 838
-NewSilv 56
+HMV  867 930 3459 3557 712 712
+NewGold 10
+NewPlat 3348
+NewCopp 74
+NewSilv 93
 BankCP 0
 IntTime 1798673374
 IntTotal 0
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3398
+AchKills 3399
 AchQuests 0
 AchDeaths 14
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798731608
+LastOut  1798731660
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -238,9 +238,10 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7998
-Exp  85314
+Exp  85424
 Act  65788
-AfBy 2097280
+AfBy 3678908
+AfBy2 4106
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -273,11 +274,13 @@ Trai 19
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
+Save  -12
 Alig  0
-ACs 15 15 15 15
+Hit   39
+Dam   45
+ACs -10 -10 -10 -10
 Attr 13 13 13 13 13 9
-AMod 0 0 0 4 0 0
+AMod 19 15 15 19 15 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Controller of Corpses~
 Pnts 5080
@@ -357,10 +360,46 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  38   7 -20  17          0          0
-AffD 'shield'  36  25 -20  17          0          0
-AffD 'haste'  27  15   4   2    2097152          0
-AffD 'sanctuary'  20  15   0   0        128          0
+AffD 'empower'  42  29  50  16          0          0
+AffD 'empower'  42  29 -100  17          0          0
+AffD 'empower'  41  29  20  19          0          0
+AffD 'empower'  42  29  20  18          0          0
+AffD 'empower'  42  29  15   5          0          0
+AffD 'empower'  42  29  11   2          0          0
+AffD 'empower'  42  29  15   4          0          0
+AffD 'empower'  42  29  15   3          0          0
+AffD 'giant strength'  42  29  15   1          0          0
+AffD 'divine protection'  42  29   0   0          0       4096
+AffD 'fire shield'  42  29   0   0          0          8
+AffD 'protection evil'  42  29   0   0       8192          0
+AffD 'pass door'  42  29   0   0    1048576          0
+AffD 'fly'  41  29   0   0     524288          0
+AffD 'haste'  41  29   4   2    2097152          0
+AffD 'sanctuary'  42  29   0   0        128          0
+AffD 'empower'  42  29   0   0          0          0
+AffD 'shroud'  70  29 -35  17          0          0
+AffD 'power gloves'  70  29  14  19          0          0
+AffD 'detect evil'  70  29   0   0          4          0
+AffD 'detect good'  69  29   0   0          0          2
+AffD 'detect magic'  70  29   0   0         16          0
+AffD 'detect hidden'  70  29   0   0         32          0
+AffD 'detect invis'  69  29   0   0          8          0
+AffD 'infravision'  70  29   0   0        512          0
+AffD 'frenzy'  70  29 110  17          0          0
+AffD 'frenzy'  70  29  11  19          0          0
+AffD 'frenzy'  70  29  11  18          0          0
+AffD 'giant strength'  70  29   4   1          0          0
+AffD 'divine protection'  70  29   0   0          0       4096
+AffD 'fire shield'  70  29   0   0          0          8
+AffD 'protection evil'  69  29   0   0       8192          0
+AffD 'pass door'  70  29   0   0    1048576          0
+AffD 'fly'  70  29   0   0     524288          0
+AffD 'bless'  70  29  -8  24          0          0
+AffD 'bless'  70  29   8  18          0          0
+AffD 'armor'  38  29 -20  17          0          0
+AffD 'shield'  36  29 -20  17          0          0
+AffD 'haste'  26  29   4   2    2097152          0
+AffD 'sanctuary'  20  29   0   0        128          0
 End
 
 #O
@@ -453,24 +492,6 @@ Cost 10000
 Cond 100
 Repd 0
 Spell 1 'word of recall'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked jerkin junk~
-ShD  a Cracked jerkin~
-Desc A Cracked jerkin lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked jerkin junk provenance~ a Cracked jerkin, item level 42.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 263), 2026-12-31; serial 1798729040000.
-~
 End
 
 #O
