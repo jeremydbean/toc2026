@@ -59449,3 +59449,26 @@
 1798739071	cmd	Astarti	44	40063	dungeon.are	standing	49	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 44 (4/26 cleared), 71 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1798739071	cmd	Astarti	44	40062	dungeon.are	standing	49	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798739072	cmd	Astarti	44	40062	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1798739166	cmd	Astarti	44	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798739167	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798739169	cmd	Astarti	44	40063	dungeon.are	standing	100	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798739170	cmd	Astarti	44	40064	dungeon.are	standing	100	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798739172	cmd	Astarti	44	40064	dungeon.are	standing	99	0	-	cast	'chill touch' foe	Your chilling touch wounds The swashbuckler.	-	-
+1798739174	cmd	Astarti	44	40064	dungeon.are	fighting	99	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch maims The swashbuckler!	-	-
+1798739177	cmd	Astarti	44	40064	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch hits The swashbuckler.	-	-
+1798739180	cmd	Astarti	44	40064	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch hits The swashbuckler.	-	-
+1798739183	cmd	Astarti	44	40064	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Your chilling touch scratches The swashbuckler.	-	-
+1798739186	cmd	Astarti	44	40064	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch scratches The swashbuckler.	-	-
+1798739189	cmd	Astarti	44	40064	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch grazes The swashbuckler.	-	-
+1798739192	cmd	Astarti	44	40064	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch decimates The swashbuckler!	-	-
+1798739195	cmd	Astarti	44	40064	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch scratches The swashbuckler.	-	-
+1798739198	cmd	Astarti	44	40064	dungeon.are	fighting	89	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch mauls The swashbuckler.	-	-
+1798739201	cmd	Astarti	44	40064	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch hits The swashbuckler.	-	-
+1798739205	cmd	Astarti	44	40064	dungeon.are	fighting	87	0	fight	time		It is 7 o'clock pm, Day of the Sun, 27th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 17:46:45 2026	-	+
+1798739205	cmd	Astarti	44	40064	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch grazes The swashbuckler.	-	-
+1798739208	cmd	Astarti	44	40064	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch grazes The swashbuckler.	-	-
+1798739211	cmd	Astarti	44	40064	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch injures The swashbuckler.	-	-
+1798739214	cmd	Astarti	44	40064	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch injures The swashbuckler.	-	-
+1798739217	cmd	Astarti	44	40064	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch maims The swashbuckler!	-	-
+1798739220	cmd	Astarti	44	40064	dungeon.are	fighting	85	0	fight	cast	'chill touch'	Your chilling touch grazes The swashbuckler.	-	-
+1798739224	cmd	Astarti	44	40064	dungeon.are	fighting	84	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch scratches The swashbuckler.	-	-
