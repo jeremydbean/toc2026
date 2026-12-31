@@ -48845,3 +48845,50 @@
 1798688343	item	Astarti	32	40198	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=60 cond=100 inside=0	dungeon
 1798688343	cmd	Astarti	32	39800	dungeon.are	standing	72	27	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798688348	cmd	Astarti	32	39800	dungeon.are	standing	72	0	-	compare	'rusted sandals'	A) Rusted sandals -- Junk, item level 31 // B) Dusktread boots -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798688350	cmd	Astarti	32	39800	dungeon.are	standing	74	0	-	compare	'fine legguards'	A) Fine legguards -- Common, item level 30 // B) Fine greaves -- Common, item level 31 (worn) //                        A            B	-	+
+1798688351	cmd	Astarti	32	39800	dungeon.are	standing	74	0	-	compare	amulet	A) an amulet -- Magic, item level 17 // B) a Rusted amulet -- Junk, item level 30 (worn) //                        A            B	-	+
+1798688353	cmd	Astarti	32	39800	dungeon.are	standing	74	0	-	compare	'ironcuff bracer'	A) Ironcuff, a bracer -- Rare, item level 16 // B) a Cracked bracer -- Junk, item level 30 (worn) //                        A            B	-	+
+1798688355	cmd	Astarti	32	39800	dungeon.are	standing	74	0	-	compare	'runecharm dresden'	A) Runecharm of Dresden -- Epic, item level 25 (+1 hidden) // B) a Rusted amulet -- Junk, item level 30 (worn) //                        A            B	-	+
+1798688356	cmd	Astarti	32	39800	dungeon.are	standing	74	0	-	compare	'embercrown draga'	A) Embercrown of Draga -- Epic, item level 6 // B) a Sound helm -- Common, item level 31 (worn) //                        A            B	-	+
+1798688358	cmd	Astarti	32	39800	dungeon.are	standing	74	0	-	compare	'battleworn signet'	A) a Battleworn signet -- Junk, item level 30 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1798688359	cmd	Astarti	32	39800	dungeon.are	standing	74	4	-	wear	upgrade	You stop using Sturdy gauntlets. // You wear Gauntlets of the Iron Choir on your hands. // You stop using Nightmantle, a cape.	-	+
+1798688360	item	Astarti	32	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39824	a Sound helm	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39826	Rusted sandals	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39827	Fine gauntlets	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39834	a Lucky amulet of Devota	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39825	Fine greaves	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39829	a Superior kite shield	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39825	Fine legguards	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39832	a Cracked bracer	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39826	Lucky sabatons	type=armor level=3 worn=0 nested=0 timer=0 cond=93 inside=0	salvage
+1798688360	item	Astarti	32	39800	dungeon.are	39833	a Battleworn signet	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798688360	coin	Astarti	32	39800	dungeon.are	+5647920	other	salvage	-	3307814064
+1798688360	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 5p 64g 79s 20c.	-	-
+1798688360	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	remove	'dusktread boots'	You stop using Dusktread boots.	-	-
+1798688360	item	Astarti	32	39800	dungeon.are	39942	a cut sapphire	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798688360	cmd	Astarti	32	39800	dungeon.are	standing	80	0	-	socket	'cut sapphire' 'dusktread boots'	Mirabel sets a cut sapphire with a few quick turns of her pliers. // Dusktread boots has 1 socket: //   1) a cut sapphire	-	-
+1798688360	cmd	Astarti	32	39800	dungeon.are	standing	80	0	-	wear	'dusktread boots'	You wear Dusktread boots on your feet.	-	-
+1798688362	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	remove	'champions ring sage'	You stop using a Champion's ring of the Sage.	-	-
+1798688362	item	Astarti	32	39800	dungeon.are	39952	a cut gloomstone	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798688362	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	socket	'cut gloomstone' 'champions ring sage'	Mirabel sets a cut gloomstone with a few quick turns of her pliers. // A Champion's ring of the Sage has 1 socket: //   1) a cut gloomstone	-	-
+1798688362	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	wear	'champions ring sage'	You wear a Champion's ring of the Sage on your left finger.	-	-
+1798688364	state	Astarti	32	39800	dungeon.are	lvl=32 hp=633/797 mana=2792/2813 mv=632/632 align=0 exp=64763 coin=3307814064 bank=0 qp=6702 prac=15 train=9 stash=2/50 remorts=2
+1798688364	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	score		| Name:      Astarti | Level:           32 | Class:     Necromancer | // | Played:   51 hours | Sex:           Male | Guild:           Necro | // | Age:      19 years | Race:         Human | Castle:           None |	-	+
+1798688364	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         84%  cause serious       82%   // chill touch        100%  butcher             75%  bewitch weapon      75%  	-	+
+1798688367	cmd	Astarti	32	39800	dungeon.are	standing	79	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798688367	area	Astarti	32	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	153	walkto
+1798688373	area	Astarti	32	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798688375	area	Astarti	32	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	walkto
+1798688377	cmd	Astarti	32	4702	dresden_xmas.are	standing	79	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 9 training sessions and 15 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798688378	cmd	Astarti	32	4702	dresden_xmas.are	standing	79	0	-	practice		dodge               82%  meditation          76%  staves              75%   // You have 15 practice sessions left.	-	-
+1798688381	cmd	Astarti	32	4702	dresden_xmas.are	standing	79	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798688383	cmd	Astarti	32	4710	dresden_xmas.are	standing	79	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798688384	cmd	Astarti	32	4710	dresden_xmas.are	standing	79	0	-	gain	undeath	The Soul Trapper tells you 'I do not know that skill.'	-	-
+1798688386	cmd	Astarti	32	4710	dresden_xmas.are	standing	79	0	-	practice		shield              75%  shroud              75%  major globe          1%   // cancellation        75%  wands               75%   // You have 15 practice sessions left.	-	-
+1798688387	cmd	Astarti	32	4710	dresden_xmas.are	standing	79	0	-	practice	major globe max	You are now learned at major globe.	-	-
+1798688390	cmd	Astarti	32	4710	dresden_xmas.are	standing	79	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798688392	cmd	Astarti	32	4721	dresden_xmas.are	standing	79	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 9 training sessions and 13 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798688393	cmd	Astarti	32	4721	dresden_xmas.are	standing	79	0	-	practice		armor               75%  embalm              75%  skeletal hands      75%   // vampiric touch     100%  evil eye            75%  animate parts       75%   // curse               75%  poison              75%  cause light         84%  	-	+
+1798688396	cmd	Astarti	32	4721	dresden_xmas.are	standing	79	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798688403	cmd	Astarti	32	4720	dresden_xmas.are	standing	81	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 9 training sessions and 13 practices (GAIN CONVERT: 10 practices for one s	-	+
