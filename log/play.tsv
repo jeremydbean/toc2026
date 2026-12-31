@@ -49668,3 +49668,13 @@
 1798691426	cmd	Ravagger	23	4208	dresden_xmas.are	standing	97	0	-	who		[23 Human   Monk  ] Ravagger the Monk of the Mind // [33 Human   Necro ] Astarti the Consumer of Souls // Players found: 2	-	-
 1798691432	passed	Ravagger	23	4207	dresden_xmas.are	1085	herb	52	an asparagus shoot	44810	49	4	scatter	4208	left
 1798691432	cmd	Ravagger	23	4207	dresden_xmas.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798691439	cmd	Ravagger	23	4207	dresden_xmas.are	standing	100	0	-	heal		You can't do that here -- there is no healer.	-	-
+1798691441	cmd	Ravagger	23	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798691444	refused	Ravagger	23	4202	dresden_xmas.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1798691444	refused	Ravagger	23	4202	dresden_xmas.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1798691447	cmd	Ravagger	23	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798691448	cmd	Ravagger	23	2433	dresden_xmas.are	standing	100	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1798691459	cmd	Ravagger	23	2433	dresden_xmas.are	standing	100	0	-	consider	pr	Prancer is far above your level. // Prancer has many times your hit points. // Blow for blow, you would need over a hundred rounds to bring Prancer down; he would need about 5 rounds for you.	-	+
+1798691462	cmd	Ravagger	23	2433	dresden_xmas.are	standing	100	0	-	look		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1798691464	cmd	Ravagger	23	2405	dresden_xmas.are	standing	100	0	-	east		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1798691465	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=11 mobs_fought=7 secs=900
