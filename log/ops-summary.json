@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 32153,
+   "free_mb": 32119,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -13,41 +13,41 @@
   "game_archives": {
    "characters": 44,
    "count": 61,
-   "newest_min": 84,
+   "newest_min": 4,
    "ok": true,
-   "total_mb": 4077,
+   "total_mb": 4137,
    "verified": true
   },
   "mirror": {
-   "commit": "352e35af3949",
+   "commit": "ba8afd6458db",
    "configured": true,
-   "last_min": 2,
+   "last_min": 0,
    "ok": true,
-   "public_commit": "352e35af3949",
-   "reason": "mirror holds 352e35af3949",
+   "public_commit": "ba8afd6458db",
+   "reason": "mirror holds ba8afd6458db",
    "status": "ok"
   },
   "public_sync": {
    "kind": "pushed",
-   "last_attempt": "skipped",
+   "last_attempt": "ok",
    "last_attempt_min": 0,
-   "last_success_min": 2,
+   "last_success_min": 0,
    "ok": true,
-   "reason": "a deploy is running; skipping this sync",
-   "remote_commit": "352e35af3949"
+   "reason": "pushed 1 files (0 characters)",
+   "remote_commit": "ba8afd6458db"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 1,
+   "last_run_min": 0,
    "ok": true,
-   "said": "a deploy is running; leaving the game to it."
+   "said": "started"
   },
   "units": {
    "ok": true,
    "units": {
     "toc-auto-deploy.service": {
-     "active": "activating",
+     "active": "inactive",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -145,7 +145,7 @@
      "needs_daemon_reload": false
     },
     "toc-web.service": {
-     "active": "inactive",
+     "active": "active",
      "enabled": "enabled",
      "from_shipped_file": true,
      "load": "loaded",
@@ -154,17 +154,15 @@
    }
   },
   "web": {
-   "ok": false
+   "ok": true
   }
  },
- "generated": 1798713480,
- "generated_utc": "2026-12-31T10:38:00Z",
+ "generated": 1798713780,
+ "generated_utc": "2026-12-31T10:43:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
- "overall": "degraded",
- "problems": [
-  "web: the dashboard does not answer"
- ],
+ "overall": "ok",
+ "problems": [],
  "schema": 1
 }
