@@ -45833,3 +45833,23 @@
 1798675467	cmd	Astarti	30	40066	dungeon.are	standing	71	0	-	west		A floating causeway of black stone //   The stone underfoot is cold and smooth, and holds no reflection.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1798675467	cmd	Astarti	30	40066	dungeon.are	standing	71	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798675469	cmd	Astarti	30	40066	dungeon.are	standing	71	0	-	kill	foe	An Orgeem Imp parries your attack. // Your stab grazes an Orgeem Imp. // An Orgeem Imp dodges your attack.	-	-
+1798675472	cmd	Astarti	30	40066	dungeon.are	fighting	69	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798675472	cmd	Astarti	30	40066	dungeon.are	fighting	69	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS an Orgeem Imp!	-	-
+1798675475	cmd	Astarti	30	40066	dungeon.are	fighting	68	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798675478	cmd	Astarti	30	40066	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind mauls an Orgeem Imp.	-	-
+1798675481	cmd	Astarti	30	40066	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind devastates an Orgeem Imp!	-	-
+1798675485	got	Astarti	30	40066	dungeon.are	39829	a Battleworn shield	armor	30	459180	autoloot	corpse of an Orgeem Imp
+1798675485	coin	Astarti	30	40066	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	3289275585
+1798675485	coin	Astarti	30	40066	dungeon.are	+50	loot	cast	corpse of an Orgeem Imp	3289275635
+1798675485	cmd	Astarti	30	40066	dungeon.are	fighting	68	2	fight	cast	'dust devil'	Your shrieking wind decimates an Orgeem Imp! // An Orgeem Imp is DEAD!! // You receive 100 experience points.	-	+
+1798675488	cmd	Astarti	30	40066	dungeon.are	standing	68	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 29 (8/18 cleared), 163 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 4966 experience, 271 quest points.	-	+
+1798675488	got	Astarti	30	40066	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798675488	cmd	Astarti	30	40066	dungeon.are	standing	68	0	-	get	key	You get a tarnished vault key.	-	-
+1798675488	cmd	Astarti	30	40072	dungeon.are	standing	68	0	-	north		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.  Stepping	-	+
+1798675488	cmd	Astarti	30	40072	dungeon.are	standing	68	0	-	north		Alas, you cannot go that way.	-	-
+1798675489	cmd	Astarti	30	40072	dungeon.are	standing	68	0	-	cast	'dust devil' foe	You lost your concentration. // Durnak the Old Sentinel's punch wounds you.	-	-
+1798675492	cmd	Astarti	30	40072	dungeon.are	fighting	63	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798675495	cmd	Astarti	30	40072	dungeon.are	fighting	63	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** Durnak the Old Sentinel!	-	-
+1798675498	cmd	Astarti	30	40072	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind grazes Durnak the Old Sentinel.	-	-
+1798675501	cmd	Astarti	30	40072	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS Durnak the Old Sentinel!	-	-
+1798675504	cmd	Astarti	30	40072	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind mauls Durnak the Old Sentinel.	-	-
