@@ -53488,3 +53488,15 @@
 1798707448	cmd	Astarti	37	40039	dungeon.are	fighting	51	0	fight	cast	'vampiric touch'		-	-
 1798707451	cmd	Astarti	37	40039	dungeon.are	fighting	51	0	fight	cast	'vampiric touch'	You touch an Efreet and devour his life force. // Your touch scratches an Efreet.	-	-
 1798707454	cmd	Astarti	37	40039	dungeon.are	fighting	52	0	fight	cast	'vampiric touch'	You touch an Efreet and devour his life force. // Your touch injures an Efreet.	-	-
+1798707457	cmd	Astarti	37	40039	dungeon.are	fighting	51	0	fight	cast	'vampiric touch'	You touch an Efreet and devour his life force. // Your touch maims an Efreet!	-	-
+1798707461	cmd	Astarti	37	40039	dungeon.are	fighting	52	0	fight	cast	'vampiric touch'	You touch an Efreet and devour his life force. // Your touch hits an Efreet.	-	-
+1798707462	got	Astarti	37	40039	dungeon.are	39825	Plain legguards	armor	37	566322	autoloot	corpse of an Efreet
+1798707462	coin	Astarti	37	40039	dungeon.are	+1	loot	autoloot	corpse of an Efreet	3325800515
+1798707462	coin	Astarti	37	40039	dungeon.are	+66	loot	(violence)	corpse of an Efreet	3325800581
+1798707464	cmd	Astarti	37	40039	dungeon.are	standing	53	0	-	dungeon		The Burning Below, floor 2 of 4 at level 36 (17/27 cleared), 166 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798707464	cmd	Astarti	37	40035	dungeon.are	standing	53	0	-	west		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798707464	cmd	Astarti	37	40032	dungeon.are	standing	53	0	-	north		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.	-	+
+1798707466	cmd	Astarti	37	40030	dungeon.are	standing	53	0	-	north		The foot of the cinder stair //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.  The stair you came down has fallen into	-	+
+1798707467	cmd	Astarti	37	40033	dungeon.are	standing	53	0	-	north		A cooling lava tube //   A broken anvil lies half sunk in hardened slag.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1798707468	cmd	Astarti	37	40036	dungeon.are	standing	53	0	-	north		A Healing Room //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.  This is a healing room.  Nothing is placed	-	+
+1798707470	cmd	Astarti	37	40036	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
