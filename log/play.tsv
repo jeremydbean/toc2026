@@ -49706,3 +49706,39 @@
 1798691541	cmd	Ravagger	23	2403	dresden_xmas.are	standing	100	0	-	scan		a reindeer                         -to the North. // Tinsel the Winter Veil gift elf          -to the South. // Santa's elf                        -to the West.	-	-
 1798691543	cmd	Ravagger	23	2420	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
 1798691544	cmd	Astarti	33	40031	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798691545	cmd	Astarti	33	40031	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798691547	cmd	Ravagger	23	2420	dresden_xmas.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798691548	cmd	Astarti	33	40041	dungeon.are	standing	98	0	-	south		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798691549	cmd	Astarti	33	40033	dungeon.are	standing	98	0	-	west		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798691549	cmd	Ravagger	23	2420	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798691550	cmd	Ravagger	23	2421	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798691551	cmd	Astarti	33	40033	dungeon.are	standing	98	0	-	kill	foe	Your stab decimates The sailor! // Your stab misses The sailor. // The sailor dodges your attack.	-	-
+1798691552	cmd	Ravagger	23	2441	dresden_xmas.are	standing	100	0	-	south		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1798691553	cmd	Astarti	33	40033	dungeon.are	fighting	96	0	fight	cast	'cause serious'	Your spell wounds The sailor.	-	-
+1798691556	cmd	Astarti	33	40033	dungeon.are	fighting	96	0	fight	cast	'cause serious'	Your spell grazes The sailor.	-	-
+1798691557	cmd	Ravagger	23	2442	dresden_xmas.are	standing	100	0	-	east		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1798691559	cmd	Astarti	33	40033	dungeon.are	fighting	96	0	fight	cast	'cause serious'	Your spell wounds The sailor.	-	-
+1798691561	cmd	Ravagger	23	2442	dresden_xmas.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798691562	cmd	Astarti	33	40033	dungeon.are	fighting	96	0	fight	cast	'cause serious'	Your spell injures The sailor.	-	-
+1798691563	cmd	Ravagger	23	2442	dresden_xmas.are	standing	100	0	-	consider	vag	The vagabond is far below your level. // The vagabond has about a third of your hit points. // The vagabond could barely scratch you; you would need about 28 rounds to bring him down.	-	+
+1798691565	cmd	Astarti	33	40033	dungeon.are	fighting	94	0	fight	cast	'cause serious'	Your spell scratches The sailor.	-	-
+1798691565	cmd	Ravagger	23	2442	dresden_xmas.are	standing	100	0	-	look		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1798691567	cmd	Ravagger	23	2452	dresden_xmas.are	standing	100	0	-	north		Leather Worker Shop. //   This shop is loaded with all sorts of leather armors.  There are racks of // jackets and shelves filled with caps and boots.  As you enter you see a small	-	+
+1798691568	cmd	Astarti	33	40033	dungeon.are	fighting	94	0	fight	cast	'cause serious'	Your spell injures The sailor.	-	-
+1798691569	cmd	Ravagger	23	2452	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798691572	cmd	Ravagger	23	2452	dresden_xmas.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798691572	cmd	Astarti	33	40033	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell mauls The sailor.	-	-
+1798691573	cmd	Ravagger	23	2452	dresden_xmas.are	standing	100	0	-	look		Leather Worker Shop. //   This shop is loaded with all sorts of leather armors.  There are racks of // jackets and shelves filled with caps and boots.  As you enter you see a small	-	+
+1798691575	cmd	Astarti	33	40033	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell grazes The sailor.	-	-
+1798691576	cmd	Ravagger	23	2452	dresden_xmas.are	standing	100	0	-	list		[Lv Price] Item // [ 7     1g 10s] a leather girdle. // [ 5     1g 10s] a leather belt.	-	+
+1798691578	cmd	Ravagger	23	2442	dresden_xmas.are	standing	100	0	-	south		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1798691578	cmd	Astarti	33	40033	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch wounds The sailor.	-	-
+1798691579	cmd	Ravagger	23	2442	dresden_xmas.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798691580	cmd	Ravagger	23	2441	dresden_xmas.are	standing	100	0	-	west		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1798691581	cmd	Astarti	33	40033	dungeon.are	fighting	91	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798691582	cmd	Astarti	33	40033	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'		-	-
+1798691582	cmd	Ravagger	23	2421	dresden_xmas.are	standing	100	0	-	north		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798691583	cmd	Ravagger	23	2420	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798691584	cmd	Ravagger	23	2403	dresden_xmas.are	standing	100	0	-	west		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798691585	cmd	Astarti	33	40033	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'		-	-
+1798691585	cmd	Ravagger	23	2407	dresden_xmas.are	standing	100	0	-	north		Northeastern Christmas Tree Square. //   This is the northeastern corner of Christmas Tree Square. // Colored lights have been hung around the square for the holiday season.	-	+
