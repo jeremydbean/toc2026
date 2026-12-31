@@ -50752,3 +50752,22 @@
 1798693372	cmd	Astarti	34	40077	dungeon.are	fighting	41	0	fight	time		It is 9 o'clock pm, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 05:02:52 2026	-	+
 1798693372	cmd	Astarti	34	40077	dungeon.are	fighting	41	0	fight	cast	'cause serious'	Your spell scratches the captain.	-	-
 1798693375	cmd	Astarti	34	40077	dungeon.are	fighting	42	0	fight	cast	'cause serious'	Your spell mauls the captain.	-	-
+1798693379	cmd	Astarti	34	40077	dungeon.are	fighting	40	0	fight	cast	'cause serious'	Your spell injures the captain.	-	-
+1798693382	cmd	Astarti	34	40077	dungeon.are	fighting	38	0	fight	cast	'cause serious'	Your spell grazes the captain.	-	-
+1798693385	skill	Astarti	34	40077	dungeon.are	cause serious	90	91	success	cast
+1798693385	cmd	Astarti	34	40077	dungeon.are	fighting	36	0	fight	cast	'cause serious'	Your spell injures the captain. // You have become better at cause serious!	-	-
+1798693388	cmd	Astarti	34	40077	dungeon.are	fighting	36	0	fight	cast	'cause serious'	Your spell hits the captain.	-	-
+1798693391	cmd	Astarti	34	40077	dungeon.are	fighting	34	0	fight	cast	'cause serious'	Your spell mauls the captain.	-	-
+1798693394	cmd	Astarti	34	40077	dungeon.are	fighting	31	0	fight	cast	'cause serious'	Your spell injures the captain.	-	-
+1798693397	cmd	Astarti	34	40077	dungeon.are	fighting	31	0	fight	cast	'cause serious'	Your spell hits the captain.	-	-
+1798693400	cmd	Astarti	34	40077	dungeon.are	fighting	30	0	fight	cast	'cause serious'	Your spell decimates the captain!	-	-
+1798693403	cmd	Astarti	34	40077	dungeon.are	fighting	28	0	fight	time		It is 10 o'clock pm, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 05:03:23 2026	-	+
+1798693404	cmd	Astarti	34	40077	dungeon.are	fighting	28	0	fight	cast	'cause serious'	Your spell wounds the captain.	-	-
+1798693405	got	Astarti	34	40077	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the captain
+1798693405	got	Astarti	34	40077	dungeon.are	39820	a Sound stiletto	weapon	34	520404	autoloot	corpse of the captain
+1798693405	coin	Astarti	34	40077	dungeon.are	+1	loot	autoloot	corpse of the captain	3313330810
+1798693405	coin	Astarti	34	40077	dungeon.are	+68	loot	(violence)	corpse of the captain	3313330878
+1798693407	cmd	Astarti	34	40077	dungeon.are	standing	25	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 34 (3/18 cleared), 158 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4319 experience, 262 quest points.	-	+
+1798693407	item	Astarti	34	40077	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798693407	cmd	Astarti	34	40077	dungeon.are	standing	25	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 25 quest points!	-	-
+1798693408	cmd	Astarti	34	40077	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
