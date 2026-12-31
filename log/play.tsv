@@ -30306,3 +30306,5 @@
 1798742558	cmd	Astarti	45	40063	dungeon.are	standing	30	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. // A watch post	-	+
 1798742560	cmd	Astarti	45	40062	dungeon.are	standing	30	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798742561	cmd	Astarti	45	40062	dungeon.are	standing	30	0	-	sleep		You go to sleep.	-	-
+1798742717	cmd	Astarti	45	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798742719	cmd	Astarti	45	40062	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
