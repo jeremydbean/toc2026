@@ -48645,3 +48645,10 @@
 1798688172	skill	Astarti	32	40199	dungeon.are	vampiric touch	97	100	mistake	cast
 1798688172	cmd	Astarti	32	40199	dungeon.are	fighting	43	0	fight	cast	'vampiric touch'	You lost your concentration. // You learn from your mistakes, and your vampiric touch skill improves.	-	-
 1798688176	cmd	Astarti	32	40199	dungeon.are	fighting	33	0	fight	cast	'vampiric touch'	You touch the banshee and devour his life force. // Your touch injures the banshee.	-	-
+1798688179	cmd	Astarti	32	40199	dungeon.are	fighting	31	0	fight	cast	'vampiric touch'	You touch the banshee and devour his life force. // Your touch scratches the banshee.	-	-
+1798688182	cmd	Astarti	32	40199	dungeon.are	fighting	25	0	fight	time		It is 6 o'clock am, Day of the Sun, 27th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 03:36:22 2026	-	+
+1798688182	cmd	Astarti	32	40199	dungeon.are	fighting	25	0	fight	cast	'vampiric touch'	You touch the banshee and devour his life force. // Your touch injures the banshee.	-	-
+1798688185	cmd	Astarti	32	40199	dungeon.are	fighting	23	0	fight	cast	'vampiric touch'		-	-
+1798688188	cmd	Astarti	32	40200	dungeon.are	fighting	18	0	fight	flee		A stair going down //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  A narrow stair	-	+
+1798688188	cmd	Astarti	32	40200	dungeon.are	standing	18	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (15/18 cleared), 142 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798688189	cmd	Astarti	32	40200	dungeon.are	standing	18	0	-	cast	'vampiric touch' foe	Norrin the Watchful's claw maims you! // You sure are BLEEDING! // Norrin the Watchful's claw maims you!	-	+
