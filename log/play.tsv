@@ -32572,3 +32572,74 @@
 1798751947	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	dungeon	return	You make your way back down to your party. // The foot of the cinder stair //   Every so often the floor trembles, and dust sifts down.  The air shimmers	-	+
 1798751952	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
 1798751957	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798751962	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798751965	cmd	Astarti	47	40030	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798751965	cmd	Astarti	47	40031	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1798751966	cmd	Astarti	47	40032	dungeon.are	standing	100	0	-	south		A Healing Room //   Old chains hang from the walls, their links fused together by heat.  Red // light pulses dimly through cracks in the rock.  This is a healing room.	-	+
+1798751967	got	Astarti	47	40032	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798751967	cmd	Astarti	47	40032	dungeon.are	standing	100	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798751968	got	Astarti	47	40032	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798751968	cmd	Astarti	47	40032	dungeon.are	standing	100	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798751969	cmd	Astarti	47	40033	dungeon.are	standing	100	0	-	west		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
+1798751970	cmd	Astarti	47	40034	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.	-	+
+1798751971	cmd	Astarti	47	40044	dungeon.are	standing	100	0	-	west		A ruined forge //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798751972	got	Astarti	47	40044	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39824	Rimecrown, a coif	armor	42	2571408	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39823	a Moth-eaten breastplate	armor	42	642852	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	3138	a buffalo water skin	drink container	0	48	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39829	a Sturdy kite shield	armor	42	642852	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39833	a Stout band of Branani	armor	43	1316316	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39837	a draught of second wind	potion	43	329079	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39834	a Sound pendant	armor	43	658158	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39830	a Sound cloak	armor	43	658158	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39834	a Lucky pendant of the Oak	armor	43	1316316	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39826	Stout sabatons of the Sage	armor	43	1316316	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39827	Sturdy gauntlets	armor	43	658158	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39831	a belt of Devota	armor	44	1346928	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39825	legguards of Elestair	armor	44	1346928	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39828	Sound sleeves	armor	45	688770	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39838	a scroll of plain sight	scroll	45	344385	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39820	a Plain stiletto	weapon	45	688770	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39829	a Sturdy kite shield	armor	45	688770	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39829	a Moth-eaten kite shield	armor	45	688770	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39800	a tarnished vault key	key	1	0	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39823	a Plain breastplate	armor	46	704076	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39834	a Lucky torc of Breas	armor	45	1377540	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39823	a Sturdy robe	armor	46	704076	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39826	Rusted sabatons	armor	45	688770	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39820	a Cracked stiletto	weapon	46	704076	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39934	a flawless topaz	treasure	24	1224960	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39830	a Fine cape	armor	46	704076	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39800	a tarnished vault key	key	1	0	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39935	a perfect topaz	treasure	30	2755080	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39830	a Superior cloak of the Sage	armor	46	1408152	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39837	a draught of deep mana	potion	46	352038	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39837	a draught of deep mana	potion	47	359691	own-corpse	corpse of Astarti
+1798751972	got	Astarti	47	40044	dungeon.are	39831	a girdle of the Ox	armor	47	1438764	own-corpse	corpse of Astarti
+1798751972	cmd	Astarti	47	40044	dungeon.are	standing	100	0	-	get	all corpse	You get a loaf of hearth bread from corpse of Astarti. // You get a loaf of hearth bread from corpse of Astarti. // You get Rimecrown, a coif from corpse of Astarti.	-	+
+1798751973	cmd	Astarti	47	40044	dungeon.are	standing	100	0	-	wear	all	You wear a girdle of the Ox about your waist. // You wear a Superior cloak of the Sage about your body. // You wield a Cracked stiletto.	-	+
+1798751973	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'rimecrown coif'	You do not have that item.	-	-
+1798751973	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'moth-eaten breastplate'	You stop using a Sturdy robe. // You wear a Moth-eaten breastplate on your body.	-	-
+1798751973	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'sturdy kite shield'	You stop using a Moth-eaten kite shield. // You wear a Sturdy kite shield as a shield.	-	-
+1798751974	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'stout band branani'	You do not have that item.	-	-
+1798751974	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'sound pendant'	You stop using a Lucky torc of Breas. // You wear a Sound pendant around your neck.	-	-
+1798751974	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'sound cloak'	You stop using a Superior cloak of the Sage. // You wear a Sound cloak about your body.	-	-
+1798751974	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'lucky pendant oak'	You do not have that item.	-	-
+1798751975	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'stout sabatons sage'	You stop using Rusted sabatons. // You wear Stout sabatons of the Sage on your feet.	-	-
+1798751975	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'sturdy gauntlets'	You do not have that item.	-	-
+1798751975	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'belt devota'	You stop using a girdle of the Ox. // You wear a belt of Devota about your waist.	-	-
+1798751975	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'legguards elestair'	You do not have that item.	-	-
+1798751976	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'sound sleeves'	You do not have that item.	-	-
+1798751976	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'plain stiletto'	You stop using a Cracked stiletto. // You wield a Plain stiletto. // A Plain stiletto feels like a part of you!	-	-
+1798751976	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'sturdy kite shield'	You stop using a Sturdy kite shield. // You wear a Sturdy kite shield as a shield.	-	-
+1798751976	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'moth-eaten kite shield'	You stop using a Sturdy kite shield. // You wear a Moth-eaten kite shield as a shield.	-	-
+1798751977	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'plain breastplate'	You stop using a Moth-eaten breastplate. // You wear a Plain breastplate on your body.	-	-
+1798751977	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'lucky torc breas'	You stop using a Sound pendant. // You wear a Lucky torc of Breas around your neck.	-	-
+1798751977	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'sturdy robe'	You stop using a Plain breastplate. // You wear a Sturdy robe on your body.	-	-
+1798751977	cmd	Astarti	47	40044	dungeon.are	standing	88	0	-	wear	'rusted sabatons'	You stop using Stout sabatons of the Sage. // You wear Rusted sabatons on your feet.	-	-
+1798751978	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'cracked stiletto'	You stop using a Plain stiletto. // You wield a Cracked stiletto. // A Cracked stiletto feels like a part of you!	-	-
+1798751978	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'fine cape'	You stop using a Sound cloak. // You wear a Fine cape about your body.	-	-
+1798751978	cmd	Astarti	47	40044	dungeon.are	standing	91	0	-	wear	'superior cloak sage'	You stop using a Fine cape. // You wear a Superior cloak of the Sage about your body.	-	-
