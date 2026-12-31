@@ -48584,3 +48584,18 @@
 1798687819	cmd	Astarti	32	40191	dungeon.are	standing	14	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
 1798687821	cmd	Astarti	32	40191	dungeon.are	standing	14	0	-	sleep		You go to sleep.	-	-
 1798687865	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798687958	cmd	Astarti	32	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798687959	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798687961	cmd	Astarti	32	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798687962	cmd	Astarti	32	40193	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798687964	cmd	Astarti	32	40194	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798687965	cmd	Astarti	32	40195	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798687966	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798687967	cmd	Astarti	32	40197	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798687969	cmd	Astarti	32	40198	dungeon.are	standing	100	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798687970	cmd	Astarti	32	40198	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798687970	cmd	Astarti	32	40198	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind scratches A Death Knight.	-	-
+1798687974	cmd	Astarti	32	40198	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind injures A Death Knight.	-	-
+1798687977	cmd	Astarti	32	40198	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind hits A Death Knight.	-	-
+1798687980	cmd	Astarti	32	40198	dungeon.are	fighting	78	0	fight	cast	'dust devil'	Your shrieking wind devastates A Death Knight!	-	-
+1798687984	cmd	Astarti	32	40198	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Death Knight!	-	-
