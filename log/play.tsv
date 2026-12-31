@@ -47870,3 +47870,12 @@
 1798685116	cmd	Astarti	31	40191	dungeon.are	standing	19	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
 1798685117	cmd	Astarti	31	40191	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
 1798685165	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=6 secs=900
+1798685387	cmd	Astarti	31	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798685388	cmd	Astarti	31	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798685390	cmd	Astarti	31	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798685392	cmd	Astarti	31	40209	dungeon.are	standing	100	0	-	north		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798685393	cmd	Astarti	31	40209	dungeon.are	standing	100	0	-	kill	foe	The wraith parries your attack. // The wraith parries your attack. // Your stab grazes the wraith.	-	-
+1798685396	cmd	Astarti	31	40209	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798685396	cmd	Astarti	31	40209	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind mauls the wraith.	-	-
+1798685399	cmd	Astarti	31	40209	dungeon.are	fighting	98	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798685402	cmd	Astarti	31	40209	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind devastates the wraith!	-	-
