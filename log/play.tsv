@@ -40358,3 +40358,36 @@
 1798786375	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=8 secs=900
 1798786798	cmd	Astarti	52	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798786799	cmd	Astarti	52	40222	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798786804	cmd	Astarti	52	40222	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798786805	cmd	Astarti	52	40223	dungeon.are	standing	100	0	-	east		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1798786806	cmd	Astarti	52	40236	dungeon.are	standing	100	0	-	north		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1798786807	cmd	Astarti	52	40236	dungeon.are	standing	100	0	-	kill	foe	An Ember Drake parries your attack. // An Ember Drake dodges your attack. // Your punch misses An Ember Drake. [-0]	-	-
+1798786810	cmd	Astarti	52	40236	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798786813	cmd	Astarti	52	40236	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798786813	cmd	Astarti	52	40236	dungeon.are	fighting	98	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798786813	cmd	Astarti	52	40236	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-162]	-	-
+1798786816	cmd	Astarti	52	40236	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< An Ember Drake! [-205]	-	-
+1798786819	cmd	Astarti	52	40236	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ An Ember Drake! [-111]	-	-
+1798786822	cmd	Astarti	52	40236	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ An Ember Drake! [-92]	-	-
+1798786825	cmd	Astarti	52	40236	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ An Ember Drake! [-116]	-	-
+1798786828	cmd	Astarti	52	40236	dungeon.are	fighting	91	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-191]	-	-
+1798786831	cmd	Astarti	52	40236	dungeon.are	fighting	91	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere === OBLITERATES === An Ember Drake! [-128]	-	-
+1798786834	got	Astarti	52	40236	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of An Ember Drake
+1798786834	got	Astarti	52	40236	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of An Ember Drake
+1798786834	coin	Astarti	52	40236	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	3487768551
+1798786834	coin	Astarti	52	40236	dungeon.are	+102	loot	cast	corpse of An Ember Drake	3487768653
+1798786834	cmd	Astarti	52	40236	dungeon.are	fighting	91	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-200]	-	+
+1798786837	cmd	Astarti	52	40236	dungeon.are	standing	91	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 52 (12/18 cleared), 168 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5457 experience, 38 quest points.	-	+
+1798786838	item	Astarti	52	40236	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798786838	cmd	Astarti	52	40236	dungeon.are	standing	91	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 138 silver coins!	-	-
+1798786838	cmd	Astarti	52	40236	dungeon.are	standing	91	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798786838	cmd	Astarti	52	40236	dungeon.are	standing	91	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798786842	cmd	Astarti	52	40236	dungeon.are	standing	91	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798786843	cmd	Astarti	52	40237	dungeon.are	standing	91	0	-	north		A smoking fissure //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1798786844	cmd	Astarti	52	40237	dungeon.are	standing	91	0	-	kill	foe	A Scorched Giant dodges your attack. // A Scorched Giant parries your attack. // A Scorched Giant dodges your attack.	-	-
+1798786847	cmd	Astarti	52	40237	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle hits A Scorched Giant. [-12]	-	+
+1798786849	cmd	Astarti	52	40237	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle MANGLES A Scorched Giant! [-56]	-	+
+1798786852	cmd	Astarti	52	40237	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle mauls A Scorched Giant. [-22]	-	+
+1798786855	coin	Astarti	52	40237	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	3487782455
+1798786855	coin	Astarti	52	40237	dungeon.are	+100	loot	cast	corpse of A Scorched Giant	3487782555
+1798786855	cmd	Astarti	52	40237	dungeon.are	fighting	86	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle hits A Scorched Giant. [-11]	-	+
