@@ -41720,3 +41720,35 @@
 1798793492	cmd	Astarti	52	40004	dungeon.are	standing	34	0	-	east		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
 1798793493	cmd	Astarti	52	40004	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
 1798793575	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1798793818	cmd	Astarti	52	40004	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1798793819	cmd	Astarti	52	40004	dungeon.are	standing	95	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798793824	cmd	Astarti	52	40004	dungeon.are	standing	95	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798793824	cmd	Astarti	52	40004	dungeon.are	standing	95	0	-	unlock	north	*Click*	-	-
+1798793824	cmd	Astarti	52	40004	dungeon.are	standing	95	0	-	open	north	Ok.	-	-
+1798793825	cmd	Astarti	52	40024	dungeon.are	standing	95	0	-	north		A sealed burial vault //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.  An iron-bound chest	-	+
+1798793826	cmd	Astarti	52	40024	dungeon.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1798793826	cmd	Astarti	52	40024	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1798793826	got	Astarti	52	40024	dungeon.are	39832	a Sturdy cuff	armor	52	14060904	get	an iron-bound chest
+1798793826	coin	Astarti	52	40024	dungeon.are	+42180000	loot	get	an iron-bound chest	3586571702
+1798793826	cmd	Astarti	52	40024	dungeon.are	standing	95	0	-	get	all chest	You get a Sturdy cuff from an iron-bound chest. // About the same as a Lucky bracer. // You get 4218 gold coins from an iron-bound chest.	-	-
+1798793827	cmd	Astarti	52	40004	dungeon.are	standing	95	0	-	south		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
+1798793829	cmd	Astarti	52	40005	dungeon.are	standing	95	0	-	west		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  Faded paintings of // mourners walk in procession along the plaster.	-	+
+1798793830	cmd	Astarti	52	40006	dungeon.are	standing	95	0	-	south		A sunken mourning chapel //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798793831	cmd	Astarti	52	40007	dungeon.are	standing	95	0	-	south		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.  A faint draught	-	+
+1798793832	cmd	Astarti	52	40008	dungeon.are	standing	95	0	-	south		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798793834	cmd	Astarti	52	40009	dungeon.are	standing	95	0	-	south		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798793835	cmd	Astarti	52	40010	dungeon.are	standing	95	0	-	south		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
+1798793836	cmd	Astarti	52	40011	dungeon.are	standing	95	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798793837	cmd	Astarti	52	40012	dungeon.are	standing	95	0	-	east		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798793839	cmd	Astarti	52	40013	dungeon.are	standing	95	0	-	east		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798793840	cmd	Astarti	52	40014	dungeon.are	standing	95	0	-	east		A row of empty niches //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.	-	+
+1798793841	cmd	Astarti	52	40014	dungeon.are	standing	95	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Death Knight. // Your tentacle maims A Death Knight! [-34]	-	+
+1798793844	cmd	Astarti	52	40014	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-8]	-	-
+1798793847	cmd	Astarti	52	40014	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell injures A Death Knight. [-13]	-	-
+1798793849	cmd	Astarti	52	40014	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell devastates A Death Knight! [-30]	-	-
+1798793852	cmd	Astarti	52	40014	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell wounds A Death Knight. [-18]	-	-
+1798793855	cmd	Astarti	52	40014	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell hits A Death Knight. [-10]	-	-
+1798793858	cmd	Astarti	52	40014	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell MUTILATES A Death Knight! [-39]	-	-
+1798793861	cmd	Astarti	52	40014	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell devastates A Death Knight! [-31]	-	-
+1798793864	cmd	Astarti	52	40014	dungeon.are	fighting	93	0	fight	cast	'cause serious'	Your spell devastates A Death Knight! [-31]	-	-
+1798793867	cmd	Astarti	52	40014	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell injures A Death Knight. [-13]	-	-
