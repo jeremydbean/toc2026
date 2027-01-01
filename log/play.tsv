@@ -41314,3 +41314,10 @@
 1798791983	item	Astarti	52	40272	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=47 cond=100 inside=0	dungeon
 1798791983	cmd	Astarti	52	39800	dungeon.are	standing	61	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798791983	cmd	Astarti	52	39800	dungeon.are	standing	61	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798791988	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'bracer elestair'	A) a bracer of Elestair -- Magic, item level 52 // B) a Lucky bracer -- Magic, item level 52 (worn) //                        A            B	-	+
+1798791990	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'battleworn legguards'	A) Battleworn legguards -- Junk, item level 52 // B) legguards of Elestair -- Magic, item level 44 (worn) //                        A            B	-	+
+1798791991	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'superior cape elestair'	A) a Superior cape of Elestair -- Magic, item level 52 // B) a Superior cloak of the Sage -- Magic, item level 46 (worn) //                        A            B	-	+
+1798791993	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'moth-eaten cuff'	A) a Moth-eaten cuff -- Junk, item level 52 // B) a Lucky bracer -- Magic, item level 52 (worn) //                        A            B	-	+
+1798791994	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 52 // B) a Sturdy kite shield -- Common, item level 45 (worn) //                        A            B	-	+
+1798791996	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'cracked gauntlets'	A) Cracked gauntlets -- Junk, item level 52 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
+1798791997	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'girdle sage'	A) a girdle of the Sage -- Magic, item level 52 // B) Oakcinch, a sash -- Rare, item level 51 (worn) //                        A            B	-	+
