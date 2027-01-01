@@ -35796,3 +35796,32 @@
 1798766794	stall	-	0	0	-	5980ms	slowest char_update 5978ms	command - 0ms	1 players	0 more since
 1798766998	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798766999	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798767003	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798767006	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798767007	cmd	Astarti	50	40253	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798767008	cmd	Astarti	50	40254	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798767009	cmd	Astarti	50	40255	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798767011	cmd	Astarti	50	40256	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798767012	cmd	Astarti	50	40266	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798767014	cmd	Astarti	50	40267	dungeon.are	standing	100	0	-	south		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1798767015	cmd	Astarti	50	40268	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798767016	cmd	Astarti	50	40268	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798767019	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798767020	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798767020	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798767020	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798767020	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'cause light'	Your spell scratches Sexton Mordaunt. [-2]	-	-
+1798767023	cmd	Astarti	50	40268	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch injures Sexton Mordaunt. [-15]	-	-
+1798767026	cmd	Astarti	50	40268	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Your chilling touch injures Sexton Mordaunt. [-16]	-	-
+1798767029	cmd	Astarti	50	40268	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch grazes Sexton Mordaunt. [-6]	-	-
+1798767032	cmd	Astarti	50	40268	dungeon.are	fighting	90	0	fight	cast	'chill touch'	Your chilling touch wounds Sexton Mordaunt. [-20]	-	-
+1798767035	cmd	Astarti	50	40268	dungeon.are	fighting	85	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch scratches Sexton Mordaunt. [-1]	-	-
+1798767039	cmd	Astarti	50	40268	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch hits Sexton Mordaunt. [-10]	-	-
+1798767042	cmd	Astarti	50	40268	dungeon.are	fighting	75	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch DISEMBOWELS Sexton Mordaunt! [-44]	-	-
+1798767045	cmd	Astarti	50	40268	dungeon.are	fighting	73	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch hits Sexton Mordaunt. [-11]	-	-
+1798767048	cmd	Astarti	50	40268	dungeon.are	fighting	71	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims Sexton Mordaunt! [-34] // Your grasping hands hits Sexton Mordaunt. [-12]	-	+
+1798767051	cmd	Astarti	50	40268	dungeon.are	fighting	69	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch wounds Sexton Mordaunt. [-20]	-	-
+1798767054	cmd	Astarti	50	40268	dungeon.are	fighting	64	0	fight	cast	'chill touch'	Your chilling touch scratches Sexton Mordaunt. [-2]	-	-
+1798767057	cmd	Astarti	50	40268	dungeon.are	fighting	60	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch hits Sexton Mordaunt. [-12]	-	-
+1798767060	cmd	Astarti	50	40268	dungeon.are	fighting	58	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch grazes Sexton Mordaunt. [-8]	-	-
+1798767063	cmd	Astarti	50	40268	dungeon.are	fighting	55	0	fight	cast	'chill touch'	Your chilling touch scratches Sexton Mordaunt. [-4]	-	-
