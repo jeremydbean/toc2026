@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798774835
+LogO 1798774914
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 272602
+Plyd 272681
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,7 +100,7 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1342 714 51
+SkillDamage 1208 716 51
 MeleeRatio 740 622
 Scro 22
 Room 39800
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  516 1131 1447 3979 784 784
+HMV  309 1131 1027 3979 784 784
 NewGold 57
 NewPlat 3397
-NewCopp 2648
+NewCopp 2846
 NewSilv 81
 BankCP 0
 IntTime 1798759774
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3575
+AchKills 3577
 AchQuests 0
 AchDeaths 16
 AchExplore 0
@@ -218,7 +218,7 @@ AchCount repairs 63
 AchCount dungeon-runs 55
 AchCount dungeon-floors 128
 AchCount dungeon-bosses 55
-AchCount dungeon-epics 17
+AchCount dungeon-epics 18
 AchCount dungeon-legendaries 5
 AchCount gems-combined 41
 AchCount dungeon-bounties 9
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7508 7514 7518 7530 7533 7545 7580-7581 7586 7597-7599 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798774835
+LastOut  1798774914
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3867
-Exp  105547
+Exp  105843
 Act  66812
 AfBy 3678908
 AfBy2 4106
@@ -329,8 +329,8 @@ Sk 77 'sanctuary'
 Sk 75 'shield'
 Sk 75 'shroud'
 Sk 75 'ghostly presence'
-Sk 84 'shock sphere'
-Sk 87 'skeletal hands'
+Sk 85 'shock sphere'
+Sk 88 'skeletal hands'
 Sk 79 'tentacles'
 Sk 75 'trap the soul'
 Sk 100 'vampiric touch'
@@ -372,46 +372,46 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'empower'  48  26  50  16          0          0
-AffD 'empower'  50  26 -100  17          0          0
-AffD 'empower'  50  26  20  19          0          0
-AffD 'empower'  50  26  20  18          0          0
-AffD 'empower'  50  26  15   5          0          0
-AffD 'empower'  51  26  11   2          0          0
-AffD 'empower'  49  26  15   4          0          0
-AffD 'empower'  50  26  15   3          0          0
-AffD 'giant strength'  50  26  15   1          0          0
-AffD 'divine protection'  50  26   0   0          0       4096
-AffD 'fire shield'  51  26   0   0          0          8
-AffD 'protection evil'  51  26   0   0       8192          0
-AffD 'pass door'  51  26   0   0    1048576          0
-AffD 'fly'  50  26   0   0     524288          0
-AffD 'haste'  50  26   4   2    2097152          0
-AffD 'sanctuary'  51  26   0   0        128          0
-AffD 'empower'  51  26   0   0          0          0
-AffD 'shroud'  70  26 -35  17          0          0
-AffD 'power gloves'  67  26  35  19          0          0
-AffD 'detect evil'  69  26   0   0          4          0
-AffD 'detect good'  69  26   0   0          0          2
-AffD 'detect magic'  70  26   0   0         16          0
-AffD 'detect hidden'  70  26   0   0         32          0
-AffD 'detect invis'  70  26   0   0          8          0
-AffD 'infravision'  69  26   0   0        512          0
-AffD 'frenzy'  70  26 110  17          0          0
-AffD 'frenzy'  70  26  11  19          0          0
-AffD 'frenzy'  70  26  11  18          0          0
-AffD 'giant strength'  70  26   4   1          0          0
-AffD 'divine protection'  69  26   0   0          0       4096
-AffD 'fire shield'  69  26   0   0          0          8
-AffD 'protection evil'  70  26   0   0       8192          0
-AffD 'pass door'  70  26   0   0    1048576          0
-AffD 'fly'  68  26   0   0     524288          0
-AffD 'haste'  70  26   4   2    2097152          0
-AffD 'shield'  70  26 -20  17          0          0
-AffD 'bless'  69  26  -8  24          0          0
-AffD 'bless'  69  26   8  18          0          0
-AffD 'sanctuary'  50  26   0   0        128          0
-AffD 'armor'  51  26 -20  17          0          0
+AffD 'empower'  48  25  50  16          0          0
+AffD 'empower'  50  25 -100  17          0          0
+AffD 'empower'  50  25  20  19          0          0
+AffD 'empower'  49  25  20  18          0          0
+AffD 'empower'  50  25  15   5          0          0
+AffD 'empower'  51  25  11   2          0          0
+AffD 'empower'  48  25  15   4          0          0
+AffD 'empower'  50  25  15   3          0          0
+AffD 'giant strength'  50  25  15   1          0          0
+AffD 'divine protection'  49  25   0   0          0       4096
+AffD 'fire shield'  51  25   0   0          0          8
+AffD 'protection evil'  50  25   0   0       8192          0
+AffD 'pass door'  51  25   0   0    1048576          0
+AffD 'fly'  49  25   0   0     524288          0
+AffD 'haste'  50  25   4   2    2097152          0
+AffD 'sanctuary'  51  25   0   0        128          0
+AffD 'empower'  51  25   0   0          0          0
+AffD 'shroud'  70  25 -35  17          0          0
+AffD 'power gloves'  67  25  35  19          0          0
+AffD 'detect evil'  69  25   0   0          4          0
+AffD 'detect good'  69  25   0   0          0          2
+AffD 'detect magic'  69  25   0   0         16          0
+AffD 'detect hidden'  70  25   0   0         32          0
+AffD 'detect invis'  70  25   0   0          8          0
+AffD 'infravision'  68  25   0   0        512          0
+AffD 'frenzy'  70  25 110  17          0          0
+AffD 'frenzy'  70  25  11  19          0          0
+AffD 'frenzy'  69  25  11  18          0          0
+AffD 'giant strength'  70  25   4   1          0          0
+AffD 'divine protection'  68  25   0   0          0       4096
+AffD 'fire shield'  69  25   0   0          0          8
+AffD 'protection evil'  70  25   0   0       8192          0
+AffD 'pass door'  70  25   0   0    1048576          0
+AffD 'fly'  68  25   0   0     524288          0
+AffD 'haste'  70  25   4   2    2097152          0
+AffD 'shield'  70  25 -20  17          0          0
+AffD 'bless'  69  25  -8  24          0          0
+AffD 'bless'  68  25   8  18          0          0
+AffD 'sanctuary'  50  25   0   0        128          0
+AffD 'armor'  51  25 -20  17          0          0
 End
 
 #O
@@ -989,6 +989,29 @@ Affect -1 51 -1 -7 17 0 0
 ExDe warding gloves magic provenance~ Warding gloves, item level 51.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 2 of Gardens of Rot (run 266), 2027-01-01; serial 1798774804000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name wrathloop breas signet epic~
+ShD  Wrathloop of Breas~
+Desc Wrathloop of Breas lies here.~
+ExtF 192
+Wear -1
+Lev  51
+Cost 82743012
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -12 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 2 5 0 0
+Affect -1 51 -1 -5 24 0 0
+Affect -1 51 -1 2 3 0 0
+ExDe wrathloop breas signet epic provenance~ Wrathloop of Breas, item level 51.
+Quality: epic; made for a necromancer.
+Found by Astarti on floor 2 of Gardens of Rot (run 266), 2027-01-01; serial 1798774912000.
 ~
 End
 
