@@ -34805,3 +34805,33 @@
 1798761980	cmd	Astarti	49	40221	dungeon.are	standing	48	0	-	south		You sweat profusely, and your skin burns. // You hit yourself. [-9] // A Healing Room	-	+
 1798761981	cmd	Astarti	49	40221	dungeon.are	standing	47	0	-	sleep		You go to sleep.	-	-
 1798762075	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1798762269	cmd	Astarti	49	40221	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798762270	cmd	Astarti	49	40221	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798762276	cmd	Astarti	49	40221	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798762276	cmd	Astarti	49	40222	dungeon.are	standing	100	0	-	north		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.  Old	-	+
+1798762278	cmd	Astarti	49	40223	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. [-9] // A crooked stair landing	-	+
+1798762279	cmd	Astarti	49	40230	dungeon.are	standing	98	0	-	north		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798762280	cmd	Astarti	49	40231	dungeon.are	standing	98	0	-	north		A collapsed ossuary //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798762281	cmd	Astarti	49	40228	dungeon.are	standing	98	0	-	west		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798762283	cmd	Astarti	49	40228	dungeon.are	standing	98	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the wraith. // Your tentacle devastates the wraith! [-32]	-	+
+1798762286	cmd	Astarti	49	40228	dungeon.are	fighting	96	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798762286	cmd	Astarti	49	40228	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798762287	cmd	Astarti	49	40228	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere === OBLITERATES === the wraith! [-144]	-	-
+1798762290	cmd	Astarti	49	40228	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the wraith! [-109]	-	-
+1798762293	cmd	Astarti	49	40228	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the wraith! [-111]	-	-
+1798762296	cmd	Astarti	49	40228	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the wraith! [-97]	-	-
+1798762299	cmd	Astarti	49	40228	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere === OBLITERATES === the wraith! [-137]	-	-
+1798762302	got	Astarti	49	40228	dungeon.are	39823	a Cracked hauberk	armor	49	749994	autoloot	corpse of the wraith
+1798762302	got	Astarti	49	40228	dungeon.are	39837	a draught of second wind	potion	49	374997	autoloot	corpse of the wraith
+1798762302	coin	Astarti	49	40228	dungeon.are	+2	loot	autoloot	corpse of the wraith	3380902244
+1798762302	coin	Astarti	49	40228	dungeon.are	+94	loot	cast	corpse of the wraith	3380902338
+1798762302	cmd	Astarti	49	40228	dungeon.are	fighting	94	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere === OBLITERATES === the wraith! [-144]	-	+
+1798762305	cmd	Astarti	49	40228	dungeon.are	standing	94	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 48 (17/19 cleared), 127 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4168 experience, 161 quest points.	-	+
+1798762305	cmd	Astarti	49	40228	dungeon.are	standing	94	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798762305	cmd	Astarti	49	40240	dungeon.are	standing	94	0	-	west		A cold embalming room //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.	-	+
+1798762306	cmd	Astarti	49	40240	dungeon.are	standing	94	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Death knight. // Your tentacle devastates the Death knight! [-30]	-	+
+1798762309	cmd	Astarti	49	40240	dungeon.are	fighting	94	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798762309	cmd	Astarti	49	40240	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the Death knight. [-8] // Your grasping hands hits the Death knight. [-10]	-	+
+1798762312	cmd	Astarti	49	40240	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the Death knight! [-27] // Your grasping hands wounds the Death knight. [-18]	-	+
+1798762315	cmd	Astarti	49	40240	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls the Death knight. [-23] // Your grasping hands MUTILATES the Death knight! [-40]	-	+
+1798762318	cmd	Astarti	49	40240	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES the Death knight! [-38] // Your grasping hands hits the Death knight. [-12]	-	+
