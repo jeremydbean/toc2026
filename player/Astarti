@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798805372
+LogO 1798805418
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 303139
+Plyd 303185
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -116,11 +116,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  535 1163 2615 4137 800 800
-NewGold 16911
-NewPlat 3544
-NewCopp 6452
-NewSilv 7
+HMV  543 1166 2636 4159 800 800
+NewGold 82
+NewPlat 3739
+NewCopp 22
+NewSilv 61
 BankCP 0
 IntTime 1798759774
 IntTotal 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7508 7512 7514-7515 7518 7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798805372
+LastOut  1798805418
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -273,11 +273,11 @@ Trai 15
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -34
+Save  -37
 Alig  -1000
 ACs -106 -106 -106 -106
 Attr 13 13 13 13 13 9
-AMod 0 9 5 6 4 0
+AMod 0 9 6 6 4 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Hero of the Second Order~
 Pnts 5080
@@ -369,11 +369,11 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'poison'  52   1   0   0          0          0
-AffD 'armor'  49   7 -20  17          0          0
-AffD 'haste'  41  20   4   2    2097152          0
-AffD 'sanctuary'  46  20   0   0        128          0
-AffD 'shield'  45  18 -20  17          0          0
+AffD 'poison'  52   0   0   0          0          0
+AffD 'armor'  49   6 -20  17          0          0
+AffD 'haste'  41  19   4   2    2097152          0
+AffD 'sanctuary'  46  19   0   0        128          0
+AffD 'shield'  45  17 -20  17          0          0
 End
 
 #O
@@ -514,27 +514,6 @@ Spell 1 'word of recall'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name stout band branani magic~
-ShD  a Stout band of Branani~
-Desc A Stout band of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  43
-Cost 1316316
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 43 -1 -3 24 0 0
-Affect -1 43 -1 27 13 0 0
-ExDe stout band branani magic provenance~ a Stout band of Branani, item level 43.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 263), 2026-12-31; serial 1798732212000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -547,27 +526,6 @@ Cond 100
 Repd 0
 Val  43 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name lucky pendant oak magic~
-ShD  a Lucky pendant of the Oak~
-Desc A Lucky pendant of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  43
-Cost 1316316
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 43 -1 -3 24 0 0
-Affect -1 43 -1 27 13 0 0
-ExDe lucky pendant oak magic provenance~ a Lucky pendant of the Oak, item level 43.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798732782000.
-~
 End
 
 #O
@@ -588,46 +546,6 @@ Affect -1 43 -1 1 3 0 0
 ExDe stout sabatons sage magic provenance~ Stout sabatons of the Sage, item level 43.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798733186000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name legguards elestair magic~
-ShD  legguards of Elestair~
-Desc Legguards of Elestair lie here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-AffD 'socket' 163 -1 1 13 0 0
-AffD 'socket' 163 -1 -1 24 0 0
-AffD 'socket' 63 -1 5 12 0 0
-Affect -1 44 -1 10 12 0 0
-ExDe legguards elestair magic provenance~ legguards of Elestair, item level 44.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798734253000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy kite shield common~
-ShD  a Sturdy kite shield~
-Desc A Sturdy kite shield lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 45.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Burning Below (run 264), 2026-12-31; serial 1798744444000.
 ~
 End
 
@@ -719,27 +637,6 @@ Affect -1 49 -1 30 13 0 0
 ExDe gloves oak magic provenance~ gloves of the Oak, item level 49.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798763025000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 165 -1 1 13 0 0
-AffD 'socket' 165 -1 -1 24 0 0
-AffD 'socket' 65 -1 6 12 0 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of Gardens of Rot (run 266), 2027-01-01; serial 1798770250000.
 ~
 End
 
@@ -860,30 +757,6 @@ ExDe lucky bracer magic provenance~ a Lucky bracer, item level 52.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name lucky breastplate draga magic~
-ShD  a Lucky breastplate of Draga~
-Desc A Lucky breastplate of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 165 -1 1 13 0 0
-AffD 'socket' 165 -1 -1 24 0 0
-AffD 'socket' 65 -1 6 12 0 0
-Affect -1 52 -1 3 19 0 0
-Affect -1 52 -1 -3 24 0 0
-ExDe lucky breastplate draga magic provenance~ a Lucky breastplate of Draga, item level 52.
-Quality: magic; made for a cleric.
-Found by Astarti on floor 3 of The Cinder Halls (run 267), 2027-01-01; serial 1798785417000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -944,26 +817,6 @@ ExDe gloomguard armguards rare provenance~ Gloomguard armguards, item level 52.
 End
 
 #O
-Vnum 39954
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39935
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39832
 Nest 0
 Name sturdy cuff common~
@@ -982,24 +835,6 @@ ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 52.
 End
 
 #O
-Vnum 39829
-Nest 0
-Name plain kite shield common~
-ShD  a Plain kite shield~
-Desc A Plain kite shield lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe plain kite shield common provenance~ a Plain kite shield, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798793320000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
@@ -1007,83 +842,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name moth-eaten sleeves junk~
-ShD  Moth-eaten sleeves~
-Desc Moth-eaten sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 52.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798793384000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy cuff common~
-ShD  a Sturdy cuff~
-Desc A Sturdy cuff lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798792015001.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name legguards owl magic~
-ShD  legguards of the Owl~
-Desc Legguards of the Owl lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 52 -1 2 4 0 0
-ExDe legguards owl magic provenance~ legguards of the Owl, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798793946000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name kite shield breas magic~
-ShD  a kite shield of Breas~
-Desc A kite shield of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 52 -1 -8 17 0 0
-Affect -1 52 -1 24 13 0 0
-ExDe kite shield breas magic provenance~ a kite shield of Breas, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798793971000.
-~
 End
 
 #O
@@ -1099,142 +857,15 @@ Cost 28121808
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 164 -1 1 13 0 0
+AffD 'socket' 164 -1 -1 24 0 0
+AffD 'socket' 64 -1 6 12 0 0
 Affect -1 52 -1 -3 24 0 0
 Affect -1 52 -1 -8 17 0 0
 Affect -1 52 -1 24 13 0 0
 ExDe lucky leggings breas magic provenance~ Lucky leggings of Breas, item level 52.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798794416000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cape common provenance~ a Fine cape, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798794635000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine shield common~
-ShD  a Fine shield~
-Desc A Fine shield lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine shield common provenance~ a Fine shield, item level 52.
-Quality: common; made for a cleric.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798795001000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name frayed amulet junk~
-ShD  a Frayed amulet~
-Desc A Frayed amulet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed amulet junk provenance~ a Frayed amulet, item level 52.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798795049000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798795049001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine sleeves common~
-ShD  Fine sleeves~
-Desc Fine sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sleeves common provenance~ Fine sleeves, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798792015000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name moth-eaten belt junk~
-ShD  a Moth-eaten belt~
-Desc A Moth-eaten belt lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 52.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Sunken Crypt (run 268), 2027-01-01; serial 1798795734000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound band common provenance~ a Sound band, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Sunken Crypt (run 268), 2027-01-01; serial 1798796966000.
 ~
 End
 
@@ -1257,78 +888,6 @@ ExDe sturdy torc common provenance~ a Sturdy torc, item level 52.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name fine pendant common~
-ShD  a Fine pendant~
-Desc A Fine pendant lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine pendant common provenance~ a Fine pendant, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Sunken Crypt (run 268), 2027-01-01; serial 1798797832001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name battleworn sleeves junk~
-ShD  Battleworn sleeves~
-Desc Battleworn sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe battleworn sleeves junk provenance~ Battleworn sleeves, item level 52.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 2 of Sunken Crypt (run 268), 2027-01-01; serial 1798798909000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name moth-eaten cloak junk~
-ShD  a Moth-eaten cloak~
-Desc A Moth-eaten cloak lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten cloak junk provenance~ a Moth-eaten cloak, item level 52.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of Sunken Crypt (run 268), 2027-01-01; serial 1798799361000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine torc common provenance~ a Fine torc, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Sunken Crypt (run 268), 2027-01-01; serial 1798801605000.
-~
-End
-
-#O
 Vnum 39831
 Nest 0
 Name ironcinch draga girdle epic~
@@ -1340,8 +899,10 @@ Lev  52
 Cost 84365424
 Cond 100
 Repd 0
+AffD 'socket' 165 -1 1 13 0 0
+AffD 'socket' 165 -1 -1 24 0 0
+AffD 'socket' 65 -1 6 12 0 0
 AffD 'socket' 305 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 52 -1 -12 17 0 0
 ExDe ironcinch draga girdle epic provenance~ Ironcinch of Draga, item level 52.
 Quality: epic; made for a necromancer.
@@ -1360,106 +921,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain armguards common provenance~ Plain armguards, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Sunken Crypt (run 268), 2027-01-01; serial 1798802993001.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name arcane buckler elestair magic~
-ShD  an Arcane buckler of Elestair~
-Desc An Arcane buckler of Elestair lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Affect -1 52 -1 32 12 0 0
-Affect -1 52 -1 3 12 0 0
-ExDe arcane buckler elestair magic provenance~ an Arcane buckler of Elestair, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798803065000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name lucky mantle devota magic~
-ShD  a Lucky mantle of Devota~
-Desc A Lucky mantle of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 52 -1 -3 24 0 0
-Affect -1 52 -1 24 12 0 0
-Affect -1 52 -1 1 4 0 0
-ExDe lucky mantle devota magic provenance~ a Lucky mantle of Devota, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798803685000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 52.
-Quality: common; made for a monk.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798803900000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name lucky mantle sage magic~
-ShD  a Lucky mantle of the Sage~
-Desc A Lucky mantle of the Sage lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 52 -1 -3 24 0 0
-Affect -1 52 -1 2 3 0 0
-ExDe lucky mantle sage magic provenance~ a Lucky mantle of the Sage, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798804328000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name doommail robe rare~
@@ -1472,54 +933,18 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  5 5 5 5 0
+AffD 'socket' 165 -1 1 13 0 0
+AffD 'socket' 165 -1 -1 24 0 0
+AffD 'socket' 65 -1 6 12 0 0
+AffD 'socket' 145 -1 4 12 0 0
+AffD 'socket' 45 -1 1 4 0 0
 AffD 'socket' 312 -1 24 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 43 12 0 0
 Affect -1 53 -1 -15 17 0 0
 Affect -1 53 -1 2 3 0 0
 ExDe doommail robe rare provenance~ Doommail, a robe, item level 53.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798804462000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 53.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798805178000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name hauberk branani magic~
-ShD  a hauberk of Branani~
-Desc A hauberk of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 -3 24 0 0
-ExDe hauberk branani magic provenance~ a hauberk of Branani, item level 53.
-Quality: magic; made for a mage.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798805265000.
 ~
 End
 
@@ -1536,6 +961,16 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39953
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH

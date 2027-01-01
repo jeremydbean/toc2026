@@ -43993,3 +43993,66 @@
 1798805402	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	compare	'plain kite shield'	A) a Plain kite shield -- Common, item level 52 // B) Duskwall, a shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
 1798805404	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	compare	'stormcharm torc'	A) Stormcharm, a torc -- Rare, item level 51 (+1 hidden) // B) Gloomcharm, a torc -- Rare, item level 51 (worn) (+1 hidden) //                        A            B	-	+
 1798805405	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	compare	'sturdy kite shield'	A) a Sturdy kite shield -- Common, item level 45 // B) Duskwall, a shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798805407	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	compare	'legguards elestair'	A) legguards of Elestair -- Magic, item level 44 // B) Lucky leggings of Breas -- Magic, item level 52 (worn) //                        A            B	-	+
+1798805408	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	compare	'lucky pendant oak'	A) a Lucky pendant of the Oak -- Magic, item level 43 // B) Gloomcharm, a torc -- Rare, item level 51 (worn) (+1 hidden) //                        A            B	-	+
+1798805410	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	compare	'stout band branani'	A) a Stout band of Branani -- Magic, item level 43 // B) Wrathloop of Breas -- Epic, item level 51 (worn) (+1 hidden) //                        A            B	-	+
+1798805411	cmd	Astarti	53	39800	dungeon.are	standing	46	1	-	wear	upgrade	You stop using Gloomcharm, a torc. // You wear Stormcharm, a torc around your neck. // You stop using Wrathloop of Breas.	-	+
+1798805411	item	Astarti	53	39800	dungeon.are	39823	a hauberk of Branani	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39828	Frayed armguards	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39830	a Lucky mantle of the Sage	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39828	Sturdy armguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39830	a Lucky mantle of Devota	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39829	an Arcane buckler of Elestair	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39828	Plain armguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39834	a Fine torc	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39830	a Moth-eaten cloak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39828	Battleworn sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39834	a Fine pendant	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39833	a Sound band	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39828	Fine sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39831	a Fine girdle	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39834	a Frayed amulet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39829	a Fine shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39830	a Fine cape	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39829	a kite shield of Breas	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39825	legguards of the Owl	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39828	Moth-eaten sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39829	a Plain kite shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	got	Astarti	53	39800	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	salvage	-
+1798805411	item	Astarti	53	39800	dungeon.are	39823	a Lucky breastplate of Draga	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	got	Astarti	53	39800	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	salvage	-
+1798805411	item	Astarti	53	39800	dungeon.are	39832	a Sound bracer	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39829	a Sturdy kite shield	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	got	Astarti	53	39800	dungeon.are	39953	a clear gloomstone	treasure	18	367488	salvage	-
+1798805411	item	Astarti	53	39800	dungeon.are	39825	legguards of Elestair	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39834	a Lucky pendant of the Oak	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	item	Astarti	53	39800	dungeon.are	39833	a Stout band of Branani	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798805411	coin	Astarti	53	39800	dungeon.are	+26708970	other	salvage	-	3739826122
+1798805411	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: 2 perfect gloomstones, a clear gloomstone. // 29 pieces: 26p 70g 89s 70c.	-	-
+1798805412	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	remove	'doommail robe'	You stop using Doommail, a robe.	-	-
+1798805412	item	Astarti	53	39800	dungeon.are	39935	a perfect topaz	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798805412	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	socket	'perfect topaz' 'doommail robe'	Mirabel sets a perfect topaz with a few quick turns of her pliers. // Doommail, a robe has 2 sockets: //   1) a perfect topaz	-	+
+1798805412	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	wear	'doommail robe'	You wear Doommail, a robe on your body.	-	-
+1798805413	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	remove	'doommail robe'	You stop using Doommail, a robe.	-	-
+1798805413	item	Astarti	53	39800	dungeon.are	39955	a perfect gloomstone	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798805413	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	socket	'perfect gloomstone' 'doommail robe'	Mirabel sets a perfect gloomstone with a few quick turns of her pliers. // Doommail, a robe has 2 sockets: //   1) a perfect gloomstone	-	+
+1798805414	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	wear	'doommail robe'	You wear Doommail, a robe on your body.	-	-
+1798805415	cmd	Astarti	53	39800	dungeon.are	standing	45	0	-	remove	'ironcinch draga'	You stop using Ironcinch of Draga.	-	-
+1798805415	item	Astarti	53	39800	dungeon.are	39955	a perfect gloomstone	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798805415	cmd	Astarti	53	39800	dungeon.are	standing	45	0	-	socket	'perfect gloomstone' 'ironcinch draga'	Mirabel sets a perfect gloomstone with a few quick turns of her pliers. // Ironcinch of Draga has 1 socket: //   1) a perfect gloomstone	-	-
+1798805416	cmd	Astarti	53	39800	dungeon.are	standing	45	0	-	wear	'ironcinch draga'	You wear Ironcinch of Draga about your waist.	-	-
+1798805417	cmd	Astarti	53	39800	dungeon.are	standing	45	0	-	remove	'lucky leggings breas'	You stop using Lucky leggings of Breas.	-	-
+1798805417	item	Astarti	53	39800	dungeon.are	39954	a flawless gloomstone	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798805417	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	socket	'flawless gloomstone' 'lucky leggings breas'	Mirabel sets a flawless gloomstone with a few quick turns of her pliers. // Lucky leggings of Breas has 1 socket: //   1) a flawless gloomstone	-	-
+1798805418	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	wear	'lucky leggings breas'	You wear Lucky leggings of Breas on your legs.	-	-
+1798805418	moved	-	0	0	-	1074	component	84	a vial of froghemoth saliva	86495	0	15183	campus.are	18214	gelidia.are
+1798805419	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	remove	'gloomcharm torc'	You stop using Gloomcharm, a torc.	-	-
+1798805419	item	Astarti	53	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798805419	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	socket	'flawless amethyst' 'gloomcharm torc'	Mirabel sets a flawless amethyst with a few quick turns of her pliers. // Gloomcharm, a torc has 1 socket: //   1) a flawless amethyst	-	-
+1798805420	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	wear	'gloomcharm torc'	You wear Gloomcharm, a torc around your neck.	-	-
+1798805421	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	remove	'wrathloop breas'	You stop using Wrathloop of Breas.	-	-
+1798805421	item	Astarti	53	39800	dungeon.are	39953	a clear gloomstone	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798805421	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	socket	'clear gloomstone' 'wrathloop breas'	Mirabel sets a clear gloomstone with a few quick turns of her pliers. // Wrathloop of Breas has 1 socket: //   1) a clear gloomstone	-	-
+1798805422	cmd	Astarti	53	39800	dungeon.are	standing	46	0	-	wear	'wrathloop breas'	You wear Wrathloop of Breas on your left finger.	-	-
