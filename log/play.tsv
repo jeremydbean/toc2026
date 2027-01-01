@@ -35204,3 +35204,33 @@
 1798763995	cmd	Astarti	50	40274	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind decimates An ominous mummy! [-27]	-	-
 1798763998	cmd	Astarti	50	40274	dungeon.are	fighting	71	0	fight	time		It is 4 o'clock am, Day of Thunder, 10th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 00:39:58 2027	-	+
 1798763999	cmd	Astarti	50	40274	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** An ominous mummy! [-71]	-	-
+1798764001	cmd	Astarti	50	40274	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS An ominous mummy! [-42]	-	-
+1798764004	cmd	Astarti	50	40274	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS An ominous mummy! [-41]	-	-
+1798764007	got	Astarti	50	40274	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of An ominous mummy
+1798764007	coin	Astarti	50	40274	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	3380903308
+1798764007	coin	Astarti	50	40274	dungeon.are	+90	loot	cast	corpse of An ominous mummy	3380903398
+1798764007	cmd	Astarti	50	40274	dungeon.are	fighting	68	1	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** An ominous mummy! [-57] // An ominous mummy is DEAD!! // You hear An ominous mummy's death cry.	-	+
+1798764010	cmd	Astarti	50	40274	dungeon.are	standing	68	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 49 (9/23 cleared), 99 min left. // Below waits Ilsabet the Bone Abbess: Vampiric. // This run: +2.3 levels (cap 0), 4678 experience, 295 quest points.	-	+
+1798764011	cmd	Astarti	50	40274	dungeon.are	standing	68	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798764011	cmd	Astarti	50	40273	dungeon.are	standing	68	0	-	east		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798764012	cmd	Astarti	50	40252	dungeon.are	standing	68	0	-	north		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  This is a	-	+
+1798764013	cmd	Astarti	50	40253	dungeon.are	standing	68	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798764015	cmd	Astarti	50	40254	dungeon.are	standing	68	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798764016	cmd	Astarti	50	40263	dungeon.are	standing	68	0	-	north		A dripping catacomb //   A lid lies broken beside an open coffin, and the coffin is empty.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1798764017	cmd	Astarti	50	40263	dungeon.are	standing	68	0	-	kill	foe	The lost soul parries your attack. // Your stab misses the lost soul. [-0] // Your stab misses the lost soul. [-0]	-	-
+1798764020	cmd	Astarti	50	40263	dungeon.are	fighting	67	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-125]	-	-
+1798764023	cmd	Astarti	50	40263	dungeon.are	fighting	65	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-159]	-	-
+1798764025	cmd	Astarti	50	40263	dungeon.are	fighting	65	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-128]	-	-
+1798764028	cmd	Astarti	50	40263	dungeon.are	fighting	63	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-166]	-	-
+1798764031	cmd	Astarti	50	40263	dungeon.are	fighting	63	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798764034	cmd	Astarti	50	40263	dungeon.are	fighting	61	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798764037	cmd	Astarti	50	40263	dungeon.are	fighting	61	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the lost soul! [-87]	-	-
+1798764040	cmd	Astarti	50	40263	dungeon.are	fighting	59	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798764043	coin	Astarti	50	40263	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3380903400
+1798764043	coin	Astarti	50	40263	dungeon.are	+96	loot	cast	corpse of the lost soul	3380903496
+1798764043	cmd	Astarti	50	40263	dungeon.are	fighting	59	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< the lost soul! [-202]	-	+
+1798764046	cmd	Astarti	50	40263	dungeon.are	standing	60	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 49 (10/23 cleared), 98 min left. // Below waits Ilsabet the Bone Abbess: Vampiric. // This run: +2.3 levels (cap 0), 4678 experience, 295 quest points.	-	+
+1798764046	cmd	Astarti	50	40263	dungeon.are	standing	60	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798764046	cmd	Astarti	50	40264	dungeon.are	standing	60	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798764048	cmd	Astarti	50	40265	dungeon.are	standing	60	0	-	east		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1798764049	cmd	Astarti	50	40265	dungeon.are	standing	60	0	-	kill	foe	The Death knight parries your attack. // Your stab misses the Death knight. [-0] // Your stab misses the Death knight. [-0]	-	-
