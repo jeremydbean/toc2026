@@ -37944,3 +37944,18 @@
 1798777141	cmd	Astarti	51	40111	dungeon.are	standing	79	0	-	north		A forest of pale stalks //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
 1798777142	cmd	Astarti	51	40112	dungeon.are	standing	79	0	-	west		A sunken mushroom grove //   The air is warm and wet, thick with a sweet, rotten smell.  Shelf fungus // juts from the rock in tiers like the steps of a stair.	-	+
 1798777144	cmd	Astarti	51	40112	dungeon.are	standing	79	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack. // Your punch misses A Dwarven Miner. [-0]	-	-
+1798777146	cmd	Astarti	51	40112	dungeon.are	fighting	79	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798777147	cmd	Astarti	51	40112	dungeon.are	fighting	79	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798777147	cmd	Astarti	51	40112	dungeon.are	fighting	79	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle DISEMBOWELS A Dwarven Miner! [-43]	-	+
+1798777150	cmd	Astarti	51	40112	dungeon.are	fighting	77	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEVASTATES *** A Dwarven Miner! [-67]	-	+
+1798777153	cmd	Astarti	51	40112	dungeon.are	fighting	74	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798777156	cmd	Astarti	51	40112	dungeon.are	fighting	74	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEMOLISHES *** A Dwarven Miner! [-58]	-	+
+1798777159	cmd	Astarti	51	40112	dungeon.are	fighting	72	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle MASSACRES A Dwarven Miner! [-49]	-	+
+1798777162	coin	Astarti	51	40112	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3466534164
+1798777162	coin	Astarti	51	40112	dungeon.are	+102	loot	cast	corpse of A Dwarven Miner	3466534266
+1798777162	skill	Astarti	51	40112	dungeon.are	tentacles	82	83	success	cast
+1798777162	cmd	Astarti	51	40112	dungeon.are	fighting	70	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle devastates A Dwarven Miner! [-32]	-	+
+1798777165	cmd	Astarti	51	40112	dungeon.are	standing	71	0	-	dungeon		Gardens of Rot, floor 4 of 4 at level 51 (20/25 cleared), 123 min left. // Below waits Old Puffcap Grandfather of the Bloom: Fire Enchanted. // This run: +0.7 levels (cap 0), 8923 experience, 65 quest points.	-	+
+1798777165	cmd	Astarti	51	40112	dungeon.are	standing	71	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798777165	cmd	Astarti	51	40113	dungeon.are	standing	71	0	-	south		A sunken mushroom grove //   Every step raises a puff of drifting spores that glitter in the dark.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798777167	cmd	Astarti	51	40113	dungeon.are	standing	71	0	-	kill	foe	Your punch misses a Black Troll. [-0] // Your punch misses a Black Troll. [-0] // A Black Troll parries your attack.	-	-
