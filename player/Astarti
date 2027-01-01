@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798763007
+LogO 1798763056
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 260774
+Plyd 260823
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,12 +100,12 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 644 667 49
-MeleeRatio 815 600
+SkillDamage 616 668 49
+MeleeRatio 885 601
 Scro 22
 Room 39800
 Dungeon 265 1798756716 20817 779 455
-DRenown 1036 1036 0 20819 0 20817 9 0 0 20819 2974 8 5 1 0 6 1 0 4 1 0 2 150 150 -
+DRenown 1040 1040 0 20819 4 20817 9 0 0 20819 2974 8 5 1 0 6 1 0 4 1 0 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  454 1076 3120 3916 768 768
+HMV  528 1106 3342 3916 768 768
 NewGold 389
 NewPlat 3377
-NewCopp 3932
+NewCopp 4030
 NewSilv 85
 BankCP 0
 IntTime 1798759774
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3527
+AchKills 3528
 AchQuests 0
 AchDeaths 15
 AchExplore 0
@@ -216,7 +216,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 63
 AchCount dungeon-runs 55
-AchCount dungeon-floors 126
+AchCount dungeon-floors 127
 AchCount dungeon-bosses 55
 AchCount dungeon-epics 17
 AchCount dungeon-legendaries 5
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7508 7514 7518 7530 7533 7545 7580-7581 7586 7597-7599 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798763007
+LastOut  1798763056
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -237,8 +237,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 8695
-Exp  99615
+QuestPnts 8829
+Exp  99825
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -267,7 +267,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 25
 Trai 19
 Tutorial 1 1828799
@@ -275,7 +275,7 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -9
 Alig  -300
-ACs -75 -75 -75 -75
+ACs -71 -71 -71 -71
 Attr 13 13 13 13 13 9
 AMod 0 3 2 4 2 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -366,10 +366,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  49  21 -20  17          0          0
-AffD 'shield'  48  45 -20  17          0          0
-AffD 'haste'  13   4   4   2    2097152          0
-AffD 'sanctuary'  15   4   0   0        128          0
+AffD 'armor'  48  20 -20  17          0          0
+AffD 'shield'  48  44 -20  17          0          0
+AffD 'haste'  13   3   4   2    2097152          0
+AffD 'sanctuary'  15   3   0   0        128          0
 End
 
 #O
@@ -550,7 +550,7 @@ Nest 0
 Name sturdy gauntlets common~
 ShD  Sturdy gauntlets~
 Desc Sturdy gauntlets lie here.~
-Wear 9
+Wear -1
 Lev  43
 Cost 658158
 Cond 100
@@ -1038,6 +1038,26 @@ Val  6 6 6 6 0
 ExDe plain gloves common provenance~ Plain gloves, item level 49.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798762340000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gloves oak magic~
+ShD  gloves of the Oak~
+Desc Gloves of the Oak lie here.~
+ExtF 64
+Wear 9
+Lev  49
+Cost 1499988
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 49 -1 30 13 0 0
+ExDe gloves oak magic provenance~ gloves of the Oak, item level 49.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798763025000.
 ~
 End
 
