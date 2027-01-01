@@ -39640,3 +39640,22 @@
 1798783086	cmd	Astarti	52	40193	dungeon.are	fighting	78	0	fight	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1798783089	cmd	Astarti	52	40193	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle DISEMBOWELS A Scorched Giant! [-41]	-	+
 1798783092	cmd	Astarti	52	40193	dungeon.are	fighting	72	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798783095	cmd	Astarti	52	40193	dungeon.are	fighting	70	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle mauls A Scorched Giant. [-24]	-	+
+1798783098	cmd	Astarti	52	40193	dungeon.are	fighting	67	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle DISMEMBERS A Scorched Giant! [-46]	-	+
+1798783101	coin	Astarti	52	40193	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	3481628701
+1798783101	coin	Astarti	52	40193	dungeon.are	+104	loot	cast	corpse of A Scorched Giant	3481628805
+1798783101	cmd	Astarti	52	40193	dungeon.are	fighting	67	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle *** DEVASTATES *** A Scorched Giant! [-67]	-	+
+1798783104	cmd	Astarti	52	40193	dungeon.are	standing	67	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 52 (2/16 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2674 experience, 16 quest points.	-	+
+1798783104	cmd	Astarti	52	40194	dungeon.are	standing	67	0	-	east		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1798783104	cmd	Astarti	52	40195	dungeon.are	standing	67	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798783105	cmd	Astarti	52	40195	dungeon.are	standing	67	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
+1798783110	cmd	Astarti	52	40195	dungeon.are	fighting	67	0	fight	cast	'tentacles' foe	You lost your concentration.	-	-
+1798783112	cmd	Astarti	52	40195	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes An Ember Drake. [-8] // Your grasping hands grazes An Ember Drake. [-6]	-	+
+1798783115	cmd	Astarti	52	40195	dungeon.are	fighting	62	0	fight	cast	'dust devil'	Your shrieking wind mauls An Ember Drake. [-23]	-	-
+1798783118	cmd	Astarti	52	40195	dungeon.are	fighting	62	0	fight	cast	'vampiric touch'		-	-
+1798783121	skill	Astarti	52	40195	dungeon.are	skeletal hands	90	91	success	cast
+1798783121	cmd	Astarti	52	40195	dungeon.are	fighting	60	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes An Ember Drake. [-6] // Your grasping hands hits An Ember Drake. [-12]	-	+
+1798783123	cmd	Astarti	52	40195	dungeon.are	fighting	60	0	fight	cast	'cause serious'	Your spell decimates An Ember Drake! [-26]	-	-
+1798783126	cmd	Astarti	52	40195	dungeon.are	fighting	60	0	fight	cast	'chill touch'	Your chilling touch grazes An Ember Drake. [-6]	-	-
+1798783129	cmd	Astarti	52	40195	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind mauls An Ember Drake. [-22]	-	-
+1798783132	cmd	Astarti	52	40195	dungeon.are	fighting	58	0	fight	cast	'energy drain'		-	-
