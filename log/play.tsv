@@ -41468,3 +41468,24 @@
 1798792260	cmd	Astarti	52	40003	dungeon.are	fighting	46	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere *** DEVASTATES *** An Ash Wraith! [-77]	-	-
 1798792263	cmd	Astarti	52	40003	dungeon.are	fighting	44	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ash Wraith! [-160]	-	-
 1798792266	cmd	Astarti	52	40003	dungeon.are	fighting	44	0	fight	cast	'cause serious'	Your spell scratches An Ash Wraith. [-3]	-	-
+1798792268	cmd	Astarti	52	40003	dungeon.are	fighting	44	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< An Ash Wraith! [-202]	-	-
+1798792271	cmd	Astarti	52	40003	dungeon.are	fighting	44	0	fight	cast	'cause serious'	Your spell injures An Ash Wraith. [-16]	-	-
+1798792274	cmd	Astarti	52	40003	dungeon.are	fighting	44	0	fight	cast	'cause serious'	Your spell mauls An Ash Wraith. [-23]	-	-
+1798792277	cmd	Astarti	52	40003	dungeon.are	fighting	42	0	fight	cast	'cause serious'	Your spell grazes An Ash Wraith. [-5]	-	-
+1798792279	cmd	Astarti	52	40003	dungeon.are	fighting	42	0	fight	cast	'cause serious'	Your spell mauls An Ash Wraith. [-23]	-	-
+1798792282	cmd	Astarti	52	40003	dungeon.are	fighting	40	0	fight	cast	'cause serious'	Your spell hits An Ash Wraith. [-10]	-	-
+1798792285	cmd	Astarti	52	40003	dungeon.are	fighting	38	0	fight	cast	'cause serious'	Your spell hits An Ash Wraith. [-12]	-	-
+1798792288	cmd	Astarti	52	40003	dungeon.are	fighting	35	0	fight	cast	'cause serious'	Your spell decimates An Ash Wraith! [-26]	-	-
+1798792290	cmd	Astarti	52	40003	dungeon.are	fighting	35	0	fight	cast	'cause serious'	Your spell grazes An Ash Wraith. [-8]	-	-
+1798792293	got	Astarti	52	40003	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of An Ash Wraith
+1798792293	got	Astarti	52	40003	dungeon.are	39832	a Sturdy cuff	armor	52	14060904	autoloot	corpse of An Ash Wraith
+1798792293	coin	Astarti	52	40003	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	3544390876
+1798792293	coin	Astarti	52	40003	dungeon.are	+104	loot	cast	corpse of An Ash Wraith	3544390980
+1798792293	cmd	Astarti	52	40003	dungeon.are	fighting	35	2	fight	cast	'energy drain'	Your alignment has lowered by 50. // Wow....what a rush! // Your energy drain hits An Ash Wraith. [-11]	-	+
+1798792296	cmd	Astarti	52	40003	dungeon.are	standing	36	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (3/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 378 experience, 0 quest points.	-	+
+1798792296	item	Astarti	52	40003	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798792296	cmd	Astarti	52	40003	dungeon.are	standing	36	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1798792297	cmd	Astarti	52	40003	dungeon.are	standing	38	0	-	open	gift	I see no gift here.	-	-
+1798792297	cmd	Astarti	52	40004	dungeon.are	standing	38	0	-	west		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.  This is a	-	+
+1798792298	cmd	Astarti	52	40004	dungeon.are	standing	38	0	-	fill	skin spring	Your container is full.	-	-
+1798792299	cmd	Astarti	52	40004	dungeon.are	standing	38	0	-	sleep		You go to sleep.	-	-
