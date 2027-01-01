@@ -38288,3 +38288,5 @@
 1798778188	cmd	Astarti	51	40092	dungeon.are	standing	13	0	-	west		A Healing Room //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.  This is a	-	+
 1798778189	cmd	Astarti	51	40092	dungeon.are	standing	13	0	-	sleep		You go to sleep.	-	-
 1798778275	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1798778582	cmd	Astarti	51	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798778583	cmd	Astarti	51	40092	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
