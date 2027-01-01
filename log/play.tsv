@@ -39425,3 +39425,24 @@
 1798782692	cmd	Astarti	52	40173	dungeon.are	standing	65	0	-	west		Alas, you cannot go that way.	-	-
 1798782693	cmd	Astarti	52	40173	dungeon.are	standing	66	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
 1798782697	cmd	Astarti	52	40173	dungeon.are	fighting	64	0	fight	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the hellhound. // Your tentacle maims the hellhound! [-33]	-	+
+1798782700	cmd	Astarti	52	40173	dungeon.are	fighting	64	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the hellhound. // Your tentacle DISMEMBERS the hellhound! [-48]	-	+
+1798782703	cmd	Astarti	52	40173	dungeon.are	fighting	62	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the hellhound and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the hellhound! [-155]	-	-
+1798782706	got	Astarti	52	40173	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of the hellhound
+1798782706	coin	Astarti	52	40173	dungeon.are	+2	loot	autoloot	corpse of the hellhound	3481627387
+1798782706	coin	Astarti	52	40173	dungeon.are	+98	loot	cast	corpse of the hellhound	3481627485
+1798782706	cmd	Astarti	52	40173	dungeon.are	fighting	60	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the hellhound. [-8] // Your grasping hands injures the hellhound. [-14]	-	+
+1798782709	cmd	Astarti	52	40173	dungeon.are	standing	60	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 52 (9/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 978 experience, 0 quest points.	-	+
+1798782709	cmd	Astarti	52	40174	dungeon.are	standing	60	0	-	north		A cavern of ash //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
+1798782709	cmd	Astarti	52	40174	dungeon.are	standing	60	0	-	north		A hellhound lunges into your path before you can get away! // You dodge a hellhound's attack.	-	-
+1798782710	cmd	Astarti	52	40174	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle *** DEVASTATES *** a hellhound! [-69]	-	+
+1798782713	cmd	Astarti	52	40174	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle *** DEMOLISHES *** a hellhound! [-58]	-	+
+1798782716	got	Astarti	52	40174	dungeon.are	39825	Plain leggings	armor	52	14060904	autoloot	corpse of a hellhound
+1798782716	got	Astarti	52	40174	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a hellhound
+1798782716	coin	Astarti	52	40174	dungeon.are	+2	loot	autoloot	corpse of a hellhound	3481627487
+1798782716	coin	Astarti	52	40174	dungeon.are	+96	loot	cast	corpse of a hellhound	3481627583
+1798782716	cmd	Astarti	52	40174	dungeon.are	fighting	60	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle devastates a hellhound! [-32]	-	+
+1798782719	cmd	Astarti	52	40174	dungeon.are	standing	60	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 52 (10/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1078 experience, 0 quest points.	-	+
+1798782719	cmd	Astarti	52	40175	dungeon.are	standing	60	0	-	north		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798782720	cmd	Astarti	52	40175	dungeon.are	standing	60	0	-	north		Alas, you cannot go that way.	-	-
+1798782721	cmd	Astarti	52	40175	dungeon.are	standing	60	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Lava Horror. // Your tentacle *** DEVASTATES *** A Lava Horror! [-67]	-	+
+1798782723	cmd	Astarti	52	40175	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Lava Horror. // Your tentacle *** DEVASTATES *** A Lava Horror! [-78]	-	+
