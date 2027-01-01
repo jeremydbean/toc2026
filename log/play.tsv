@@ -35611,3 +35611,5 @@
 1798765797	cmd	Astarti	50	40253	dungeon.are	standing	20	0	-	west		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
 1798765799	cmd	Astarti	50	40252	dungeon.are	standing	20	0	-	west		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  This is a	-	+
 1798765800	cmd	Astarti	50	40252	dungeon.are	standing	20	0	-	sleep		You go to sleep.	-	-
+1798766127	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798766128	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
