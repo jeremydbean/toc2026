@@ -46104,3 +46104,18 @@
 1798833842	cmd	Astarti	53	2471	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
 1798833844	cmd	Astarti	53	2472	dresden_xmas.are	standing	100	0	-	west		Corner of Wizards Way and Magic Street. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
 1798833845	cmd	Astarti	53	2473	dresden_xmas.are	standing	100	0	-	north		Magic Street. //   You are on an extremely clean cobblestone street, but it does not look normal. // It seems there is a slight glow coming from beneath the stones of the street.	-	+
+1798833846	cmd	Astarti	53	2474	dresden_xmas.are	standing	100	0	-	west		Bidom's Magic Shop. //   You enter what seems to be a small shop from the outside and are amazed to see // how large it really is.  Every wall has shelving to the ceiling filled with	-	+
+1798833848	coin	Astarti	53	2474	dresden_xmas.are	-10500	spent	buy	the wizard	3826125842
+1798833848	got	Astarti	53	2474	dresden_xmas.are	3042	a scroll of recall	scroll	0	10000	buy	the wizard
+1798833848	cmd	Astarti	53	2474	dresden_xmas.are	standing	100	0	-	buy	recall	You buy a scroll of recall.	-	-
+1798833849	coin	Astarti	53	2474	dresden_xmas.are	-10500	spent	buy	the wizard	3826115342
+1798833849	got	Astarti	53	2474	dresden_xmas.are	3042	a scroll of recall	scroll	0	10000	buy	the wizard
+1798833849	cmd	Astarti	53	2474	dresden_xmas.are	standing	100	0	-	buy	recall	You buy a scroll of recall.	-	-
+1798833850	cmd	Astarti	53	2473	dresden_xmas.are	standing	100	0	-	east		Magic Street. //   You are on an extremely clean cobblestone street, but it does not look normal. // It seems there is a slight glow coming from beneath the stones of the street.	-	+
+1798833851	cmd	Astarti	53	2472	dresden_xmas.are	standing	100	0	-	south		Corner of Wizards Way and Magic Street. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798833853	cmd	Astarti	53	2471	dresden_xmas.are	standing	100	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798833854	cmd	Astarti	53	2470	dresden_xmas.are	standing	100	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798833855	cmd	Astarti	53	2415	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798833856	cmd	Astarti	53	2402	dresden_xmas.are	standing	100	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798833858	cmd	Astarti	53	2401	dresden_xmas.are	standing	100	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798833859	cmd	Astarti	53	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
