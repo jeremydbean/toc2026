@@ -43683,3 +43683,24 @@
 1798804217	moved	-	0	0	-	1023	herb	37	a sprig of catnip	86411	0	13312	solace.are	13537	hell.are
 1798804220	cmd	Astarti	52	40101	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798804221	cmd	Astarti	52	40101	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798804223	cmd	Astarti	52	40090	dungeon.are	standing	100	0	-	east		The foot of the stair //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.  The stair	-	+
+1798804224	cmd	Astarti	52	40091	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798804225	cmd	Astarti	52	40092	dungeon.are	standing	100	0	-	south		A dripping catacomb //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1798804227	cmd	Astarti	52	40093	dungeon.are	standing	100	0	-	south		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798804228	cmd	Astarti	52	40093	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An ominous mummy. // Your tentacle grazes An ominous mummy. [-8]	-	+
+1798804231	cmd	Astarti	52	40093	dungeon.are	fighting	100	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798804231	cmd	Astarti	52	40093	dungeon.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch grazes An ominous mummy. [-8]	-	-
+1798804234	cmd	Astarti	52	40093	dungeon.are	fighting	100	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch injures An ominous mummy. [-14]	-	-
+1798804237	cmd	Astarti	52	40093	dungeon.are	fighting	100	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch wounds An ominous mummy. [-19]	-	-
+1798804240	cmd	Astarti	52	40093	dungeon.are	fighting	99	0	fight	cast	'chill touch'	Your chilling touch wounds An ominous mummy. [-18]	-	-
+1798804243	cmd	Astarti	52	40093	dungeon.are	fighting	99	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch mauls An ominous mummy. [-22]	-	-
+1798804246	cmd	Astarti	52	40093	dungeon.are	fighting	97	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch hits An ominous mummy. [-9]	-	-
+1798804249	cmd	Astarti	52	40093	dungeon.are	fighting	95	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch maims An ominous mummy! [-33]	-	-
+1798804252	cmd	Astarti	52	40093	dungeon.are	fighting	94	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch maims An ominous mummy! [-36]	-	-
+1798804255	cmd	Astarti	52	40093	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch hits An ominous mummy. [-10]	-	-
+1798804258	cmd	Astarti	52	40093	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch grazes An ominous mummy. [-5]	-	-
+1798804259	moved	-	0	0	-	1029	component	66	a strand of hair	86410	0	18025	icekeep.are	2603	arena.are
+1798804259	moved	-	0	0	-	1028	herb	43	a sprig of hyssop	86410	0	15025	campus.are	7809	valley.are
+1798804261	cmd	Astarti	52	40093	dungeon.are	fighting	93	0	fight	time		It is 12 o'clock am, Day of Thunder, 3rd the Month of Futility. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 11:51:01 2027	-	+
+1798804262	cmd	Astarti	52	40093	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch grazes An ominous mummy. [-5]	-	-
+1798804264	cmd	Astarti	52	40093	dungeon.are	fighting	92	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch mauls An ominous mummy. [-21]	-	-
