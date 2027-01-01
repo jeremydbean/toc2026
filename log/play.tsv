@@ -41199,3 +41199,6 @@
 1798791445	cmd	Astarti	52	40254	dungeon.are	standing	17	0	-	east		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  Every so // often the floor trembles, and dust sifts down.	-	+
 1798791446	cmd	Astarti	52	40253	dungeon.are	standing	17	0	-	south		A Healing Room //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.  This is a healing room.	-	+
 1798791447	cmd	Astarti	52	40253	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798791608	cmd	Astarti	52	40253	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798791609	cmd	Astarti	52	40253	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798791611	cmd	Astarti	52	40254	dungeon.are	standing	100	0	-	north		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  Every so // often the floor trembles, and dust sifts down.	-	+
