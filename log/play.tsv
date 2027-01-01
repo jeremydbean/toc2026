@@ -41639,3 +41639,13 @@
 1798793323	got	Astarti	52	40009	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
 1798793323	cmd	Astarti	52	40009	dungeon.are	standing	84	0	-	get	key	You get a tarnished vault key.	-	-
 1798793323	cmd	Astarti	52	40009	dungeon.are	standing	84	0	-	recite	sight 'gloomguard armguards'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: -2 save vs spell. // Gloomguard armguards	-	+
+1798793329	cmd	Astarti	52	40009	dungeon.are	standing	84	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798793330	cmd	Astarti	52	40010	dungeon.are	standing	84	0	-	south		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
+1798793331	cmd	Astarti	52	40011	dungeon.are	standing	84	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798793332	cmd	Astarti	52	40011	dungeon.are	standing	84	0	-	kill	foe	Your punch misses A Skeletal Warrior. [-0] // Your punch misses A Skeletal Warrior. [-0] // A Skeletal Warrior parries your attack.	-	-
+1798793335	cmd	Astarti	52	40011	dungeon.are	fighting	84	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798793335	cmd	Astarti	52	40011	dungeon.are	fighting	84	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798793335	cmd	Astarti	52	40011	dungeon.are	fighting	84	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures A Skeletal Warrior. [-15] // Your grasping hands injures A Skeletal Warrior. [-15]	-	+
+1798793338	cmd	Astarti	52	40011	dungeon.are	fighting	83	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits A Skeletal Warrior. [-12] // Your grasping hands DISMEMBERS A Skeletal Warrior! [-47]	-	+
+1798793341	cmd	Astarti	52	40011	dungeon.are	fighting	82	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes A Skeletal Warrior. [-6] // Your grasping hands hits A Skeletal Warrior. [-11]	-	+
+1798793344	cmd	Astarti	52	40011	dungeon.are	fighting	82	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches A Skeletal Warrior. [-3] // Your grasping hands MUTILATES A Skeletal Warrior! [-38]	-	+
