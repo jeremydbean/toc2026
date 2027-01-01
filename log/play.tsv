@@ -43513,3 +43513,22 @@
 1798803475	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
 1798803488	moved	-	0	0	-	1008	component	80	a glass encased wing of a fairy	86443	0	1636	wyvern.are	1717	wyvern.are
 1798803559	moved	-	0	0	-	1010	component	73	a roper's tentacle	86455	0	6324	arac.are	17027	ag.are
+1798803567	cmd	Astarti	52	40101	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798803568	cmd	Astarti	52	40101	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798803570	cmd	Astarti	52	40102	dungeon.are	standing	100	0	-	south		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798803571	cmd	Astarti	52	40102	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle *** DEMOLISHES *** a lacedon! [-58]	-	+
+1798803574	cmd	Astarti	52	40102	dungeon.are	fighting	98	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims a lacedon! [-35] // Your grasping hands hits a lacedon. [-11]	-	+
+1798803577	cmd	Astarti	52	40102	dungeon.are	fighting	98	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a lacedon. [-4] // Your grasping hands MANGLES a lacedon! [-53]	-	+
+1798803580	cmd	Astarti	52	40102	dungeon.are	fighting	98	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a lacedon. [-5] // Your grasping hands hits a lacedon. [-10]	-	+
+1798803582	cmd	Astarti	52	40102	dungeon.are	fighting	98	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a lacedon. [-4] // Your grasping hands scratches a lacedon. [-2]	-	+
+1798803585	cmd	Astarti	52	40102	dungeon.are	fighting	96	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISEMBOWELS a lacedon! [-41] // Your grasping hands wounds a lacedon. [-17]	-	+
+1798803588	cmd	Astarti	52	40102	dungeon.are	fighting	96	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls a lacedon. [-22] // Your grasping hands scratches a lacedon. [-2]	-	+
+1798803591	cmd	Astarti	52	40102	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims a lacedon! [-34] // Your grasping hands injures a lacedon. [-15]	-	+
+1798803594	cmd	Astarti	52	40102	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a lacedon. [-17] // Your grasping hands injures a lacedon. [-15]	-	+
+1798803597	cmd	Astarti	52	40102	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a lacedon. [-18] // Your grasping hands maims a lacedon! [-34]	-	+
+1798803600	cmd	Astarti	52	40102	dungeon.are	fighting	91	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a lacedon. [-12] // Your grasping hands maims a lacedon! [-33]	-	+
+1798803603	cmd	Astarti	52	40102	dungeon.are	fighting	89	0	fight	time		It is 12 o'clock pm, Day of Deception, 2nd the Month of Futility. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 11:40:03 2027	-	+
+1798803603	got	Astarti	52	40102	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a lacedon
+1798803603	coin	Astarti	52	40102	dungeon.are	+2	loot	autoloot	corpse of a lacedon	3684995934
+1798803603	coin	Astarti	52	40102	dungeon.are	+102	loot	cast	corpse of a lacedon	3684996036
+1798803603	cmd	Astarti	52	40102	dungeon.are	fighting	89	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls a lacedon. [-24] // A lacedon is DEAD!!	-	+
