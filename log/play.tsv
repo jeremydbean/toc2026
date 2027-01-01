@@ -37370,3 +37370,31 @@
 1798774689	cmd	Astarti	51	40038	dungeon.are	fighting	79	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
 1798774692	cmd	Astarti	51	40038	dungeon.are	fighting	77	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
 1798774692	cmd	Astarti	51	40038	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-118]	-	-
+1798774695	skill	Astarti	51	40038	dungeon.are	shock sphere	83	84	mistake	cast
+1798774695	cmd	Astarti	51	40038	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	You lost your concentration. // You learn from your mistakes, and your shock sphere skill improves.	-	-
+1798774698	cmd	Astarti	51	40038	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle wounds A Dwarven Miner. [-17]	-	+
+1798774701	cmd	Astarti	51	40038	dungeon.are	fighting	73	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798774704	cmd	Astarti	51	40038	dungeon.are	fighting	73	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle injures A Dwarven Miner. [-13]	-	+
+1798774707	cmd	Astarti	51	40038	dungeon.are	fighting	73	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798774710	coin	Astarti	51	40038	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397580440
+1798774710	coin	Astarti	51	40038	dungeon.are	+100	loot	cast	corpse of A Dwarven Miner	3397580540
+1798774710	cmd	Astarti	51	40038	dungeon.are	fighting	73	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle ^^^ DESTROYS ^^^ A Dwarven Miner! [-87]	-	+
+1798774713	cmd	Astarti	51	40038	dungeon.are	standing	73	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 51 (6/28 cleared), 164 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798774713	cmd	Astarti	51	40039	dungeon.are	standing	73	0	-	east		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1798774714	cmd	Astarti	51	40039	dungeon.are	standing	73	0	-	east		Alas, you cannot go that way.	-	-
+1798774715	cmd	Astarti	51	40039	dungeon.are	standing	73	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	-
+1798774717	cmd	Astarti	51	40039	dungeon.are	fighting	73	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798774720	cmd	Astarti	51	40039	dungeon.are	fighting	72	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle devastates A Dwarven Miner! [-31]	-	+
+1798774723	cmd	Astarti	51	40039	dungeon.are	fighting	70	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle injures A Dwarven Miner. [-14]	-	+
+1798774726	cmd	Astarti	51	40039	dungeon.are	fighting	70	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle injures A Dwarven Miner. [-14]	-	+
+1798774728	coin	Astarti	51	40039	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397580542
+1798774728	coin	Astarti	51	40039	dungeon.are	+102	loot	cast	corpse of A Dwarven Miner	3397580644
+1798774728	cmd	Astarti	51	40039	dungeon.are	fighting	68	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle MASSACRES A Dwarven Miner! [-52]	-	+
+1798774731	cmd	Astarti	51	40039	dungeon.are	standing	68	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 51 (7/28 cleared), 163 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798774732	cmd	Astarti	51	40048	dungeon.are	standing	68	0	-	north		A spore-choked shaft going down //   A bone pokes out of a mound of fungus, half eaten away by the growth.  A // slow drip feeds a pool skinned over with a scum of yellow slime.  A shaft	-	+
+1798774732	cmd	Astarti	51	40048	dungeon.are	standing	68	0	-	north		Alas, you cannot go that way.	-	-
+1798774733	cmd	Astarti	51	40048	dungeon.are	standing	68	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Maugrim the Black Warden. // Your tentacle *** DEVASTATES *** Maugrim the Black Warden! [-67]	-	+
+1798774736	cmd	Astarti	51	40048	dungeon.are	fighting	68	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Maugrim the Black Warden. // Your tentacle *** DEVASTATES *** Maugrim the Black Warden! [-63]	-	+
+1798774738	cmd	Astarti	51	40048	dungeon.are	fighting	66	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Maugrim the Black Warden and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ Maugrim the Black Warden! [-82]	-	-
+1798774741	cmd	Astarti	51	40048	dungeon.are	fighting	66	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches Maugrim the Black Warden. [-3] // Your grasping hands injures Maugrim the Black Warden. [-13]	-	+
+1798774744	cmd	Astarti	51	40048	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Maugrim the Black Warden. // Your tentacle DISEMBOWELS Maugrim the Black Warden! [-42]	-	+
