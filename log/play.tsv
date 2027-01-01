@@ -41321,3 +41321,42 @@
 1798791994	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 52 // B) a Sturdy kite shield -- Common, item level 45 (worn) //                        A            B	-	+
 1798791996	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'cracked gauntlets'	A) Cracked gauntlets -- Junk, item level 52 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
 1798791997	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'girdle sage'	A) a girdle of the Sage -- Magic, item level 52 // B) Oakcinch, a sash -- Rare, item level 51 (worn) //                        A            B	-	+
+1798791999	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'battleworn cape'	A) a Battleworn cape -- Junk, item level 52 // B) a Superior cloak of the Sage -- Magic, item level 46 (worn) //                        A            B	-	+
+1798792000	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'sturdy sleeves'	A) Sturdy sleeves -- Common, item level 52 // B) Gloomguard armguards -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798792002	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'rusted vambraces'	A) Rusted vambraces -- Junk, item level 52 // B) Gloomguard armguards -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798792003	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'rusted pendant'	A) a Rusted pendant -- Junk, item level 52 // B) a Lucky pendant of the Oak -- Magic, item level 43 (worn) //                        A            B	-	+
+1798792005	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'battleworn mantle'	A) a Battleworn mantle -- Junk, item level 52 // B) a Superior cloak of the Sage -- Magic, item level 46 (worn) //                        A            B	-	+
+1798792006	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'frayed leggings'	A) Frayed leggings -- Junk, item level 52 // B) legguards of Elestair -- Magic, item level 44 (worn) //                        A            B	-	+
+1798792008	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'cracked robe'	A) a Cracked robe -- Junk, item level 52 // B) a Lucky breastplate of Draga -- Magic, item level 52 (worn) //                        A            B	-	+
+1798792009	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'sound jerkin'	A) a Sound jerkin -- Common, item level 52 // B) a Lucky breastplate of Draga -- Magic, item level 52 (worn) //                        A            B	-	+
+1798792011	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'sturdy robe'	A) a Sturdy robe -- Common, item level 46 // B) a Lucky breastplate of Draga -- Magic, item level 52 (worn) //                        A            B	-	+
+1798792012	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	wear	upgrade	You stop using a Stout band of Branani. // You wear Wrathloop of Breas on your left finger. // You stop using Wrathloop of Breas.	-	+
+1798792013	item	Astarti	52	39800	dungeon.are	39832	a bracer of Elestair	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39825	Battleworn legguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39830	a Superior cape of Elestair	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39832	a Moth-eaten cuff	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39829	a Plain tower shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39831	a girdle of the Sage	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39830	a Battleworn cape	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39828	Rusted vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39834	a Rusted pendant	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39830	a Battleworn mantle	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39834	a Fine torc	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39825	Frayed leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39823	a Cracked robe	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39823	a Sound jerkin	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	got	Astarti	52	39800	dungeon.are	39935	a perfect topaz	treasure	30	2755080	salvage	-
+1798792013	item	Astarti	52	39800	dungeon.are	39828	Arcane sleeves of Devota	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	item	Astarti	52	39800	dungeon.are	39823	a Sturdy robe	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798792013	coin	Astarti	52	39800	dungeon.are	+15152940	other	salvage	-	3545140670
+1798792013	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect topaz. // 18 pieces: 15p 15g 29s 40c.	-	-
+1798792013	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	remove	'lucky breastplate draga'	You stop using a Lucky breastplate of Draga.	-	-
+1798792013	item	Astarti	52	39800	dungeon.are	39955	a perfect gloomstone	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798792013	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	socket	'perfect gloomstone' 'lucky breastplate draga'	Mirabel sets a perfect gloomstone with a few quick turns of her pliers. // A Lucky breastplate of Draga has 1 socket: //   1) a perfect gloomstone	-	-
+1798792013	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	wear	'lucky breastplate draga'	You wear a Lucky breastplate of Draga on your body.	-	-
+1798792014	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1155 (59 of the 300 a day allows earned today).  Bount	-	+
+1798792015	cmd	Astarti	52	40000	dungeon.are	standing	63	25	-	dungeon	start	Found for you: Fine sleeves. // Not an upgrade: -1% damage per round over Gloomguard armguards. // Found for you: a Sturdy cuff.	-	+
+1798792018	cmd	Astarti	52	40000	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1798792020	cmd	Astarti	52	40000	dungeon.are	standing	63	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
