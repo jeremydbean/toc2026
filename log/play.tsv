@@ -47112,3 +47112,5 @@
 1798839607	cmd	Astarti	53	40039	dungeon.are	standing	16	0	-	west		A dripping fungal gallery //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1798839609	cmd	Astarti	53	40034	dungeon.are	standing	16	0	-	west		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1798839610	cmd	Astarti	53	40034	dungeon.are	standing	16	0	-	sleep		You go to sleep.	-	-
+1798839963	cmd	Astarti	53	40034	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798839964	cmd	Astarti	53	40034	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
