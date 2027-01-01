@@ -35759,3 +35759,25 @@
 1798766713	cmd	Astarti	50	40267	dungeon.are	fighting	68	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls A Skeletal Warrior. [-21] // Your grasping hands hits A Skeletal Warrior. [-10]	-	+
 1798766716	cmd	Astarti	50	40267	dungeon.are	fighting	67	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISMEMBERS A Skeletal Warrior! [-45] // Your grasping hands mauls A Skeletal Warrior. [-23]	-	+
 1798766720	cmd	Astarti	50	40267	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches A Skeletal Warrior. [-1] // Your grasping hands wounds A Skeletal Warrior. [-19]	-	+
+1798766723	cmd	Astarti	50	40267	dungeon.are	fighting	63	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISMEMBERS A Skeletal Warrior! [-47] // Your grasping hands mauls A Skeletal Warrior. [-23]	-	+
+1798766726	skill	Astarti	50	40267	dungeon.are	skeletal hands	84	86	mistake	cast
+1798766726	cmd	Astarti	50	40267	dungeon.are	fighting	63	0	fight	cast	'skeletal hands'	You lost your concentration. // You learn from your mistakes, and your skeletal hands skill improves.	-	-
+1798766729	cmd	Astarti	50	40267	dungeon.are	fighting	63	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures A Skeletal Warrior. [-16] // Your grasping hands scratches A Skeletal Warrior. [-3]	-	+
+1798766732	cmd	Astarti	50	40267	dungeon.are	fighting	61	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates A Skeletal Warrior! [-29] // Your grasping hands grazes A Skeletal Warrior. [-8]	-	+
+1798766735	cmd	Astarti	50	40267	dungeon.are	fighting	61	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits A Skeletal Warrior. [-9] // Your grasping hands grazes A Skeletal Warrior. [-7]	-	+
+1798766738	cmd	Astarti	50	40267	dungeon.are	fighting	59	0	fight	time		It is 4 o'clock am, Day of the Great Gods, 12th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 01:25:38 2027	-	+
+1798766738	cmd	Astarti	50	40267	dungeon.are	fighting	59	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls A Skeletal Warrior. [-22] // Your grasping hands hits A Skeletal Warrior. [-11]	-	+
+1798766741	cmd	Astarti	50	40267	dungeon.are	fighting	57	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes A Skeletal Warrior. [-7] // Your grasping hands scratches A Skeletal Warrior. [-1]	-	+
+1798766744	coin	Astarti	50	40267	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	3383144464
+1798766744	coin	Astarti	50	40267	dungeon.are	+98	loot	cast	corpse of A Skeletal Warrior	3383144562
+1798766744	cmd	Astarti	50	40267	dungeon.are	fighting	55	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls A Skeletal Warrior. [-23] // A Skeletal Warrior is DEAD!!	-	+
+1798766747	cmd	Astarti	50	40267	dungeon.are	standing	55	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 49 (21/23 cleared), 53 min left. // Below waits Ilsabet the Bone Abbess: Vampiric. // This run: +2.3 levels (cap 0), 4678 experience, 295 quest points.	-	+
+1798766747	cmd	Astarti	50	40267	dungeon.are	standing	55	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798766747	cmd	Astarti	50	40268	dungeon.are	standing	55	0	-	west		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798766748	cmd	Astarti	50	40268	dungeon.are	standing	55	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes Sexton Mordaunt and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ Sexton Mordaunt! [-81]	-	-
+1798766751	cmd	Astarti	50	40268	dungeon.are	fighting	52	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Sexton Mordaunt and they jiggle and shake. // Your shock sphere *** DEMOLISHES *** Sexton Mordaunt! [-57]	-	-
+1798766754	cmd	Astarti	50	40268	dungeon.are	fighting	50	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Sexton Mordaunt! [-77]	-	-
+1798766757	cmd	Astarti	50	40268	dungeon.are	fighting	45	0	fight	cast	'vampiric touch'	You touch Sexton Mordaunt and devour his life force. // Your touch wounds Sexton Mordaunt. [-20]	-	-
+1798766759	cmd	Astarti	50	40268	dungeon.are	fighting	45	0	fight	cast	'chill touch'	Your chilling touch wounds Sexton Mordaunt. [-18]	-	-
+1798766762	cmd	Astarti	50	40268	dungeon.are	fighting	43	0	fight	cast	'cause serious'	Your spell devastates Sexton Mordaunt! [-32]	-	-
+1798766765	cmd	Astarti	50	40268	dungeon.are	fighting	43	0	fight	cast	'cause serious'	Your spell devastates Sexton Mordaunt! [-30]	-	-
