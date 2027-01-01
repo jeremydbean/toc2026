@@ -37484,3 +37484,6 @@
 1798774916	cmd	Astarti	51	40053	dungeon.are	standing	27	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1798774916	cmd	Astarti	51	40053	dungeon.are	standing	27	0	-	sleep		You go to sleep.	-	-
 1798775575	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1798775731	cmd	Astarti	51	40053	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798775732	cmd	Astarti	51	40032	dungeon.are	standing	99	0	-	south		A cave of glowing caps //   The air is warm and wet, thick with a sweet, rotten smell.  Clusters of // tiny luminous mushrooms make a field of faint green stars.	-	+
+1798775734	cmd	Astarti	51	40032	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
