@@ -36554,3 +36554,20 @@
 1798770177	cmd	Astarti	51	40003	dungeon.are	fighting	79	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls a Black Troll. [-23] // Your grasping hands decimates a Black Troll! [-28]	-	+
 1798770180	cmd	Astarti	51	40003	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a Black Troll. [-19] // Your grasping hands maims a Black Troll! [-36]	-	+
 1798770183	cmd	Astarti	51	40003	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a Black Troll. [-1] // Your grasping hands hits a Black Troll. [-9]	-	+
+1798770186	got	Astarti	51	40003	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of a Black Troll
+1798770186	coin	Astarti	51	40003	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	3397578218
+1798770186	coin	Astarti	51	40003	dungeon.are	+96	loot	cast	corpse of a Black Troll	3397578314
+1798770186	cmd	Astarti	51	40003	dungeon.are	fighting	75	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MANGLES a Black Troll! [-55] // A Black Troll is DEAD!!	-	+
+1798770189	cmd	Astarti	51	40003	dungeon.are	standing	75	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (2/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798770189	skill	Astarti	51	40003	dungeon.are	armor	77	78	success	cast
+1798770189	cmd	Astarti	51	40003	dungeon.are	standing	75	0	-	cast	'armor'	You are clothed in mystical armor. // You have become better at armor!	-	-
+1798770192	cmd	Astarti	51	40004	dungeon.are	standing	75	0	-	east		A slime-slick passage //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798770194	cmd	Astarti	51	40004	dungeon.are	standing	75	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
+1798770198	cmd	Astarti	51	40004	dungeon.are	fighting	75	0	fight	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle wounds A Dwarven Miner. [-18]	-	+
+1798770201	coin	Astarti	51	40004	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397578316
+1798770201	coin	Astarti	51	40004	dungeon.are	+96	loot	cast	corpse of A Dwarven Miner	3397578412
+1798770201	cmd	Astarti	51	40004	dungeon.are	fighting	72	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle maims A Dwarven Miner! [-35]	-	+
+1798770204	cmd	Astarti	51	40004	dungeon.are	standing	73	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (3/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798770204	cmd	Astarti	51	40005	dungeon.are	standing	73	0	-	east		A dripping fungal gallery //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798770204	cmd	Astarti	51	40005	dungeon.are	standing	73	0	-	east		A Dwarven Miner lunges into your path before you can get away! // You dodge A Dwarven Miner's attack.	-	-
+1798770205	cmd	Astarti	51	40005	dungeon.are	fighting	73	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-100]	-	-
