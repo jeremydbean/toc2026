@@ -48475,3 +48475,28 @@
 1798845858	cmd	Astarti	53	40094	dungeon.are	standing	38	0	-	sleep		You go to sleep.	-	-
 1798846225	cmd	Astarti	53	40094	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798846227	cmd	Astarti	53	40094	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798846229	cmd	Astarti	53	40098	dungeon.are	standing	100	0	-	south		A forest of pale stalks //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798846230	cmd	Astarti	53	40098	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle ^^^ DESTROYS ^^^ a champion Dwarven Miner! [-98]	-	+
+1798846233	cmd	Astarti	53	40098	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798846236	cmd	Astarti	53	40098	dungeon.are	fighting	94	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798846236	cmd	Astarti	53	40098	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a champion Dwarven Miner. [-7] // Your grasping hands grazes a champion Dwarven Miner. [-6]	-	+
+1798846239	cmd	Astarti	53	40098	dungeon.are	fighting	90	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798846240	cmd	Astarti	53	40098	dungeon.are	fighting	90	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle *** DEVASTATES *** a champion Dwarven Miner! [-74]	-	+
+1798846243	cmd	Astarti	53	40098	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle injures a champion Dwarven Miner. [-14]	-	+
+1798846246	cmd	Astarti	53	40098	dungeon.are	fighting	77	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle grazes a champion Dwarven Miner. [-5]	-	+
+1798846249	got	Astarti	53	40098	dungeon.are	39831	a Superior girdle of the Oak	armor	53	28662612	autoloot	corpse of A Dwarven Miner
+1798846249	got	Astarti	53	40098	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1798846249	got	Astarti	53	40098	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1798846249	coin	Astarti	53	40098	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3998080788
+1798846249	coin	Astarti	53	40098	dungeon.are	+104	loot	cast	corpse of A Dwarven Miner	3998080892
+1798846249	cmd	Astarti	53	40098	dungeon.are	fighting	74	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle MANGLES a champion Dwarven Miner! [-55]	-	+
+1798846252	cmd	Astarti	53	40098	dungeon.are	fighting	72	0	fight	wear	'superior girdle oak'	You stop using a girdle of the Ox. // You wear a Superior girdle of the Oak about your waist.	-	-
+1798846252	cmd	Astarti	53	40098	dungeon.are	fighting	69	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle grazes a champion Dwarven Miner. [-5]	-	+
+1798846256	coin	Astarti	53	40098	dungeon.are	+2	loot	autoloot	corpse of a champion Dwarven Miner	3998080894
+1798846256	coin	Astarti	53	40098	dungeon.are	+106	loot	cast	corpse of a champion Dwarven Miner	3998081000
+1798846256	cmd	Astarti	53	40098	dungeon.are	fighting	63	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle *** DEVASTATES *** a champion Dwarven Miner! [-67]	-	+
+1798846259	cmd	Astarti	53	40098	dungeon.are	fighting	63	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798846262	cmd	Astarti	53	40098	dungeon.are	fighting	62	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle grazes a champion Dwarven Miner. [-8]	-	+
+1798846265	coin	Astarti	53	40098	dungeon.are	+2	loot	autoloot	corpse of a champion Dwarven Miner	3998081002
+1798846265	coin	Astarti	53	40098	dungeon.are	+106	loot	cast	corpse of a champion Dwarven Miner	3998081108
+1798846265	cmd	Astarti	53	40098	dungeon.are	fighting	60	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Dwarven Miner. // Your tentacle *** DEVASTATES *** a champion Dwarven Miner! [-67]	-	+
