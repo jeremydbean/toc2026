@@ -43793,3 +43793,16 @@
 1798804452	cmd	Astarti	53	40094	dungeon.are	standing	56	0	-	west		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
 1798804454	cmd	Astarti	53	40094	dungeon.are	standing	56	0	-	kill	foe	An animated vampire parries your attack. // Your punch misses an animated vampire. [-0] // An animated vampire parries your attack.	-	-
 1798804456	cmd	Astarti	53	40094	dungeon.are	fighting	53	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle MUTILATES an animated vampire! [-37]	-	+
+1798804459	cmd	Astarti	53	40094	dungeon.are	fighting	53	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle DISMEMBERS an animated vampire! [-47]	-	+
+1798804462	got	Astarti	53	40094	dungeon.are	39823	Doommail, a robe	armor	53	57325224	autoloot	corpse of an animated vampire
+1798804462	coin	Astarti	53	40094	dungeon.are	+2	loot	autoloot	corpse of an animated vampire	3684996638
+1798804462	coin	Astarti	53	40094	dungeon.are	+98	loot	cast	corpse of an animated vampire	3684996736
+1798804462	cmd	Astarti	53	40094	dungeon.are	fighting	52	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle injures an animated vampire. [-16]	-	+
+1798804465	cmd	Astarti	53	40094	dungeon.are	standing	52	0	-	dungeon		Sunken Crypt, floor 4 of 4 at level 52 (10/18 cleared), 33 min left. // Below waits Ilsabet the Bone Abbess: Fire Enchanted. // This run: +0.5 levels (cap 0), 6910 experience, 65 quest points.	-	+
+1798804465	cmd	Astarti	53	40094	dungeon.are	standing	52	0	-	wear	'doommail robe'	You stop using a Lucky breastplate of Draga. // You wear Doommail, a robe on your body.	-	-
+1798804465	cmd	Astarti	53	40093	dungeon.are	standing	52	0	-	east		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798804467	cmd	Astarti	53	40092	dungeon.are	standing	52	0	-	north		A dripping catacomb //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1798804468	cmd	Astarti	53	40091	dungeon.are	standing	52	0	-	north		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798804469	cmd	Astarti	53	40090	dungeon.are	standing	52	0	-	west		The foot of the stair //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.  The stair	-	+
+1798804470	cmd	Astarti	53	40101	dungeon.are	standing	52	0	-	west		A Healing Room //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798804472	cmd	Astarti	53	40101	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
