@@ -45657,3 +45657,21 @@
 1798812362	cmd	Astarti	53	40206	dungeon.are	standing	97	0	-	north		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.	-	+
 1798812363	cmd	Astarti	53	40211	dungeon.are	standing	97	0	-	east		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1798812365	cmd	Astarti	53	40212	dungeon.are	standing	97	0	-	east		A shaft going down //   A cold wind breathes out of a crack too narrow to follow.  The walls are // scored with claw marks, some of them fresh.  A black shaft drops away	-	+
+1798812366	cmd	Astarti	53	40212	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Drusilla the Gaunt. // Your tentacle MUTILATES Drusilla the Gaunt! [-37]	-	+
+1798812369	cmd	Astarti	53	40212	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Drusilla the Gaunt. // Your tentacle maims Drusilla the Gaunt! [-34]	-	+
+1798812372	cmd	Astarti	53	40212	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798812375	cmd	Astarti	53	40212	dungeon.are	fighting	90	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798812375	cmd	Astarti	53	40212	dungeon.are	fighting	90	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Drusilla the Gaunt. // Your tentacle maims Drusilla the Gaunt! [-33]	-	+
+1798812378	cmd	Astarti	53	40212	dungeon.are	fighting	90	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Drusilla the Gaunt. // Your tentacle DISEMBOWELS Drusilla the Gaunt! [-41]	-	+
+1798812381	cmd	Astarti	53	40212	dungeon.are	fighting	90	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Drusilla the Gaunt. // Your tentacle decimates Drusilla the Gaunt! [-25]	-	+
+1798812384	cmd	Astarti	53	40212	dungeon.are	fighting	90	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Drusilla the Gaunt. // Your tentacle *** DEVASTATES *** Drusilla the Gaunt! [-80]	-	+
+1798812387	got	Astarti	53	40212	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Drusilla the Gaunt
+1798812387	got	Astarti	53	40212	dungeon.are	39832	a Sound cuff	armor	53	14331306	autoloot	corpse of Drusilla the Gaunt
+1798812387	coin	Astarti	53	40212	dungeon.are	+2	loot	autoloot	corpse of Drusilla the Gaunt	3826135376
+1798812387	coin	Astarti	53	40212	dungeon.are	+106	loot	cast	corpse of Drusilla the Gaunt	3826135482
+1798812387	cmd	Astarti	53	40212	dungeon.are	fighting	90	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Drusilla the Gaunt. // Your tentacle hits Drusilla the Gaunt. [-9]	-	+
+1798812390	cmd	Astarti	53	40212	dungeon.are	standing	90	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 53 (17/17 cleared), 136 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go DOW	-	+
+1798812391	cmd	Astarti	53	40212	dungeon.are	standing	90	0	-	cast	'sanctuary'	You lost your concentration.	-	-
+1798812394	cmd	Astarti	53	40212	dungeon.are	standing	90	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798812394	cmd	Astarti	53	40220	dungeon.are	standing	90	0	-	down		Found for you: a pendant of Branani. // About the same as a Lucky pendant. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798812395	cmd	Astarti	53	40220	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
