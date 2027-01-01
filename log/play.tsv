@@ -43725,3 +43725,30 @@
 1798804319	cmd	Astarti	52	40093	dungeon.are	fighting	84	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch injures An ominous mummy. [-14]	-	-
 1798804322	cmd	Astarti	52	40093	dungeon.are	fighting	84	0	fight	time		It is 1 o'clock am, Day of Thunder, 3rd the Month of Futility. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 11:52:02 2027	-	+
 1798804322	cmd	Astarti	52	40093	dungeon.are	fighting	84	0	fight	cast	'chill touch'	Your chilling touch hits An ominous mummy. [-11]	-	-
+1798804325	cmd	Astarti	52	40093	dungeon.are	fighting	84	0	fight	cast	'chill touch'	An ominous mummy turns blue and shivers. // Your chilling touch devastates An ominous mummy! [-30]	-	-
+1798804328	got	Astarti	52	40093	dungeon.are	39830	a Lucky mantle of the Sage	armor	52	28121808	autoloot	corpse of An ominous mummy
+1798804328	coin	Astarti	52	40093	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	3684996438
+1798804328	coin	Astarti	52	40093	dungeon.are	+98	loot	cast	corpse of An ominous mummy	3684996536
+1798804328	cmd	Astarti	52	40093	dungeon.are	fighting	82	2	fight	cast	'chill touch'	Your chilling touch decimates An ominous mummy! [-25] // An ominous mummy is DEAD!! // You receive 100 experience points.	-	+
+1798804331	cmd	Astarti	52	40093	dungeon.are	standing	82	0	-	dungeon		Sunken Crypt, floor 4 of 4 at level 52 (8/18 cleared), 35 min left. // Below waits Ilsabet the Bone Abbess: Fire Enchanted. // This run: +0.4 levels (cap 0), 6710 experience, 65 quest points.	-	+
+1798804331	cmd	Astarti	52	40093	dungeon.are	standing	82	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798804334	cmd	Astarti	52	40093	dungeon.are	standing	82	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798804334	cmd	Astarti	52	40110	dungeon.are	standing	82	0	-	east		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1798804336	cmd	Astarti	52	40110	dungeon.are	standing	82	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Death Knight. // Your tentacle DISEMBOWELS A Death Knight! [-42]	-	+
+1798804338	cmd	Astarti	52	40110	dungeon.are	fighting	80	0	fight	cast	'cause serious'	Your spell devastates A Death Knight! [-32]	-	-
+1798804341	cmd	Astarti	52	40110	dungeon.are	fighting	80	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-8]	-	-
+1798804344	cmd	Astarti	52	40110	dungeon.are	fighting	80	0	fight	cast	'cause serious'	Your spell maims A Death Knight! [-35]	-	-
+1798804347	cmd	Astarti	52	40110	dungeon.are	fighting	78	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-6]	-	-
+1798804349	cmd	Astarti	52	40110	dungeon.are	fighting	76	0	fight	cast	'cause serious'	Your spell maims A Death Knight! [-35]	-	-
+1798804351	stall	-	0	0	-	3620ms	slowest area_update 3620ms	command - 0ms	1 players	1 more since
+1798804355	cmd	Astarti	52	40110	dungeon.are	fighting	74	0	fight	cast	'cause serious'	Your spell hits A Death Knight. [-10]	-	-
+1798804358	cmd	Astarti	52	40110	dungeon.are	fighting	74	0	fight	cast	'cause serious'	Your spell injures A Death Knight. [-13]	-	-
+1798804361	cmd	Astarti	52	40110	dungeon.are	fighting	72	0	fight	cast	'cause serious'	Your spell scratches A Death Knight. [-3]	-	-
+1798804364	cmd	Astarti	52	40110	dungeon.are	fighting	72	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-5]	-	-
+1798804366	cmd	Astarti	52	40110	dungeon.are	fighting	72	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798804367	cmd	Astarti	52	40110	dungeon.are	fighting	72	0	fight	cast	'cause serious'	Your spell scratches A Death Knight. [-3]	-	-
+1798804367	moved	-	0	0	-	1035	component	83	a vial of thessalhydra venom	86444	0	2566	limbo_xmas.are	11002	ancala.are
+1798804367	moved	-	0	0	-	1033	herb	47	a sprig of saffron	86444	0	28129	azeroth.are	29067	korzath1.are
+1798804370	cmd	Astarti	52	40110	dungeon.are	fighting	72	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-6]	-	-
+1798804373	cmd	Astarti	52	40110	dungeon.are	fighting	70	0	fight	cast	'cause serious'	Your spell grazes A Death Knight. [-6]	-	-
+1798804376	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=7 secs=900
