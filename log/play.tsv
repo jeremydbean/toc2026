@@ -36355,3 +36355,24 @@
 1798769701	cmd	Astarti	50	40254	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
 1798769702	cmd	Astarti	50	40255	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
 1798769703	cmd	Astarti	50	40256	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798769704	cmd	Astarti	50	40266	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798769706	cmd	Astarti	50	40267	dungeon.are	standing	100	0	-	south		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1798769707	cmd	Astarti	50	40268	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798769708	cmd	Astarti	50	40268	dungeon.are	standing	100	0	-	kill	foe	Sexton Mordaunt parries your attack. // Sexton Mordaunt dodges your attack.	-	-
+1798769711	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'cause light'	Your spell scratches Sexton Mordaunt. [-3]	-	-
+1798769714	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	equipment		You are using: // <worn on finger>    a Stout band of Branani // <worn around neck>  a Lucky torc of Breas	-	+
+1798769714	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'cause light'	Your spell injures Sexton Mordaunt. [-15]	-	-
+1798769717	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'cause light'	Your spell mauls Sexton Mordaunt. [-22]	-	-
+1798769719	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'cause light'	Your spell scratches Sexton Mordaunt. [-2]	-	-
+1798769722	cmd	Astarti	50	40268	dungeon.are	fighting	97	0	fight	cast	'cause light'	Your spell scratches Sexton Mordaunt. [-3]	-	-
+1798769725	cmd	Astarti	50	40268	dungeon.are	fighting	95	0	fight	cast	'cause light'	Your spell grazes Sexton Mordaunt. [-8]	-	-
+1798769728	skill	Astarti	50	40268	dungeon.are	cause light	89	90	success	cast
+1798769728	cmd	Astarti	50	40268	dungeon.are	fighting	95	0	fight	cast	'cause light'	Your spell scratches Sexton Mordaunt. [-3] // You have become better at cause light!	-	-
+1798769731	cmd	Astarti	50	40268	dungeon.are	fighting	93	0	fight	cast	'cause light'	Your spell hits Sexton Mordaunt. [-9]	-	-
+1798769734	cmd	Astarti	50	40268	dungeon.are	fighting	92	0	fight	cast	'cause light'	Your spell hits Sexton Mordaunt. [-11]	-	-
+1798769737	cmd	Astarti	50	40268	dungeon.are	fighting	89	0	fight	cast	'cause light'	Your spell scratches Sexton Mordaunt. [-3]	-	-
+1798769740	cmd	Astarti	50	40268	dungeon.are	fighting	87	0	fight	time		It is 3 o'clock am, Day of the Moon, 14th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 02:15:40 2027	-	+
+1798769740	cmd	Astarti	50	40268	dungeon.are	fighting	87	0	fight	cast	'cause light'	Your spell hits Sexton Mordaunt. [-12]	-	-
+1798769743	cmd	Astarti	50	40268	dungeon.are	fighting	85	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798769746	cmd	Astarti	50	40268	dungeon.are	fighting	80	0	fight	cast	'cause light'	Your spell wounds Sexton Mordaunt. [-17]	-	-
+1798769749	cmd	Astarti	50	40268	dungeon.are	fighting	76	0	fight	cast	'cause light'	Your spell wounds Sexton Mordaunt. [-17]	-	-
