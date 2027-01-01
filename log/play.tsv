@@ -47522,3 +47522,5 @@
 1798841335	cmd	Astarti	53	40061	dungeon.are	standing	43	0	-	north		A cavern of ripe puffballs //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.  The	-	+
 1798841336	cmd	Astarti	53	40062	dungeon.are	standing	43	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A Healing Room	-	+
 1798841338	cmd	Astarti	53	40062	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
+1798841532	cmd	Astarti	53	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798841533	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
