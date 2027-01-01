@@ -35040,3 +35040,18 @@
 1798763312	cmd	Astarti	50	40251	dungeon.are	standing	78	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       97%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
 1798763312	cmd	Astarti	50	40252	dungeon.are	standing	78	0	-	east		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  This is a	-	+
 1798763314	cmd	Astarti	50	40252	dungeon.are	standing	78	0	-	fill	skin spring	Your container is full.	-	-
+1798763315	cmd	Astarti	50	40252	dungeon.are	standing	78	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798763317	cmd	Astarti	50	40253	dungeon.are	standing	78	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798763318	cmd	Astarti	50	40253	dungeon.are	standing	78	0	-	cast	'shock sphere' foe	You lost your concentration. // The Death knight's punch wounds you. [-18]	-	-
+1798763321	cmd	Astarti	50	40253	dungeon.are	fighting	77	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798763321	cmd	Astarti	50	40253	dungeon.are	fighting	77	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798763321	cmd	Astarti	50	40253	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the Death knight! [-158]	-	-
+1798763324	cmd	Astarti	50	40253	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798763327	cmd	Astarti	50	40253	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the Death knight! [-198]	-	-
+1798763330	cmd	Astarti	50	40253	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the Death knight! [-103]	-	-
+1798763333	cmd	Astarti	50	40253	dungeon.are	fighting	74	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the Death knight! [-120]	-	-
+1798763336	cmd	Astarti	50	40253	dungeon.are	fighting	74	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the Death knight! [-115]	-	-
+1798763339	cmd	Astarti	50	40253	dungeon.are	fighting	74	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798763342	coin	Astarti	50	40253	dungeon.are	+2	loot	autoloot	corpse of the Death knight	3380902728
+1798763342	coin	Astarti	50	40253	dungeon.are	+96	loot	cast	corpse of the Death knight	3380902824
+1798763342	cmd	Astarti	50	40253	dungeon.are	fighting	74	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Death knight and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the Death knight! [-174]	-	+
