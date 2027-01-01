@@ -36122,3 +36122,15 @@
 1798768500	cmd	Astarti	50	40252	dungeon.are	standing	31	0	-	west		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  This is a	-	+
 1798768501	cmd	Astarti	50	40252	dungeon.are	standing	31	0	-	sleep		You go to sleep.	-	-
 1798768658	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798768659	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798768664	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798768664	cmd	Astarti	50	40253	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798768666	cmd	Astarti	50	40254	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798768667	cmd	Astarti	50	40255	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798768668	cmd	Astarti	50	40256	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798768670	cmd	Astarti	50	40266	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798768671	cmd	Astarti	50	40267	dungeon.are	standing	100	0	-	south		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1798768672	cmd	Astarti	50	40268	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798768673	cmd	Astarti	50	40268	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell hits Sexton Mordaunt. [-11]	-	-
+1798768676	cmd	Astarti	50	40268	dungeon.are	fighting	96	0	fight	cast	'cause serious'	Your spell scratches Sexton Mordaunt. [-1]	-	-
+1798768680	cmd	Astarti	50	40268	dungeon.are	fighting	94	0	fight	cast	'cause serious'	Your spell scratches Sexton Mordaunt. [-1]	-	-
