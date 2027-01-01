@@ -36887,3 +36887,26 @@
 1798771819	cmd	Astarti	51	40022	dungeon.are	standing	63	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (16/18 cleared), 212 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1959 experience, 0 quest points.	-	+
 1798771820	cmd	Astarti	51	40021	dungeon.are	standing	63	0	-	south		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1798771820	cmd	Astarti	51	40009	dungeon.are	standing	63	0	-	south		A forest of pale stalks //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798771821	cmd	Astarti	51	40016	dungeon.are	standing	63	0	-	south		A forest of pale stalks //   Something has been dragged through here, leaving a trail of crushed caps. // A bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798771822	cmd	Astarti	51	40017	dungeon.are	standing	63	0	-	south		A hall of shelf fungus //   The air is warm and wet, thick with a sweet, rotten smell.  Clusters of // tiny luminous mushrooms make a field of faint green stars.	-	+
+1798771824	cmd	Astarti	51	40017	dungeon.are	standing	63	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	-
+1798771827	cmd	Astarti	51	40017	dungeon.are	fighting	63	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle hits A Dwarven Miner. [-12]	-	+
+1798771829	skill	Astarti	51	40017	dungeon.are	tentacles	78	79	success	cast
+1798771829	cmd	Astarti	51	40017	dungeon.are	fighting	63	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEVASTATES *** A Dwarven Miner! [-67]	-	+
+1798771832	cmd	Astarti	51	40017	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEVASTATES *** A Dwarven Miner! [-77]	-	+
+1798771835	cmd	Astarti	51	40017	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798771838	cmd	Astarti	51	40017	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEVASTATES *** A Dwarven Miner! [-62]	-	+
+1798771841	cmd	Astarti	51	40017	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798771844	got	Astarti	51	40017	dungeon.are	39825	Frayed greaves	armor	51	13790502	autoloot	corpse of A Dwarven Miner
+1798771844	coin	Astarti	51	40017	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397579730
+1798771844	coin	Astarti	51	40017	dungeon.are	+100	loot	cast	corpse of A Dwarven Miner	3397579830
+1798771844	cmd	Astarti	51	40017	dungeon.are	fighting	60	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle MUTILATES A Dwarven Miner! [-37]	-	+
+1798771847	cmd	Astarti	51	40017	dungeon.are	standing	60	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (17/18 cleared), 211 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2093 experience, 0 quest points.	-	+
+1798771848	cmd	Astarti	51	40017	dungeon.are	standing	60	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798771848	cmd	Astarti	51	40018	dungeon.are	standing	60	0	-	west		A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.  A	-	+
+1798771849	cmd	Astarti	51	40018	dungeon.are	standing	60	0	-	cast	'vampiric touch' foe	You touch Gormund the Pitiless and devour his life force. // Your touch DISEMBOWELS Gormund the Pitiless! [-42]	-	-
+1798771852	cmd	Astarti	51	40018	dungeon.are	fighting	62	0	fight	cast	'vampiric touch'	You touch Gormund the Pitiless and devour his life force. // Your touch hits Gormund the Pitiless. [-10]	-	-
+1798771855	cmd	Astarti	51	40018	dungeon.are	fighting	59	0	fight	cast	'cause serious'	Your spell wounds Gormund the Pitiless. [-19]	-	-
+1798771857	cmd	Astarti	51	40018	dungeon.are	fighting	57	0	fight	cast	'chill touch'	Gormund the Pitiless turns blue and shivers. // Your chilling touch grazes Gormund the Pitiless. [-5]	-	-
+1798771860	cmd	Astarti	51	40018	dungeon.are	fighting	57	0	fight	cast	'energy drain'	Your alignment has lowered by 50. // Wow....what a rush! // Your energy drain scratches Gormund the Pitiless. [-4]	-	-
+1798771863	cmd	Astarti	51	40018	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell grazes Gormund the Pitiless. [-6]	-	-
