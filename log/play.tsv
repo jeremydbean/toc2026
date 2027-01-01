@@ -35498,3 +35498,5 @@
 1798764672	cmd	Astarti	50	40252	dungeon.are	standing	16	0	-	west		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  This is a	-	+
 1798764674	cmd	Astarti	50	40252	dungeon.are	standing	16	0	-	sleep		You go to sleep.	-	-
 1798764775	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=9 secs=900
+1798765531	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798765532	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
