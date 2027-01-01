@@ -38402,3 +38402,62 @@
 1798778821	cmd	Astarti	51	39800	dungeon.are	standing	16	0	-	compare	'warding gloves'	A) Warding gloves -- Magic, item level 51 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
 1798778822	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	compare	'frayed greaves'	A) Frayed greaves -- Junk, item level 51 // B) legguards of Elestair -- Magic, item level 44 (worn) //                        A            B	-	+
 1798778824	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	compare	'fine torc'	A) a Fine torc -- Common, item level 51 // B) a Lucky pendant of the Oak -- Magic, item level 43 (worn) //                        A            B	-	+
+1798778825	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	compare	'stout coif devota'	A) a Stout coif of Devota -- Magic, item level 47 // B) Rimecrown, a coif -- Rare, item level 42 (worn) //                        A            B	-	+
+1798778827	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	compare	'girdle ox'	A) a girdle of the Ox -- Magic, item level 47 // B) Oakcinch, a sash -- Rare, item level 51 (worn) //                        A            B	-	+
+1798778828	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	compare	'lucky torc breas'	A) a Lucky torc of Breas -- Magic, item level 45 // B) a Lucky pendant of the Oak -- Magic, item level 43 (worn) //                        A            B	-	+
+1798778830	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 45 // B) Arcane sleeves of Devota -- Magic, item level 51 (worn) //                        A            B	-	+
+1798778831	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	wear	upgrade	You stop using Rimecrown, a coif. // You wear the Cinderweave hood on your head. // You stop using the Cinderweave hood.	-	+
+1798778832	item	Astarti	51	39800	dungeon.are	39824	a Cracked hood	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39833	a Plain band	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39826	Cracked sabatons	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39829	a Rusted buckler	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39825	Sturdy legguards	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39823	a Fine robe	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39825	Sound legguards	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39824	a Fine coif	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39826	Arcane boots	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39827	Warding gloves	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39825	Frayed greaves	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39834	a Fine torc	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39824	a Stout coif of Devota	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39831	a girdle of the Ox	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	got	Astarti	51	39800	dungeon.are	39935	a perfect topaz	treasure	30	2755080	salvage	-
+1798778832	item	Astarti	51	39800	dungeon.are	39834	a Lucky torc of Breas	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	item	Astarti	51	39800	dungeon.are	39828	Sound sleeves	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798778832	coin	Astarti	51	39800	dungeon.are	+15152940	other	salvage	-	3481687706
+1798778832	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect topaz. // 17 pieces: 15p 15g 29s 40c.	-	-
+1798778832	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	remove	'sound bracer'	You stop using a Sound bracer.	-	-
+1798778832	item	Astarti	51	39800	dungeon.are	39955	a perfect gloomstone	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798778832	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	socket	'perfect gloomstone' 'sound bracer'	Mirabel sets a perfect gloomstone with a few quick turns of her pliers. // A Sound bracer has 1 socket: //   1) a perfect gloomstone	-	-
+1798778832	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	wear	'sound bracer'	You wear a Sound bracer around your left wrist.	-	-
+1798778833	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	remove	'arcane sleeves devota'	You stop using Arcane sleeves of Devota.	-	-
+1798778834	item	Astarti	51	39800	dungeon.are	39935	a perfect topaz	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798778834	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	socket	'perfect topaz' 'arcane sleeves devota'	Mirabel sets a perfect topaz with a few quick turns of her pliers. // Arcane sleeves of Devota has 1 socket: //   1) a perfect topaz	-	-
+1798778834	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	wear	'arcane sleeves devota'	You wear Arcane sleeves of Devota on your arms.	-	-
+1798778836	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	remove	'rimecrown coif'	You stop using Rimecrown, a coif.	-	-
+1798778836	item	Astarti	51	39800	dungeon.are	39934	a flawless topaz	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798778836	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	socket	'flawless topaz' 'rimecrown coif'	Mirabel sets a flawless topaz with a few quick turns of her pliers. // Rimecrown, a coif has 2 sockets: //   1) a flawless topaz	-	+
+1798778836	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	wear	'rimecrown coif'	You wear Rimecrown, a coif on your head.	-	-
+1798778839	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798778839	area	Astarti	51	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4183	walkto
+1798778845	coin	Astarti	51	4208	dresden_xmas.are	-750000	spent	heal	-	3480937706
+1798778845	cmd	Astarti	51	4208	dresden_xmas.are	standing	17	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798778849	cmd	Astarti	51	4207	dresden_xmas.are	standing	17	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798778850	cmd	Astarti	51	4202	dresden_xmas.are	standing	17	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798778851	cmd	Astarti	51	4201	dresden_xmas.are	standing	17	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798778853	cmd	Astarti	51	2427	dresden_xmas.are	standing	17	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798778854	cmd	Astarti	51	2404	dresden_xmas.are	standing	17	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798778855	cmd	Astarti	51	2401	dresden_xmas.are	standing	17	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798778856	cmd	Astarti	51	4649	dresden_xmas.are	standing	17	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798778858	area	Astarti	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798778858	cmd	Astarti	51	39800	dungeon.are	standing	17	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798778859	cmd	Astarti	51	40095	dungeon.are	standing	17	0	-	dungeon	return	You step back through your portal. // A cavern of ripe puffballs //   Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798778862	cmd	Astarti	51	40095	dungeon.are	standing	17	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798778863	got	Astarti	51	40095	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798778863	cmd	Astarti	51	40095	dungeon.are	standing	17	0	-	get	key	You get a tarnished vault key.	-	-
+1798778864	cmd	Astarti	51	40094	dungeon.are	standing	17	0	-	west		You choke and gag on noxious fumes that fill the air. // A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould.  The	-	+
+1798778866	cmd	Astarti	51	40093	dungeon.are	standing	17	0	-	west		A grotto of giant toadstools //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1798778867	cmd	Astarti	51	40092	dungeon.are	standing	17	0	-	west		A Healing Room //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.  This is a	-	+
+1798778869	cmd	Astarti	51	40092	dungeon.are	standing	17	0	-	fill	skin spring	Your container is full.	-	-
+1798778870	cmd	Astarti	51	40092	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
