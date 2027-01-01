@@ -39389,3 +39389,16 @@
 1798782637	laid	-	0	0	-	2048	herb	49	a pomegranate	17785	landoz.are	scatter
 1798782638	cmd	Astarti	52	40169	dungeon.are	fighting	52	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ An Ash Wraith! [-105]	-	-
 1798782641	cmd	Astarti	52	40169	dungeon.are	fighting	52	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ash Wraith! [-176]	-	-
+1798782644	cmd	Astarti	52	40169	dungeon.are	fighting	52	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ash Wraith! [-192]	-	-
+1798782647	cmd	Astarti	52	40169	dungeon.are	fighting	52	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< An Ash Wraith! [-203]	-	-
+1798782650	cmd	Astarti	52	40169	dungeon.are	fighting	52	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ An Ash Wraith! [-92]	-	-
+1798782653	cmd	Astarti	52	40169	dungeon.are	fighting	50	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< An Ash Wraith! [-208]	-	-
+1798782656	cmd	Astarti	52	40169	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798782659	got	Astarti	52	40169	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of An Ash Wraith
+1798782659	coin	Astarti	52	40169	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	3481627085
+1798782659	coin	Astarti	52	40169	dungeon.are	+104	loot	cast	corpse of An Ash Wraith	3481627189
+1798782659	cmd	Astarti	52	40169	dungeon.are	fighting	83	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< An Ash Wraith! [-202]	-	+
+1798782662	cmd	Astarti	52	40169	dungeon.are	standing	83	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 52 (6/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 678 experience, 0 quest points.	-	+
+1798782662	cmd	Astarti	52	40170	dungeon.are	standing	83	0	-	north		A sulphur-choked passage //   Ash drifts down from cracks in the ceiling like grey snow.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1798782662	cmd	Astarti	52	40171	dungeon.are	standing	83	0	-	east		A sulphur-choked passage //   The air shimmers with heat, and every breath burns.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1798782664	cmd	Astarti	52	40171	dungeon.are	standing	83	0	-	kill	foe	A Scorched Giant parries your attack. // Your punch misses A Scorched Giant. [-0] // A Scorched Giant dodges your attack.	-	-
