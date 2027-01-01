@@ -39693,3 +39693,40 @@
 1798783687	cmd	Astarti	52	40192	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798783687	cmd	Astarti	52	40191	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
 1798783689	cmd	Astarti	52	40190	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.  The stair you came down has	-	+
+1798783690	cmd	Astarti	52	40205	dungeon.are	standing	100	0	-	south		A cinder-strewn gallery //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1798783691	cmd	Astarti	52	40205	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle ^^^ DESTROYS ^^^ a hellhound! [-89]	-	+
+1798783694	cmd	Astarti	52	40205	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle wounds a hellhound. [-20]	-	+
+1798783697	cmd	Astarti	52	40205	dungeon.are	fighting	100	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798783697	cmd	Astarti	52	40205	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798783697	coin	Astarti	52	40205	dungeon.are	+2	loot	autoloot	corpse of a hellhound	3481628913
+1798783697	coin	Astarti	52	40205	dungeon.are	+98	loot	cast	corpse of a hellhound	3481629011
+1798783697	cmd	Astarti	52	40205	dungeon.are	fighting	100	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle *** DEVASTATES *** a hellhound! [-74]	-	+
+1798783700	cmd	Astarti	52	40205	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 52 (4/16 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2952 experience, 16 quest points.	-	+
+1798783701	cmd	Astarti	52	40204	dungeon.are	standing	100	0	-	east		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1798783701	cmd	Astarti	52	40204	dungeon.are	standing	100	0	-	east		A Scorched Giant lunges into your path before you can get away! // A Scorched Giant's crush misses you. [-0]	-	-
+1798783702	cmd	Astarti	52	40204	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle hits A Scorched Giant. [-9]	-	+
+1798783705	cmd	Astarti	52	40204	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798783708	cmd	Astarti	52	40204	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle hits A Scorched Giant. [-10]	-	+
+1798783711	coin	Astarti	52	40204	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	3481629013
+1798783711	coin	Astarti	52	40204	dungeon.are	+100	loot	cast	corpse of A Scorched Giant	3481629113
+1798783711	cmd	Astarti	52	40204	dungeon.are	fighting	98	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle ^^^ DESTROYS ^^^ A Scorched Giant! [-97]	-	+
+1798783714	cmd	Astarti	52	40204	dungeon.are	standing	98	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 52 (5/16 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3078 experience, 16 quest points.	-	+
+1798783714	cmd	Astarti	52	40203	dungeon.are	standing	98	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1798783714	cmd	Astarti	52	40202	dungeon.are	standing	98	0	-	east		A cooling lava tube //   Every so often the floor trembles, and dust sifts down.  Old chains hang // from the walls, their links fused together by heat.	-	+
+1798783716	cmd	Astarti	52	40202	dungeon.are	standing	98	0	-	kill	foe	A Scorched Giant dodges your attack. // A Scorched Giant dodges your attack. // A Scorched Giant dodges your attack.	-	-
+1798783718	cmd	Astarti	52	40202	dungeon.are	fighting	96	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle *** DEVASTATES *** A Scorched Giant! [-67]	-	+
+1798783721	cmd	Astarti	52	40202	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle maims A Scorched Giant! [-33]	-	+
+1798783724	cmd	Astarti	52	40202	dungeon.are	fighting	95	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798783724	cmd	Astarti	52	40202	dungeon.are	fighting	95	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798783724	cmd	Astarti	52	40202	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle devastates A Scorched Giant! [-30]	-	+
+1798783727	cmd	Astarti	52	40202	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle *** DEVASTATES *** A Scorched Giant! [-73]	-	+
+1798783730	coin	Astarti	52	40202	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	3481629115
+1798783730	coin	Astarti	52	40202	dungeon.are	+102	loot	cast	corpse of A Scorched Giant	3481629217
+1798783730	cmd	Astarti	52	40202	dungeon.are	fighting	92	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Scorched Giant. // Your tentacle *** DEVASTATES *** A Scorched Giant! [-64]	-	+
+1798783733	cmd	Astarti	52	40202	dungeon.are	standing	92	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 52 (6/16 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3229 experience, 16 quest points.	-	+
+1798783734	cmd	Astarti	52	40202	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798783734	cmd	Astarti	52	40201	dungeon.are	standing	92	0	-	east		A smoking fissure //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1798783735	cmd	Astarti	52	40201	dungeon.are	standing	92	0	-	cast	'skeletal hands' foe	You lost your concentration. // You block the Great Red Dragon's attack with your shield.	-	-
+1798783738	cmd	Astarti	52	40201	dungeon.are	fighting	91	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the Great Red Dragon. [-9] // Your grasping hands DISEMBOWELS the Great Red Dragon! [-43]	-	+
+1798783741	cmd	Astarti	52	40201	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls the Great Red Dragon. [-23] // Your grasping hands decimates the Great Red Dragon! [-28]	-	+
+1798783743	cmd	Astarti	52	40201	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the Great Red Dragon. [-1] // Your grasping hands DISMEMBERS the Great Red Dragon! [-46]	-	+
