@@ -37241,3 +37241,29 @@
 1798774492	refused	Astarti	51	4216	dresden_xmas.are	resting	100	0	-	cast	'icicle'	Nah... You feel too relaxed...	refusal:position	-
 1798774495	refused	Astarti	51	4216	dresden_xmas.are	resting	100	0	-	cast	'icicle'	Nah... You feel too relaxed...	refusal:position	-
 1798774498	refused	Astarti	51	4216	dresden_xmas.are	resting	100	0	-	cast	'icicle'	Nah... You feel too relaxed...	refusal:position	-
+1798774501	refused	Astarti	51	4216	dresden_xmas.are	resting	100	0	-	cast	'icicle'	Nah... You feel too relaxed...	refusal:position	-
+1798774505	refused	Astarti	51	4216	dresden_xmas.are	resting	100	0	-	cast	'icicle'	Nah... You feel too relaxed...	refusal:position	-
+1798774508	cmd	Astarti	51	4216	dresden_xmas.are	resting	100	0	-	stand		You stand up.	-	-
+1798774509	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798774509	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798774512	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798774512	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798774515	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798774515	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798774518	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798774519	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798774521	cmd	Astarti	51	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798774522	area	Astarti	51	40030	dungeon.are	dresden_xmas.are	dungeon.are	87	dungeon
+1798774522	cmd	Astarti	51	40030	dungeon.are	standing	100	0	-	dungeon	return	You make your way back down to your party. // The foot of the root stair //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798774526	cmd	Astarti	51	40030	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798774531	cmd	Astarti	51	40030	dungeon.are	standing	100	0	-	cast	'shield'	You lost your concentration.	-	-
+1798774536	cmd	Astarti	51	40030	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798774539	cmd	Astarti	51	40030	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798774539	cmd	Astarti	51	40031	dungeon.are	standing	100	0	-	east		A forest of pale stalks //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798774540	cmd	Astarti	51	40032	dungeon.are	standing	100	0	-	east		A cave of glowing caps //   The air is warm and wet, thick with a sweet, rotten smell.  Clusters of // tiny luminous mushrooms make a field of faint green stars.	-	+
+1798774541	cmd	Astarti	51	40032	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798774545	cmd	Astarti	51	40032	dungeon.are	fighting	95	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798774545	cmd	Astarti	51	40032	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind hits Quillon the Hungering. [-11]	-	-
+1798774548	cmd	Astarti	51	40032	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind hits Quillon the Hungering. [-11]	-	-
+1798774551	cmd	Astarti	51	40032	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind mauls Quillon the Hungering. [-23]	-	-
+1798774554	cmd	Astarti	51	40032	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS Quillon the Hungering! [-43]	-	-
