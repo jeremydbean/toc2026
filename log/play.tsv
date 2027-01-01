@@ -44081,3 +44081,24 @@
 1798805719	moved	-	0	0	-	1093	component	68	a gorgon's horn	86406	0	3230	school.are	9357	galaxy.are
 1798805719	moved	-	0	0	-	1092	herb	34	an amaranth plant	86406	0	1444	htower.are	1572	gnome.are
 1798805719	moved	-	0	0	-	1091	herb	35	a sprig of angelica	86406	0	1378	htower.are	3234	school.are
+1798805726	cmd	Astarti	53	40101	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798805727	cmd	Astarti	53	40101	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798805729	cmd	Astarti	53	40100	dungeon.are	standing	100	0	-	west		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.  Old	-	+
+1798805730	cmd	Astarti	53	40099	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  Roots	-	+
+1798805732	cmd	Astarti	53	40098	dungeon.are	standing	100	0	-	south		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798805733	cmd	Astarti	53	40097	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1798805734	cmd	Astarti	53	40103	dungeon.are	standing	100	0	-	west		An antechamber of black stone //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.  A great door to	-	+
+1798805736	cmd	Astarti	53	40103	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Eamon the Last Door. // Your tentacle DISMEMBERS Eamon the Last Door! [-47]	-	+
+1798805738	cmd	Astarti	53	40103	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Eamon the Last Door. // Your tentacle devastates Eamon the Last Door! [-29]	-	+
+1798805741	cmd	Astarti	53	40103	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Eamon the Last Door and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ Eamon the Last Door! [-84]	-	-
+1798805744	cmd	Astarti	53	40103	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798805744	cmd	Astarti	53	40103	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds Eamon the Last Door. [-19] // Your grasping hands decimates Eamon the Last Door! [-27]	-	+
+1798805747	cmd	Astarti	53	40103	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Eamon the Last Door. // Your tentacle ^^^ DESTROYS ^^^ Eamon the Last Door! [-88]	-	+
+1798805750	cmd	Astarti	53	40103	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Eamon the Last Door. // Your tentacle *** DEMOLISHES *** Eamon the Last Door! [-57]	-	+
+1798805753	cmd	Astarti	53	40103	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Eamon the Last Door. // Your tentacle hits Eamon the Last Door. [-11]	-	+
+1798805756	cmd	Astarti	53	40103	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798805759	skill	Astarti	53	40103	dungeon.are	tentacles	89	90	mistake	cast
+1798805759	cmd	Astarti	53	40103	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You lost your concentration. // You learn from your mistakes, and your tentacles skill improves.	-	-
+1798805762	cmd	Astarti	53	40103	dungeon.are	fighting	89	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798805763	cmd	Astarti	53	40103	dungeon.are	fighting	89	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798805763	cmd	Astarti	53	40103	dungeon.are	fighting	86	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Eamon the Last Door. // Your tentacle MASSACRES Eamon the Last Door! [-49]	-	+
