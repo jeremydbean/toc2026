@@ -45144,3 +45144,28 @@
 1798809631	moved	-	0	0	-	1241	herb	41	a sprig of mistletoe	86426	0	29088	korzath1.are	5682	tarin.are
 1798809696	moved	-	0	0	-	1243	component	79	a glass container of cobwebs	86415	0	4065	moria.are	8746	kerofk.are
 1798809741	cmd	Astarti	53	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798809742	cmd	Astarti	53	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798809744	cmd	Astarti	53	40190	dungeon.are	standing	100	0	-	west		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.  The way you came in is a	-	+
+1798809745	cmd	Astarti	53	40194	dungeon.are	standing	100	0	-	west		A treacherous passage //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.  The ledge here is undercut and the	-	+
+1798809746	cmd	Astarti	53	40194	dungeon.are	standing	100	0	-	kill	foe	Your punch misses a goblin captain. [-0] // Your punch misses a goblin captain. [-0] // A goblin captain dodges your attack.	-	-
+1798809749	cmd	Astarti	53	40194	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-193]	-	-
+1798809752	cmd	Astarti	53	40194	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798809752	cmd	Astarti	53	40194	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-171]	-	-
+1798809755	cmd	Astarti	53	40194	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-84]	-	-
+1798809758	cmd	Astarti	53	40194	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-97]	-	-
+1798809761	cmd	Astarti	53	40194	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-171]	-	-
+1798809764	cmd	Astarti	53	40194	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-89]	-	-
+1798809767	cmd	Astarti	53	40194	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-87]	-	-
+1798809770	cmd	Astarti	53	40194	dungeon.are	fighting	86	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a goblin captain! [-219]	-	-
+1798809773	cmd	Astarti	53	40194	dungeon.are	fighting	83	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798809776	cmd	Astarti	53	40194	dungeon.are	fighting	83	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798809776	cmd	Astarti	53	40194	dungeon.are	fighting	83	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere === OBLITERATES === a goblin captain! [-142]	-	-
+1798809776	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1798809779	got	Astarti	53	40194	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a goblin captain
+1798809779	coin	Astarti	53	40194	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	3783144220
+1798809779	coin	Astarti	53	40194	dungeon.are	+106	loot	cast	corpse of a goblin captain	3783144326
+1798809779	cmd	Astarti	53	40194	dungeon.are	fighting	80	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-186]	-	+
+1798809782	cmd	Astarti	53	40194	dungeon.are	standing	80	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 53 (6/17 cleared), 179 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798809783	cmd	Astarti	53	40194	dungeon.are	standing	80	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798809783	cmd	Astarti	53	40198	dungeon.are	standing	80	0	-	west		You choke and gag on noxious fumes that fill the air. // A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift	-	+
+1798809784	cmd	Astarti	53	40198	dungeon.are	standing	80	0	-	kill	foe	A Giant parries your attack. // Your punch misses a Giant. [-0] // A Giant dodges your attack.	-	-
