@@ -34912,3 +34912,25 @@
 1798762523	skill	Astarti	49	40221	dungeon.are	meditation	85	86	success	(char)
 1798762826	cmd	Astarti	49	40221	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1798762827	cmd	Astarti	49	40221	dungeon.are	standing	98	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798762831	cmd	Astarti	49	40221	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798762832	cmd	Astarti	49	40222	dungeon.are	standing	98	0	-	north		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.  Old	-	+
+1798762833	cmd	Astarti	49	40223	dungeon.are	standing	98	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A crooked stair landing	-	+
+1798762834	cmd	Astarti	49	40225	dungeon.are	standing	97	0	-	west		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798762835	cmd	Astarti	49	40226	dungeon.are	standing	97	0	-	west		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798762837	cmd	Astarti	49	40229	dungeon.are	standing	97	0	-	west		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798762838	cmd	Astarti	49	40232	dungeon.are	standing	97	0	-	north		A stair going down //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  A narrow stair	-	+
+1798762839	cmd	Astarti	49	40232	dungeon.are	standing	97	0	-	kill	foe	Your stab misses Kragg the Last Guard. [-0] // Kragg the Last Guard dodges your attack. // Kragg the Last Guard parries your attack.	-	-
+1798762842	cmd	Astarti	49	40232	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798762845	cmd	Astarti	49	40232	dungeon.are	fighting	96	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798762845	cmd	Astarti	49	40232	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798762845	cmd	Astarti	49	40232	dungeon.are	fighting	96	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes Kragg the Last Guard. [-6] // Your grasping hands hits Kragg the Last Guard. [-12]	-	+
+1798762848	cmd	Astarti	49	40232	dungeon.are	fighting	93	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798762849	cmd	Astarti	49	40232	dungeon.are	fighting	93	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798762849	skill	Astarti	49	40232	dungeon.are	skeletal hands	79	80	success	cast
+1798762849	cmd	Astarti	49	40232	dungeon.are	fighting	93	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches Kragg the Last Guard. [-2] // Your grasping hands injures Kragg the Last Guard. [-15]	-	+
+1798762852	cmd	Astarti	49	40232	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
+1798762855	cmd	Astarti	49	40232	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds Kragg the Last Guard. [-20] // Your grasping hands injures Kragg the Last Guard. [-13]	-	+
+1798762858	skill	Astarti	49	40232	dungeon.are	skeletal hands	80	81	success	cast
+1798762858	cmd	Astarti	49	40232	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates Kragg the Last Guard! [-28] // Your grasping hands grazes Kragg the Last Guard. [-6]	-	+
+1798762862	cmd	Astarti	49	40232	dungeon.are	fighting	88	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls Kragg the Last Guard. [-22] // Your grasping hands scratches Kragg the Last Guard. [-4]	-	+
+1798762865	cmd	Astarti	49	40232	dungeon.are	fighting	88	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes Kragg the Last Guard. [-8] // Your grasping hands decimates Kragg the Last Guard! [-28]	-	+
