@@ -47556,3 +47556,33 @@
 1798841590	cmd	Astarti	53	40066	dungeon.are	fighting	85	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a giant spider. [-1] // Your grasping hands injures a giant spider. [-14]	-	+
 1798841593	cmd	Astarti	53	40066	dungeon.are	fighting	83	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates a giant spider! [-28] // Your grasping hands grazes a giant spider. [-8]	-	+
 1798841597	cmd	Astarti	53	40066	dungeon.are	fighting	79	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a giant spider. [-4] // Your grasping hands grazes a giant spider. [-6]	-	+
+1798841600	cmd	Astarti	53	40066	dungeon.are	fighting	79	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a giant spider. [-17] // Your grasping hands grazes a giant spider. [-8]	-	+
+1798841603	cmd	Astarti	53	40066	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a giant spider. [-16] // Your grasping hands devastates a giant spider! [-29]	-	+
+1798841606	cmd	Astarti	53	40066	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a giant spider. [-8] // Your grasping hands scratches a giant spider. [-3]	-	+
+1798841609	cmd	Astarti	53	40066	dungeon.are	fighting	75	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a giant spider. [-15] // Your grasping hands scratches a giant spider. [-4]	-	+
+1798841613	cmd	Astarti	53	40066	dungeon.are	fighting	75	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a giant spider. [-3] // Your grasping hands scratches a giant spider. [-1]	-	+
+1798841616	cmd	Astarti	53	40066	dungeon.are	fighting	73	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES a giant spider! [-39] // Your grasping hands scratches a giant spider. [-2]	-	+
+1798841619	cmd	Astarti	53	40066	dungeon.are	fighting	71	0	fight	time		It is 10 o'clock pm, Day of the Moon, 28th the Month of Futility. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 22:13:39 2027	-	+
+1798841619	coin	Astarti	53	40066	dungeon.are	+2	loot	autoloot	corpse of a giant spider	3912098592
+1798841619	coin	Astarti	53	40066	dungeon.are	+98	loot	cast	corpse of a giant spider	3912098690
+1798841619	cmd	Astarti	53	40066	dungeon.are	fighting	71	2	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a giant spider. [-20] // Your grasping hands grazes a giant spider. [-7]	-	+
+1798841622	cmd	Astarti	53	40066	dungeon.are	standing	71	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (5/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4258 experience, 38 quest points.	-	+
+1798841622	cmd	Astarti	53	40066	dungeon.are	standing	71	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798841623	cmd	Astarti	53	40066	dungeon.are	standing	71	0	-	unlock	north	*Click*	-	-
+1798841623	cmd	Astarti	53	40066	dungeon.are	standing	71	0	-	open	north	Ok.	-	-
+1798841623	cmd	Astarti	53	40067	dungeon.are	standing	71	0	-	north		A sealed spore cellar //   Something has been dragged through here, leaving a trail of crushed caps. // A bone pokes out of a mound of fungus, half eaten away by the growth.  An	-	+
+1798841624	cmd	Astarti	53	40067	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1798841625	cmd	Astarti	53	40067	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1798841625	got	Astarti	53	40067	dungeon.are	39834	a Plain amulet	armor	53	14331306	get	an iron-bound chest
+1798841625	coin	Astarti	53	40067	dungeon.are	+42990000	loot	get	an iron-bound chest	3955088690
+1798841625	cmd	Astarti	53	40067	dungeon.are	standing	71	0	-	get	all chest	You get a Plain amulet from an iron-bound chest. // About the same as an empty slot. // You get 4299 gold coins from an iron-bound chest.	-	-
+1798841625	cmd	Astarti	53	40067	dungeon.are	standing	71	0	-	wear	'plain amulet'	You wear a Plain amulet around your neck.	-	-
+1798841626	cmd	Astarti	53	40066	dungeon.are	standing	71	0	-	south		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798841628	cmd	Astarti	53	40065	dungeon.are	standing	71	0	-	south		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798841629	cmd	Astarti	53	40068	dungeon.are	standing	71	0	-	south		A grotto of giant toadstools //   Pale threads of fungus web the walls and creak softly when touched. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798841630	cmd	Astarti	53	40068	dungeon.are	standing	71	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798841631	cmd	Astarti	53	40068	dungeon.are	standing	71	0	-	kill	foe	Your punch misses a champion Dwarven Miner. [-0] // Your punch misses a champion Dwarven Miner. [-0] // Your punch misses a champion Dwarven Miner. [-0]	-	-
+1798841634	cmd	Astarti	53	40068	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind grazes a champion Dwarven Miner. [-8]	-	-
+1798841636	cmd	Astarti	53	40068	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'		-	-
+1798841639	cmd	Astarti	53	40068	dungeon.are	fighting	71	0	fight	cast	'cause serious'	Your spell decimates a champion Dwarven Miner! [-27]	-	-
+1798841642	cmd	Astarti	53	40068	dungeon.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch mauls a champion Dwarven Miner. [-21]	-	-
