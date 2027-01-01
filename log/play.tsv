@@ -42418,3 +42418,27 @@
 1798796648	cmd	Astarti	52	40033	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
 1798796936	cmd	Astarti	52	40033	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1798796937	cmd	Astarti	52	40033	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798796939	cmd	Astarti	52	40034	dungeon.are	standing	98	0	-	east		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1798796940	cmd	Astarti	52	40035	dungeon.are	standing	98	0	-	east		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798796942	cmd	Astarti	52	40036	dungeon.are	standing	98	0	-	south		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798796943	cmd	Astarti	52	40036	dungeon.are	standing	98	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle mauls a lacedon. [-24]	-	+
+1798796946	cmd	Astarti	52	40036	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere === OBLITERATES === a lacedon! [-147]	-	-
+1798796949	cmd	Astarti	52	40036	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798796952	cmd	Astarti	52	40036	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-170]	-	-
+1798796954	cmd	Astarti	52	40036	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a lacedon! [-104]	-	-
+1798796957	cmd	Astarti	52	40036	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-152]	-	-
+1798796960	cmd	Astarti	52	40036	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a lacedon! [-231]	-	-
+1798796963	cmd	Astarti	52	40036	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-163]	-	-
+1798796966	got	Astarti	52	40036	dungeon.are	39833	a Sound band	armor	52	14060904	autoloot	corpse of a lacedon
+1798796966	coin	Astarti	52	40036	dungeon.are	+2	loot	autoloot	corpse of a lacedon	3656873552
+1798796966	coin	Astarti	52	40036	dungeon.are	+104	loot	cast	corpse of a lacedon	3656873656
+1798796966	cmd	Astarti	52	40036	dungeon.are	fighting	94	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-164]	-	+
+1798796969	cmd	Astarti	52	40036	dungeon.are	standing	94	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (6/19 cleared), 158 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3279 experience, 16 quest points.	-	+
+1798796969	cmd	Astarti	52	40037	dungeon.are	standing	94	0	-	south		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798796969	cmd	Astarti	52	40037	dungeon.are	standing	84	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798796971	cmd	Astarti	52	40037	dungeon.are	standing	84	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
+1798796976	cmd	Astarti	52	40037	dungeon.are	fighting	80	0	fight	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle *** DEVASTATES *** the lost soul! [-73]	-	+
+1798796978	cmd	Astarti	52	40037	dungeon.are	fighting	78	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798796979	cmd	Astarti	52	40037	dungeon.are	fighting	78	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798796979	cmd	Astarti	52	40037	dungeon.are	fighting	78	0	fight	cast	'dust devil'	Your shrieking wind mauls the lost soul. [-23]	-	-
+1798796982	cmd	Astarti	52	40037	dungeon.are	fighting	78	0	fight	cast	'cause light'	Your spell mauls the lost soul. [-22]	-	-
