@@ -45869,3 +45869,15 @@
 1798813318	cmd	Astarti	53	40227	dungeon.are	fighting	87	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a Giant. [-14] // Your grasping hands mauls a Giant. [-21]	-	+
 1798813321	cmd	Astarti	53	40227	dungeon.are	fighting	87	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims a Giant! [-36] // Your grasping hands decimates a Giant! [-27]	-	+
 1798813324	cmd	Astarti	53	40227	dungeon.are	fighting	86	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a Giant. [-18] // Your grasping hands decimates a Giant! [-28]	-	+
+1798813327	cmd	Astarti	53	40227	dungeon.are	fighting	86	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISEMBOWELS a Giant! [-41] // Your grasping hands injures a Giant. [-15]	-	+
+1798813330	cmd	Astarti	53	40227	dungeon.are	fighting	86	0	fight	time		It is 5 o'clock am, Day of Deception, 9th the Month of Futility. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 14:22:10 2027	-	+
+1798813330	got	Astarti	53	40227	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a Giant
+1798813330	got	Astarti	53	40227	dungeon.are	39838	a scroll of plain sight	scroll	53	7165653	autoloot	corpse of a Giant
+1798813330	coin	Astarti	53	40227	dungeon.are	+2	loot	autoloot	corpse of a Giant	3826136110
+1798813330	coin	Astarti	53	40227	dungeon.are	+98	loot	cast	corpse of a Giant	3826136208
+1798813330	cmd	Astarti	53	40227	dungeon.are	fighting	86	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates a Giant! [-26] // Your grasping hands scratches a Giant. [-1]	-	+
+1798813333	cmd	Astarti	53	40227	dungeon.are	standing	86	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 53 (7/22 cleared), 120 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798813333	item	Astarti	53	40227	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798813333	cmd	Astarti	53	40227	dungeon.are	standing	86	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 31 quest points!	-	-
+1798813333	cmd	Astarti	53	40227	dungeon.are	standing	86	0	-	open	gift	I see no gift here.	-	-
+1798813334	cmd	Astarti	53	40227	dungeon.are	standing	86	0	-	recite	sight 'doommail robe'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +24 mana. // Doommail, a robe	-	+
