@@ -45811,3 +45811,34 @@
 1798812708	cmd	Astarti	53	40222	dungeon.are	standing	34	0	-	west		A wide grotto //   The walls are scored with claw marks, some of them fresh.  Veins of pale // quartz catch what little light there is.	-	+
 1798812709	cmd	Astarti	53	40221	dungeon.are	standing	34	0	-	west		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.  This is a healing room.	-	+
 1798812711	cmd	Astarti	53	40221	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
+1798813210	cmd	Astarti	53	40221	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798813211	cmd	Astarti	53	40221	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798813215	cmd	Astarti	53	40221	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798813216	cmd	Astarti	53	40222	dungeon.are	standing	100	0	-	east		A wide grotto //   The walls are scored with claw marks, some of them fresh.  Veins of pale // quartz catch what little light there is.	-	+
+1798813217	cmd	Astarti	53	40223	dungeon.are	standing	100	0	-	east		A narrow crawlway //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1798813218	cmd	Astarti	53	40224	dungeon.are	standing	100	0	-	south		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1798813219	cmd	Astarti	53	40225	dungeon.are	standing	100	0	-	east		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.  The ledge here is	-	+
+1798813221	cmd	Astarti	53	40225	dungeon.are	standing	100	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-104]	-	-
+1798813223	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-184]	-	-
+1798813226	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798813227	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-107]	-	-
+1798813230	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere === OBLITERATES === a goblin captain! [-123]	-	-
+1798813233	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a goblin captain! [-224]	-	-
+1798813236	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-167]	-	-
+1798813239	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-105]	-	-
+1798813242	cmd	Astarti	53	40225	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-177]	-	-
+1798813245	got	Astarti	53	40225	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a goblin captain
+1798813245	coin	Astarti	53	40225	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	3826135900
+1798813245	coin	Astarti	53	40225	dungeon.are	+106	loot	cast	corpse of a goblin captain	3826136006
+1798813245	cmd	Astarti	53	40225	dungeon.are	fighting	100	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a goblin captain! [-176]	-	+
+1798813248	cmd	Astarti	53	40225	dungeon.are	standing	100	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 53 (5/22 cleared), 122 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798813248	cmd	Astarti	53	40225	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798813248	cmd	Astarti	53	40226	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A sloping shaft of loose scree //   Veins of pale quartz catch what little light there is.  Old bones lie in	-	+
+1798813249	cmd	Astarti	53	40227	dungeon.are	standing	100	0	-	south		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1798813251	cmd	Astarti	53	40227	dungeon.are	standing	100	0	-	cast	'moonbeam' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798813251	cmd	Astarti	53	40227	dungeon.are	standing	100	0	-	kill	foe	A giant spider parries your attack. // A giant spider dodges your attack. // A giant spider parries your attack.	-	-
+1798813254	cmd	Astarti	53	40227	dungeon.are	fighting	100	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a giant spider. [-14] // Your grasping hands hits a giant spider. [-12]	-	+
+1798813256	cmd	Astarti	53	40227	dungeon.are	fighting	100	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a giant spider. [-18] // Your grasping hands injures a giant spider. [-15]	-	+
+1798813259	cmd	Astarti	53	40227	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind decimates a giant spider! [-26]	-	-
+1798813262	cmd	Astarti	53	40227	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind wounds a giant spider. [-19]	-	-
+1798813265	cmd	Astarti	53	40227	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind grazes a giant spider. [-6]	-	-
