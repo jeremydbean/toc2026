@@ -42194,3 +42194,18 @@
 1798795718	cmd	Astarti	52	40023	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Kragg the Undying and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< Kragg the Undying! [-215]	-	-
 1798795721	cmd	Astarti	52	40023	dungeon.are	fighting	71	0	fight	time		It is 6 o'clock am, Day of Freedom, 32nd the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 09:28:41 2027	-	+
 1798795722	cmd	Astarti	52	40023	dungeon.are	fighting	71	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798795724	cmd	Astarti	52	40023	dungeon.are	fighting	71	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798795725	cmd	Astarti	52	40023	dungeon.are	fighting	71	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Kragg the Undying. // Your tentacle devastates Kragg the Undying! [-30]	-	+
+1798795728	cmd	Astarti	52	40023	dungeon.are	fighting	65	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Kragg the Undying. // Your tentacle *** DEVASTATES *** Kragg the Undying! [-62]	-	+
+1798795731	cmd	Astarti	52	40023	dungeon.are	fighting	65	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Kragg the Undying. // Your tentacle mauls Kragg the Undying. [-23]	-	+
+1798795734	got	Astarti	52	40023	dungeon.are	39831	a Moth-eaten belt	armor	52	14060904	autoloot	corpse of Kragg the Undying
+1798795734	coin	Astarti	52	40023	dungeon.are	+2	loot	autoloot	corpse of Kragg the Undying	3656872936
+1798795734	coin	Astarti	52	40023	dungeon.are	+104	loot	cast	corpse of Kragg the Undying	3656873040
+1798795734	cmd	Astarti	52	40023	dungeon.are	fighting	65	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Kragg the Undying. // Your tentacle mauls Kragg the Undying. [-24]	-	+
+1798795737	cmd	Astarti	52	40023	dungeon.are	standing	65	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (20/20 cleared), 178 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 2570 experience, 16 quest points.	-	+
+1798795737	cmd	Astarti	52	40023	dungeon.are	standing	65	0	-	cast	'sanctuary'	You lost your concentration.	-	-
+1798795740	cmd	Astarti	52	40023	dungeon.are	standing	65	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798795740	cmd	Astarti	52	40030	dungeon.are	standing	65	0	-	down		Found for you: a Lucky breastplate of the Ox. // About the same as a Lucky breastplate of Draga. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798795742	cmd	Astarti	52	40030	dungeon.are	standing	65	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1798795743	cmd	Astarti	52	40031	dungeon.are	standing	65	0	-	west		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1798795744	cmd	Astarti	52	40031	dungeon.are	standing	65	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere === OBLITERATES === An Ash Wraith! [-130]	-	-
