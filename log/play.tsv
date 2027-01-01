@@ -44494,3 +44494,25 @@
 1798806987	moved	-	0	0	-	1142	herb	48	an alfalfa sprout	86416	0	13502	hell.are	25266	mushroom.are
 1798806990	cmd	Astarti	53	40161	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798806991	cmd	Astarti	53	40161	dungeon.are	standing	100	0	-	cast	'shield'	You lost your concentration.	-	-
+1798806997	cmd	Astarti	53	40161	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798806998	cmd	Astarti	53	40162	dungeon.are	standing	100	0	-	south		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1798806999	cmd	Astarti	53	40163	dungeon.are	standing	100	0	-	east		A low winding tunnel //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1798807000	cmd	Astarti	53	40164	dungeon.are	standing	100	0	-	south		A bat-haunted gallery //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798807001	cmd	Astarti	53	40165	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798807003	cmd	Astarti	53	40166	dungeon.are	standing	100	0	-	north		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798807004	cmd	Astarti	53	40167	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798807005	cmd	Astarti	53	40168	dungeon.are	standing	100	0	-	south		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798807006	cmd	Astarti	53	40169	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.	-	+
+1798807008	cmd	Astarti	53	40170	dungeon.are	standing	100	0	-	east		A treacherous passage //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.  The ledge here is undercut and the	-	+
+1798807009	cmd	Astarti	53	40171	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A treacherous passage	-	+
+1798807011	cmd	Astarti	53	40172	dungeon.are	standing	97	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. [-11] // A sloping shaft of loose scree	-	+
+1798807012	cmd	Astarti	53	40173	dungeon.are	standing	97	0	-	west		A muddy stream bank //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1798807014	cmd	Astarti	53	40173	dungeon.are	standing	97	0	-	kill	foe	Your punch misses An iron golem. [-0] // An iron golem dodges your attack. // An iron golem parries your attack.	-	-
+1798807016	cmd	Astarti	53	40173	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798807017	cmd	Astarti	53	40173	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798807017	cmd	Astarti	53	40173	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798807017	cmd	Astarti	53	40173	dungeon.are	fighting	97	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798807017	cmd	Astarti	53	40173	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle MUTILATES An iron golem! [-39]	-	+
+1798807020	skill	Astarti	53	40173	dungeon.are	tentacles	91	92	success	cast
+1798807020	cmd	Astarti	53	40173	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle ^^^ DESTROYS ^^^ An iron golem! [-84]	-	+
+1798807023	cmd	Astarti	53	40173	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle wounds An iron golem. [-19]	-	+
