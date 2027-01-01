@@ -44666,3 +44666,24 @@
 1798807687	cmd	Astarti	53	40164	dungeon.are	standing	97	0	-	south		A bat-haunted gallery //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1798807688	cmd	Astarti	53	40165	dungeon.are	standing	97	0	-	east		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1798807690	cmd	Astarti	53	40166	dungeon.are	standing	97	0	-	north		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798807691	cmd	Astarti	53	40167	dungeon.are	standing	97	0	-	east		A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798807692	cmd	Astarti	53	40168	dungeon.are	standing	97	0	-	south		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798807693	cmd	Astarti	53	40169	dungeon.are	standing	97	0	-	east		A chamber of fallen rock //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.	-	+
+1798807695	cmd	Astarti	53	40170	dungeon.are	standing	97	0	-	east		A treacherous passage //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.  The ledge here is undercut and the	-	+
+1798807696	cmd	Astarti	53	40171	dungeon.are	standing	97	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A treacherous passage	-	+
+1798807697	cmd	Astarti	53	40172	dungeon.are	standing	95	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A sloping shaft of loose scree	-	+
+1798807698	cmd	Astarti	53	40177	dungeon.are	standing	94	0	-	north		A sloping shaft of loose scree //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1798807700	cmd	Astarti	53	40178	dungeon.are	standing	94	0	-	north		A narrow crawlway //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798807701	cmd	Astarti	53	40179	dungeon.are	standing	94	0	-	west		A sloping shaft of loose scree //   A cold wind breathes out of a crack too narrow to follow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798807702	cmd	Astarti	53	40179	dungeon.are	standing	94	0	-	kill	foe	An iron golem dodges your attack. // An iron golem dodges your attack. // Your punch misses An iron golem. [-0]	-	-
+1798807705	cmd	Astarti	53	40179	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798807708	cmd	Astarti	53	40179	dungeon.are	fighting	93	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798807708	cmd	Astarti	53	40179	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle MANGLES An iron golem! [-55]	-	+
+1798807711	cmd	Astarti	53	40179	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle MASSACRES An iron golem! [-52]	-	+
+1798807714	cmd	Astarti	53	40179	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle decimates An iron golem! [-26]	-	+
+1798807717	coin	Astarti	53	40179	dungeon.are	+2	loot	autoloot	corpse of An iron golem	3740153272
+1798807717	coin	Astarti	53	40179	dungeon.are	+98	loot	cast	corpse of An iron golem	3740153370
+1798807717	cmd	Astarti	53	40179	dungeon.are	fighting	90	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle injures An iron golem. [-16]	-	+
+1798807720	cmd	Astarti	53	40179	dungeon.are	standing	90	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (15/18 cleared), 214 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1702 experience, 0 quest points.	-	+
+1798807720	cmd	Astarti	53	40179	dungeon.are	standing	90	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798807721	cmd	Astarti	53	40180	dungeon.are	standing	90	0	-	west		A cramped side passage //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.	-	+
