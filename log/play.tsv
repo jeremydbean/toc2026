@@ -39446,3 +39446,22 @@
 1798782720	cmd	Astarti	52	40175	dungeon.are	standing	60	0	-	north		Alas, you cannot go that way.	-	-
 1798782721	cmd	Astarti	52	40175	dungeon.are	standing	60	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Lava Horror. // Your tentacle *** DEVASTATES *** A Lava Horror! [-67]	-	+
 1798782723	cmd	Astarti	52	40175	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Lava Horror. // Your tentacle *** DEVASTATES *** A Lava Horror! [-78]	-	+
+1798782726	cmd	Astarti	52	40175	dungeon.are	fighting	60	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Lava Horror and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Lava Horror! [-185]	-	-
+1798782729	got	Astarti	52	40175	dungeon.are	39829	a Moth-eaten shield	armor	52	14060904	autoloot	corpse of A Lava Horror
+1798782729	got	Astarti	52	40175	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of A Lava Horror
+1798782729	coin	Astarti	52	40175	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	3481627585
+1798782729	coin	Astarti	52	40175	dungeon.are	+100	loot	cast	corpse of A Lava Horror	3481627685
+1798782729	cmd	Astarti	52	40175	dungeon.are	fighting	60	2	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes A Lava Horror. [-8] // A Lava Horror is DEAD!!	-	+
+1798782732	cmd	Astarti	52	40175	dungeon.are	standing	60	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 52 (11/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1183 experience, 0 quest points.	-	+
+1798782732	cmd	Astarti	52	40176	dungeon.are	standing	60	0	-	east		A hall of black glass //   The stink of sulphur hangs heavy here.  Red light pulses dimly through // cracks in the rock.	-	+
+1798782732	cmd	Astarti	52	40176	dungeon.are	standing	60	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An Ember Drake. // Your tentacle scratches An Ember Drake. [-2]	-	+
+1798782735	cmd	Astarti	52	40176	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798782738	cmd	Astarti	52	40176	dungeon.are	fighting	60	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere === OBLITERATES === An Ember Drake! [-132]	-	-
+1798782741	cmd	Astarti	52	40176	dungeon.are	fighting	60	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches An Ember Drake. [-2] // Your grasping hands injures An Ember Drake. [-15]	-	+
+1798782743	cmd	Astarti	52	40176	dungeon.are	fighting	60	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere *** DEVASTATES *** An Ember Drake! [-71]	-	-
+1798782746	skill	Astarti	52	40176	dungeon.are	shock sphere	89	92	mistake	cast
+1798782746	cmd	Astarti	52	40176	dungeon.are	fighting	57	0	fight	cast	'shock sphere'	You lost your concentration. // You learn from your mistakes, and your shock sphere skill improves.	-	-
+1798782749	cmd	Astarti	52	40176	dungeon.are	fighting	56	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures An Ember Drake. [-16] // Your grasping hands wounds An Ember Drake. [-19]	-	+
+1798782752	cmd	Astarti	52	40176	dungeon.are	fighting	54	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches An Ember Drake. [-4] // Your grasping hands MANGLES An Ember Drake! [-53]	-	+
+1798782755	cmd	Astarti	52	40176	dungeon.are	fighting	55	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches An Ember Drake. [-1] // Your grasping hands wounds An Ember Drake. [-17]	-	+
+1798782758	cmd	Astarti	52	40176	dungeon.are	fighting	53	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** An Ember Drake! [-70]	-	-
