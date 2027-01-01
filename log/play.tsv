@@ -36709,3 +36709,17 @@
 1798771025	cmd	Astarti	51	40010	dungeon.are	fighting	56	0	fight	cast	'chill touch'	Your chilling touch grazes The nasty, old troll. [-6]	-	-
 1798771028	cmd	Astarti	51	40010	dungeon.are	fighting	54	0	fight	cast	'chill touch'	The nasty, old troll turns blue and shivers. // Your chilling touch scratches The nasty, old troll. [-4]	-	-
 1798771032	cmd	Astarti	51	40010	dungeon.are	fighting	52	0	fight	cast	'chill touch'	Your chilling touch injures The nasty, old troll. [-15]	-	-
+1798771035	cmd	Astarti	51	40010	dungeon.are	fighting	52	0	fight	time		It is 1 o'clock am, Day of the Bull, 15th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 02:37:15 2027	-	+
+1798771035	cmd	Astarti	51	40010	dungeon.are	fighting	52	0	fight	cast	'chill touch'	The nasty, old troll turns blue and shivers. // Your chilling touch injures The nasty, old troll. [-16]	-	-
+1798771038	cmd	Astarti	51	40010	dungeon.are	fighting	52	0	fight	cast	'chill touch'	Your chilling touch hits The nasty, old troll. [-10]	-	-
+1798771041	cmd	Astarti	51	40010	dungeon.are	fighting	50	0	fight	cast	'chill touch'	The nasty, old troll turns blue and shivers. // Your chilling touch DISEMBOWELS The nasty, old troll! [-42]	-	-
+1798771044	cmd	Astarti	51	40010	dungeon.are	fighting	50	0	fight	cast	'chill touch'	The nasty, old troll turns blue and shivers. // Your chilling touch scratches The nasty, old troll. [-1]	-	-
+1798771047	got	Astarti	51	40010	dungeon.are	39834	a Fine torc	armor	51	13790502	autoloot	corpse of The nasty, old troll
+1798771047	coin	Astarti	51	40010	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	3397578918
+1798771047	coin	Astarti	51	40010	dungeon.are	+100	loot	cast	corpse of The nasty, old troll	3397579018
+1798771047	cmd	Astarti	51	40010	dungeon.are	fighting	50	1	fight	cast	'chill touch'	The nasty, old troll turns blue and shivers. // Your chilling touch devastates The nasty, old troll! [-32] // The nasty, old troll is DEAD!!	-	+
+1798771050	cmd	Astarti	51	40010	dungeon.are	standing	50	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (9/18 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1046 experience, 0 quest points.	-	+
+1798771050	cmd	Astarti	51	40003	dungeon.are	standing	50	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-11] // A forest of pale stalks	-	+
+1798771051	cmd	Astarti	51	40003	dungeon.are	standing	49	0	-	north		The door is closed.	-	-
+1798771052	cmd	Astarti	51	40002	dungeon.are	standing	50	0	-	west		A Healing Room //   Every step raises a puff of drifting spores that glitter in the dark.  The // air is warm and wet, thick with a sweet, rotten smell.  This is a healing	-	+
+1798771053	cmd	Astarti	51	40002	dungeon.are	standing	50	0	-	sleep		You go to sleep.	-	-
