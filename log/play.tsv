@@ -34691,3 +34691,21 @@
 1798761718	cmd	Astarti	49	40233	dungeon.are	fighting	79	0	fight	cast	'dust devil'	Your shrieking wind mauls A Death Knight. [-21]	-	-
 1798761721	cmd	Astarti	49	40233	dungeon.are	fighting	79	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES A Death Knight! [-40]	-	-
 1798761724	cmd	Astarti	49	40233	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Death Knight! [-55]	-	-
+1798761727	cmd	Astarti	49	40233	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-65]	-	-
+1798761730	cmd	Astarti	49	40233	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-75]	-	-
+1798761733	cmd	Astarti	49	40233	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-68]	-	-
+1798761736	got	Astarti	49	40233	dungeon.are	39837	a draught of deep healing	potion	49	374997	autoloot	corpse of A Death Knight
+1798761736	coin	Astarti	49	40233	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	3380901962
+1798761736	coin	Astarti	49	40233	dungeon.are	+94	loot	cast	corpse of A Death Knight	3380902056
+1798761736	cmd	Astarti	49	40233	dungeon.are	fighting	67	1	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-64] // A Death Knight is DEAD!! // You receive 100 experience points.	-	+
+1798761739	cmd	Astarti	49	40233	dungeon.are	standing	67	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 48 (14/19 cleared), 137 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3868 experience, 161 quest points.	-	+
+1798761740	cmd	Astarti	49	40233	dungeon.are	standing	67	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798761740	cmd	Astarti	49	40220	dungeon.are	standing	67	0	-	north		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798761741	cmd	Astarti	49	40224	dungeon.are	standing	67	0	-	west		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798761742	cmd	Astarti	49	40224	dungeon.are	standing	67	0	-	kill	foe	Your stab misses a lacedon. [-0] // Your stab misses a lacedon. [-0] // Your stab misses a lacedon. [-0]	-	-
+1798761744	item	Astarti	49	40224	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798761745	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798761745	skill	Astarti	49	40224	dungeon.are	skeletal hands	78	79	success	cast
+1798761745	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a lacedon. [-12] // Your grasping hands scratches a lacedon. [-2]	-	+
+1798761748	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798761749	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a lacedon! [-88]	-	-
