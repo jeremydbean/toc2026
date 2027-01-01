@@ -44862,3 +44862,34 @@
 1798808399	coin	Astarti	53	40181	dungeon.are	+2	loot	autoloot	corpse of Wulfgar the Unsleeping	3740153584
 1798808399	coin	Astarti	53	40181	dungeon.are	+106	loot	cast	corpse of Wulfgar the Unsleeping	3740153690
 1798808399	cmd	Astarti	53	40181	dungeon.are	fighting	53	2	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Wulfgar the Unsleeping and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> Wulfgar the Unsleeping! [-199]	-	+
+1798808402	cmd	Astarti	53	40181	dungeon.are	standing	53	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (18/18 cleared), 202 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2287 experience, 16 quest points.	-	+
+1798808402	cmd	Astarti	53	40181	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798808403	cmd	Astarti	53	40180	dungeon.are	standing	92	0	-	south		A cramped side passage //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798808404	cmd	Astarti	53	40180	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798808406	cmd	Astarti	53	40181	dungeon.are	standing	92	0	-	north		A shaft going down //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.  A black shaft drops away	-	+
+1798808407	cmd	Astarti	53	40190	dungeon.are	standing	92	0	-	down		Found for you: a cuff of the Ox. // About the same as a Lucky bracer. // Found for you: a Battleworn band.	-	+
+1798808408	cmd	Astarti	53	40190	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798808410	cmd	Astarti	53	40191	dungeon.are	standing	92	0	-	east		A Healing Room //   Pale fungus glows faintly in the seams of the rock.  Loose stones shift // underfoot, and the sound echoes away.  This is a healing room.  Nothing	-	+
+1798808411	cmd	Astarti	53	40191	dungeon.are	standing	92	0	-	fill	skin spring	Your container is full.	-	-
+1798808412	cmd	Astarti	53	40191	dungeon.are	standing	92	0	-	unlock	east	*Click*	-	-
+1798808412	cmd	Astarti	53	40191	dungeon.are	standing	92	0	-	open	east	Ok.	-	-
+1798808413	cmd	Astarti	53	40195	dungeon.are	standing	92	0	-	east		A sealed hoard-hole //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.  A chest sits on a ledge, half	-	+
+1798808414	cmd	Astarti	53	40195	dungeon.are	standing	92	0	-	unlock	chest	*Click*	-	-
+1798808414	cmd	Astarti	53	40195	dungeon.are	standing	92	0	-	open	chest	Ok.	-	-
+1798808414	got	Astarti	53	40195	dungeon.are	39944	a flawless sapphire	treasure	24	1224960	get	an iron-bound chest
+1798808414	got	Astarti	53	40195	dungeon.are	39832	a cuff of the Ox	armor	53	28662612	get	an iron-bound chest
+1798808414	coin	Astarti	53	40195	dungeon.are	+42990000	loot	get	an iron-bound chest	3783143690
+1798808414	cmd	Astarti	53	40195	dungeon.are	standing	92	0	-	get	all chest	You get a flawless sapphire from an iron-bound chest. // You get a cuff of the Ox from an iron-bound chest. // About the same as a Lucky bracer.	-	+
+1798808415	cmd	Astarti	53	40191	dungeon.are	standing	92	0	-	west		A Healing Room //   Pale fungus glows faintly in the seams of the rock.  Loose stones shift // underfoot, and the sound echoes away.  This is a healing room.  Nothing	-	+
+1798808417	cmd	Astarti	53	40190	dungeon.are	standing	92	0	-	west		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.  The way you came in is a	-	+
+1798808418	cmd	Astarti	53	40192	dungeon.are	standing	92	0	-	north		A wide grotto //   Veins of pale quartz catch what little light there is.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798808419	cmd	Astarti	53	40192	dungeon.are	standing	82	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands hits An iron golem. [-11] // Your grasping hands injures An iron golem. [-15]	-	+
+1798808422	cmd	Astarti	53	40192	dungeon.are	fighting	82	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits An iron golem. [-9] // Your grasping hands hits An iron golem. [-11]	-	+
+1798808425	cmd	Astarti	53	40192	dungeon.are	fighting	82	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches An iron golem. [-2] // Your grasping hands injures An iron golem. [-14]	-	+
+1798808427	cmd	Astarti	53	40192	dungeon.are	fighting	79	0	fight	cast	'cause light'	Your spell injures An iron golem. [-14]	-	-
+1798808430	cmd	Astarti	53	40192	dungeon.are	fighting	79	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds An iron golem. [-19] // Your grasping hands MUTILATES An iron golem! [-37]	-	+
+1798808433	cmd	Astarti	53	40192	dungeon.are	fighting	79	0	fight	cast	'cause light'	Your spell scratches An iron golem. [-4]	-	-
+1798808436	cmd	Astarti	53	40192	dungeon.are	fighting	79	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches An iron golem. [-2] // Your grasping hands grazes An iron golem. [-8]	-	+
+1798808439	cmd	Astarti	53	40192	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures An iron golem. [-14] // Your grasping hands scratches An iron golem. [-4]	-	+
+1798808442	cmd	Astarti	53	40192	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls An iron golem. [-22] // Your grasping hands scratches An iron golem. [-4]	-	+
+1798808445	cmd	Astarti	53	40192	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes An iron golem. [-8] // Your grasping hands devastates An iron golem! [-31]	-	+
