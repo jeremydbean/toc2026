@@ -42766,3 +42766,12 @@
 1798798151	cmd	Astarti	52	40033	dungeon.are	standing	1	0	-	sleep		You go to sleep.	-	-
 1798798542	cmd	Astarti	52	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798798543	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798798548	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798798553	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798798556	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798798556	cmd	Astarti	52	40034	dungeon.are	standing	100	0	-	east		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1798798557	cmd	Astarti	52	40035	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798798559	cmd	Astarti	52	40036	dungeon.are	standing	100	0	-	south		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798798560	cmd	Astarti	52	40037	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798798562	cmd	Astarti	52	40037	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-133]	-	-
+1798798565	cmd	Astarti	52	40037	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-175]	-	-
