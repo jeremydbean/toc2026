@@ -42338,3 +42338,30 @@
 1798796219	skill	Astarti	52	40033	dungeon.are	meditation	88	89	success	(char)
 1798796275	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
 1798796452	cmd	Astarti	52	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798796453	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798796455	cmd	Astarti	52	40034	dungeon.are	standing	100	0	-	east		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1798796456	cmd	Astarti	52	40035	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798796457	cmd	Astarti	52	40035	dungeon.are	standing	100	0	-	kill	foe	Your punch misses An Ash Wraith. [-0] // An Ash Wraith dodges your attack. // Your punch misses An Ash Wraith. [-0]	-	-
+1798796460	cmd	Astarti	52	40035	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell maims An Ash Wraith! [-34]	-	-
+1798796463	cmd	Astarti	52	40035	dungeon.are	fighting	97	0	fight	cast	'cause serious'	Your spell injures An Ash Wraith. [-16]	-	-
+1798796466	cmd	Astarti	52	40035	dungeon.are	fighting	97	0	fight	cast	'cause serious'	Your spell mauls An Ash Wraith. [-22]	-	-
+1798796468	cmd	Astarti	52	40035	dungeon.are	fighting	96	0	fight	cast	'cause serious'	Your spell maims An Ash Wraith! [-35]	-	-
+1798796471	cmd	Astarti	52	40035	dungeon.are	fighting	93	0	fight	cast	'cause serious'	Your spell scratches An Ash Wraith. [-2]	-	-
+1798796474	cmd	Astarti	52	40035	dungeon.are	fighting	91	0	fight	cast	'cause serious'	Your spell wounds An Ash Wraith. [-17]	-	-
+1798796477	cmd	Astarti	52	40035	dungeon.are	fighting	91	0	fight	cast	'cause serious'	Your spell injures An Ash Wraith. [-14]	-	-
+1798796480	cmd	Astarti	52	40035	dungeon.are	fighting	91	0	fight	cast	'cause serious'	Your spell injures An Ash Wraith. [-14]	-	-
+1798796483	cmd	Astarti	52	40035	dungeon.are	fighting	89	0	fight	cast	'cause serious'	Your spell MUTILATES An Ash Wraith! [-37]	-	-
+1798796486	cmd	Astarti	52	40035	dungeon.are	fighting	87	0	fight	cast	'cause serious'	Your spell hits An Ash Wraith. [-12]	-	-
+1798796489	cmd	Astarti	52	40035	dungeon.are	fighting	87	0	fight	time		It is 6 o'clock pm, Day of Freedom, 32nd the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 09:41:29 2027	-	+
+1798796489	cmd	Astarti	52	40035	dungeon.are	fighting	87	0	fight	cast	'cause serious'	Your spell grazes An Ash Wraith. [-6]	-	-
+1798796492	cmd	Astarti	52	40035	dungeon.are	fighting	87	0	fight	cast	'cause serious'	Your spell mauls An Ash Wraith. [-22]	-	-
+1798796495	cmd	Astarti	52	40035	dungeon.are	fighting	84	0	fight	cast	'cause serious'	Your spell scratches An Ash Wraith. [-3]	-	-
+1798796498	cmd	Astarti	52	40035	dungeon.are	fighting	84	0	fight	cast	'cause serious'	Your spell MUTILATES An Ash Wraith! [-38]	-	-
+1798796501	cmd	Astarti	52	40035	dungeon.are	fighting	82	0	fight	cast	'cause serious'	Your spell scratches An Ash Wraith. [-4]	-	-
+1798796504	cmd	Astarti	52	40035	dungeon.are	fighting	82	0	fight	cast	'cause serious'	Your spell hits An Ash Wraith. [-10]	-	-
+1798796507	cmd	Astarti	52	40035	dungeon.are	fighting	82	0	fight	cast	'cause serious'	Your spell injures An Ash Wraith. [-13]	-	-
+1798796510	cmd	Astarti	52	40035	dungeon.are	fighting	82	0	fight	cast	'cause serious'	Your spell devastates An Ash Wraith! [-30]	-	-
+1798796514	cmd	Astarti	52	40035	dungeon.are	fighting	80	0	fight	cast	'cause serious'	Your spell devastates An Ash Wraith! [-30]	-	-
+1798796517	cmd	Astarti	52	40035	dungeon.are	fighting	80	0	fight	cast	'cause serious'	Your spell MUTILATES An Ash Wraith! [-40]	-	-
+1798796520	cmd	Astarti	52	40035	dungeon.are	fighting	80	0	fight	time		It is 7 o'clock pm, Day of Freedom, 32nd the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 09:42:00 2027	-	+
+1798796520	cmd	Astarti	52	40035	dungeon.are	fighting	80	0	fight	cast	'cause serious'	Your spell maims An Ash Wraith! [-34]	-	-
