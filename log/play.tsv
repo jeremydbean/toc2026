@@ -45955,3 +45955,5 @@
 1798813493	cmd	Astarti	53	40230	dungeon.are	standing	77	0	-	south		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1798813494	cmd	Astarti	53	40230	dungeon.are	standing	77	0	-	cast	'vampiric touch' foe	You touch a Giant and devour his life force. // Your touch wounds a Giant. [-18]	-	-
 1798813497	cmd	Astarti	53	40230	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch mauls a Giant. [-21]	-	-
+1798813899	death	Astarti	53	40230	dungeon.are	mob 39810 a Giant	killer_lvl=49 last=27 crush hp_before=8 from=39810 age=0s big=27 crush from=39810 age=0s max_hp=1167 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=27 burst_secs=0 cause=(violence)
+1798813899	area	Astarti	53	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	7792	death
