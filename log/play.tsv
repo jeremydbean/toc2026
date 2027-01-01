@@ -36492,3 +36492,21 @@
 1798770059	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	practice		heroism              1%   // You have 19 practice sessions left.	-	-
 1798770060	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	practice	heroism max	You are now learned at heroism.	-	-
 1798770062	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798770066	spotted	Astarti	51	2435	dresden_xmas.are	1210	herb	53	a huckleberry	47660	1	scatter	arrive
+1798770067	passed	Astarti	51	2436	dresden_xmas.are	1210	herb	53	a huckleberry	47661	1	1	scatter	2435	left
+1798770074	area	Astarti	51	300	plains.are	dresden_xmas.are	plains.are	29	walkto
+1798770075	area	Astarti	51	61	connect.are	plains.are	connect.are	1	walkto
+1798770076	area	Astarti	51	7500	astral.are	connect.are	astral.are	1	walkto
+1798770080	area	Astarti	51	4207	dresden_xmas.are	astral.are	dresden_xmas.are	4	recall
+1798770080	cmd	Astarti	51	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798770085	cmd	Astarti	51	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798770086	cmd	Astarti	51	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798770088	cmd	Astarti	51	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798770089	cmd	Astarti	51	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798770091	cmd	Astarti	51	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798770092	cmd	Astarti	51	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798770093	area	Astarti	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	13	east
+1798770093	cmd	Astarti	51	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798770094	cmd	Astarti	51	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1040 (4 of the 300 a day allows earned today).  Bounti	-	+
+1798770095	cmd	Astarti	51	40000	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a pendant of Elestair. // About the same as a Lucky torc of Breas. // Found for you: a Lucky shield of the Oak.	-	+
+1798770096	cmd	Astarti	51	40000	dungeon.are	standing	100	0	-	wear	'lucky shield oak'	You do not have that item.	-	-
