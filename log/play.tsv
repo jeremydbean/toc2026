@@ -42058,3 +42058,36 @@
 1798795031	cmd	Astarti	52	40019	dungeon.are	fighting	71	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Corvath the Deathless. // Your tentacle *** DEVASTATES *** Corvath the Deathless! [-72]	-	+
 1798795034	cmd	Astarti	52	40019	dungeon.are	fighting	71	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Corvath the Deathless. // Your tentacle *** DEVASTATES *** Corvath the Deathless! [-77]	-	+
 1798795037	cmd	Astarti	52	40019	dungeon.are	fighting	71	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Skeletal Warrior. // Your tentacle scratches A Skeletal Warrior. [-1]	-	+
+1798795040	coin	Astarti	52	40019	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	3586572728
+1798795040	coin	Astarti	52	40019	dungeon.are	+100	loot	cast	corpse of A Skeletal Warrior	3586572828
+1798795040	cmd	Astarti	52	40019	dungeon.are	fighting	71	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Skeletal Warrior. // Your tentacle ^^^ DESTROYS ^^^ A Skeletal Warrior! [-81]	-	+
+1798795043	cmd	Astarti	52	40019	dungeon.are	fighting	70	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Corvath the Deathless. // Your tentacle decimates Corvath the Deathless! [-27]	-	+
+1798795046	cmd	Astarti	52	40019	dungeon.are	fighting	70	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Corvath the Deathless. // Your tentacle MUTILATES Corvath the Deathless! [-39]	-	+
+1798795049	got	Astarti	52	40019	dungeon.are	39834	a Frayed amulet	armor	52	14060904	autoloot	corpse of Corvath the Deathless
+1798795049	got	Astarti	52	40019	dungeon.are	39831	a Fine girdle	armor	52	14060904	autoloot	corpse of Corvath the Deathless
+1798795049	coin	Astarti	52	40019	dungeon.are	+28120000	loot	autoloot	corpse of Corvath the Deathless	3614692828
+1798795049	coin	Astarti	52	40019	dungeon.are	+2	loot	autoloot	corpse of Corvath the Deathless	3614692830
+1798795049	coin	Astarti	52	40019	dungeon.are	+104	loot	cast	corpse of Corvath the Deathless	3614692934
+1798795049	cmd	Astarti	52	40019	dungeon.are	fighting	70	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Corvath the Deathless. // Your tentacle MASSACRES Corvath the Deathless! [-51]	-	+
+1798795052	cmd	Astarti	52	40019	dungeon.are	standing	70	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (19/20 cleared), 190 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2253 experience, 0 quest points.	-	+
+1798795053	cmd	Astarti	52	40019	dungeon.are	standing	70	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798795053	cmd	Astarti	52	40019	dungeon.are	standing	70	0	-	unlock	west	*Click*	-	-
+1798795053	cmd	Astarti	52	40019	dungeon.are	standing	70	0	-	open	west	Ok.	-	-
+1798795053	cmd	Astarti	52	40020	dungeon.are	standing	70	0	-	west		A sealed burial vault //   A draught moves along the floor, though there is no door to let it in. // Water drips from the ceiling and pools between the flagstones.  An	-	+
+1798795055	cmd	Astarti	52	40020	dungeon.are	standing	70	0	-	unlock	chest	*Click*	-	-
+1798795055	cmd	Astarti	52	40020	dungeon.are	standing	70	0	-	open	chest	Ok.	-	-
+1798795055	got	Astarti	52	40020	dungeon.are	39828	Fine sleeves	armor	52	14060904	get	an iron-bound chest
+1798795055	coin	Astarti	52	40020	dungeon.are	+42180000	loot	get	an iron-bound chest	3656872934
+1798795055	cmd	Astarti	52	40020	dungeon.are	standing	70	0	-	get	all chest	You get Fine sleeves from an iron-bound chest. // Not an upgrade: -2% toughness over Gloomguard armguards. // You get 4218 gold coins from an iron-bound chest.	-	-
+1798795056	cmd	Astarti	52	40019	dungeon.are	standing	70	0	-	east		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.	-	+
+1798795057	cmd	Astarti	52	40018	dungeon.are	standing	70	0	-	north		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1798795059	cmd	Astarti	52	40021	dungeon.are	standing	70	0	-	north		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798795060	cmd	Astarti	52	40022	dungeon.are	standing	70	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798795062	cmd	Astarti	52	40023	dungeon.are	standing	70	0	-	west		A stair going down //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.  A narrow stair	-	+
+1798795063	cmd	Astarti	52	40023	dungeon.are	standing	70	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands scratches Kragg the Undying. [-3] // Your grasping hands hits Kragg the Undying. [-12]	-	+
+1798795066	cmd	Astarti	52	40023	dungeon.are	fighting	67	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES Kragg the Undying! [-39] // Your grasping hands hits Kragg the Undying. [-9]	-	+
+1798795069	cmd	Astarti	52	40023	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES Kragg the Undying! [-39]	-	-
+1798795071	cmd	Astarti	52	40023	dungeon.are	fighting	67	0	fight	cast	'vampiric touch'	You touch Kragg the Undying and devour his life force. // Your touch hits Kragg the Undying. [-11]	-	-
+1798795074	cmd	Astarti	52	40023	dungeon.are	fighting	66	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Kragg the Undying! [-73]	-	-
+1798795077	cmd	Astarti	52	40023	dungeon.are	fighting	66	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Kragg the Undying! [-79]	-	-
+1798795080	cmd	Astarti	52	40023	dungeon.are	fighting	66	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Kragg the Undying! [-75]	-	-
