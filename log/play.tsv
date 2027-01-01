@@ -44232,3 +44232,30 @@
 1798806000	cmd	Astarti	53	39800	dungeon.are	standing	20	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798806000	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
 1798806004	moved	-	0	0	-	1097	component	84	a vial of froghemoth saliva	86424	0	7771	ultima.are	9644	newthalo.are
+1798806006	area	Astarti	53	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798806007	area	Astarti	53	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798806009	cmd	Astarti	53	4702	dresden_xmas.are	standing	21	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 15 training sessions and 20 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798806011	cmd	Astarti	53	4702	dresden_xmas.are	standing	21	0	-	practice		dodge              100%  meditation          89%  staves              75%   // You have 20 practice sessions left.	-	-
+1798806013	cmd	Astarti	53	4702	dresden_xmas.are	standing	100	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798806015	cmd	Astarti	53	4710	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 15 training sessions and 20 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798806016	cmd	Astarti	53	4710	dresden_xmas.are	standing	100	0	-	practice		create skeleton     75%  create wraith       75%  create vampire      75%   // energy drain        78%  raise dead          75%  trap the soul       75%   // haven               75%  shield              76%  shroud              75%  	-	+
+1798806018	cmd	Astarti	53	4710	dresden_xmas.are	standing	100	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798806020	cmd	Astarti	53	4721	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 15 training sessions and 20 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798806022	cmd	Astarti	53	4721	dresden_xmas.are	standing	100	0	-	practice		armor               80%  embalm              75%  skeletal hands      98%   // vampiric touch     100%  evil eye            75%  animate parts       75%   // curse               75%  poison              75%  tentacles           91%  	-	+
+1798806023	cmd	Astarti	53	4721	dresden_xmas.are	standing	100	0	-	practice	corpse burst max	You are now learned at corpse burst.	-	-
+1798806025	cmd	Astarti	53	4721	dresden_xmas.are	standing	100	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798806027	spotted	Astarti	53	4709	dresden_xmas.are	1124	component	57	a trolls fingernail	85898	4	scatter	arrive
+1798806027	passed	Astarti	53	4707	dresden_xmas.are	1124	component	57	a trolls fingernail	85898	0	4	scatter	4709	left
+1798806032	cmd	Astarti	53	4720	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 15 training sessions and 17 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798806033	cmd	Astarti	53	4720	dresden_xmas.are	standing	100	0	-	practice		animate parts       75%  armor               80%  blindness           75%   // cancellation        75%  cause light         91%  cause serious       99%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798806035	cmd	Astarti	53	4720	dresden_xmas.are	standing	100	0	-	practice	moonbeam max	But there is no one here to teach you!	-	-
+1798806036	cmd	Astarti	53	4720	dresden_xmas.are	standing	100	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798806040	cmd	Astarti	53	4717	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 15 training sessions and 17 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798806041	cmd	Astarti	53	4717	dresden_xmas.are	standing	100	0	-	practice		animate parts       75%  armor               80%  blindness           75%   // cancellation        75%  cause light         91%  cause serious       99%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798806043	cmd	Astarti	53	4717	dresden_xmas.are	standing	100	0	-	practice	moonbeam max	But there is no one here to teach you!	-	-
+1798806045	cmd	Astarti	53	4717	dresden_xmas.are	standing	100	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798806051	area	Astarti	53	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	44	walkto
+1798806052	area	Astarti	53	2431	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798806060	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 15 training sessions and 17 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798806062	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	0	-	practice		heroism             75%   // You have 17 practice sessions left.	-	-
+1798806064	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
