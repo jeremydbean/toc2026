@@ -41386,3 +41386,36 @@
 1798792081	cmd	Astarti	52	40001	dungeon.are	fighting	46	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES a lacedon! [-39] // Your grasping hands wounds a lacedon. [-18]	-	+
 1798792084	cmd	Astarti	52	40001	dungeon.are	fighting	46	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a lacedon. [-10] // Your grasping hands mauls a lacedon. [-22]	-	+
 1798792087	cmd	Astarti	52	40001	dungeon.are	fighting	46	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MANGLES a lacedon! [-53] // Your grasping hands scratches a lacedon. [-1]	-	+
+1798792090	cmd	Astarti	52	40001	dungeon.are	fighting	44	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a lacedon. [-2] // Your grasping hands scratches a lacedon. [-3]	-	+
+1798792093	cmd	Astarti	52	40001	dungeon.are	fighting	44	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches a lacedon. [-2] // Your grasping hands grazes a lacedon. [-5]	-	+
+1798792096	cmd	Astarti	52	40001	dungeon.are	fighting	44	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a lacedon. [-12] // Your grasping hands hits a lacedon. [-11]	-	+
+1798792099	cmd	Astarti	52	40001	dungeon.are	fighting	44	0	fight	time		It is 7 o'clock pm, Day of the Bull, 29th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 08:28:19 2027	-	+
+1798792099	cmd	Astarti	52	40001	dungeon.are	fighting	44	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a lacedon. [-8] // Your grasping hands wounds a lacedon. [-20]	-	+
+1798792102	cmd	Astarti	52	40001	dungeon.are	fighting	43	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a lacedon. [-8] // Your grasping hands decimates a lacedon! [-26]	-	+
+1798792105	got	Astarti	52	40001	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of a lacedon
+1798792105	coin	Astarti	52	40001	dungeon.are	+2	loot	autoloot	corpse of a lacedon	3545140672
+1798792105	coin	Astarti	52	40001	dungeon.are	+104	loot	cast	corpse of a lacedon	3545140776
+1798792105	cmd	Astarti	52	40001	dungeon.are	fighting	43	2	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a lacedon. [-11] // Your grasping hands mauls a lacedon. [-24]	-	+
+1798792108	cmd	Astarti	52	40001	dungeon.are	standing	43	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (1/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 139 experience, 0 quest points.	-	+
+1798792108	cmd	Astarti	52	40001	dungeon.are	standing	43	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798792108	cmd	Astarti	52	40002	dungeon.are	standing	82	0	-	south		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.  Old	-	+
+1798792109	cmd	Astarti	52	40002	dungeon.are	standing	82	0	-	south		Alas, you cannot go that way.	-	-
+1798792110	cmd	Astarti	52	39800	dungeon.are	standing	82	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798792113	cmd	Astarti	52	39800	dungeon.are	standing	82	0	-	wear	upgrade	You stop using a Stout band of Branani. // You wear Wrathloop of Breas on your left finger. // You stop using Wrathloop of Breas.	-	+
+1798792113	cmd	Astarti	52	39800	dungeon.are	standing	82	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798792114	cmd	Astarti	52	39800	dungeon.are	standing	82	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798792114	area	Astarti	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	8303	walkto
+1798792120	coin	Astarti	52	4208	dresden_xmas.are	-750000	spent	heal	-	3544390776
+1798792120	cmd	Astarti	52	4208	dresden_xmas.are	standing	82	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798792124	cmd	Astarti	52	4207	dresden_xmas.are	standing	82	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798792125	cmd	Astarti	52	4202	dresden_xmas.are	standing	82	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798792127	cmd	Astarti	52	4201	dresden_xmas.are	standing	82	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798792128	cmd	Astarti	52	2427	dresden_xmas.are	standing	82	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798792129	cmd	Astarti	52	2404	dresden_xmas.are	standing	82	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798792130	cmd	Astarti	52	2401	dresden_xmas.are	standing	82	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798792132	cmd	Astarti	52	4649	dresden_xmas.are	standing	82	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798792133	area	Astarti	52	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798792133	cmd	Astarti	52	39800	dungeon.are	standing	82	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798792134	cmd	Astarti	52	40002	dungeon.are	standing	82	0	-	dungeon	return	You step back through your portal. // A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798792137	cmd	Astarti	52	40002	dungeon.are	standing	82	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798792139	cmd	Astarti	52	40002	dungeon.are	standing	82	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands maims the lost soul! [-36] // Your grasping hands scratches the lost soul. [-4]	-	+
