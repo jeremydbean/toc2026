@@ -45542,3 +45542,27 @@
 1798811612	moved	-	0	0	-	1263	component	60	a rakshasa's claw	86422	0	9602	newthalo.are	5689	tarin.are
 1798811760	cmd	Astarti	53	40191	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
 1798811762	cmd	Astarti	53	40191	dungeon.are	standing	97	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798811768	cmd	Astarti	53	40191	dungeon.are	standing	97	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798811768	cmd	Astarti	53	40190	dungeon.are	standing	97	0	-	west		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.  The way you came in is a	-	+
+1798811769	cmd	Astarti	53	40193	dungeon.are	standing	97	0	-	south		A bat-haunted gallery //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
+1798811771	cmd	Astarti	53	40197	dungeon.are	standing	97	0	-	south		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798811772	cmd	Astarti	53	40203	dungeon.are	standing	97	0	-	east		A wide grotto //   The floor is slick with mud and the droppings of bats.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798811773	cmd	Astarti	53	40205	dungeon.are	standing	97	0	-	east		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.	-	+
+1798811774	cmd	Astarti	53	40205	dungeon.are	standing	97	0	-	kill	foe	Your punch misses An iron golem. [-0] // An iron golem parries your attack. // An iron golem dodges your attack.	-	-
+1798811777	cmd	Astarti	53	40205	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798811777	cmd	Astarti	53	40205	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-74]	-	+
+1798811780	cmd	Astarti	53	40205	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-65]	-	+
+1798811783	cmd	Astarti	53	40205	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle grazes An iron golem. [-7]	-	+
+1798811786	cmd	Astarti	53	40205	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle hits An iron golem. [-10]	-	+
+1798811789	cmd	Astarti	53	40205	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle DISEMBOWELS An iron golem! [-44]	-	+
+1798811792	got	Astarti	53	40205	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	autoloot	corpse of An iron golem
+1798811792	coin	Astarti	53	40205	dungeon.are	+2	loot	autoloot	corpse of An iron golem	3826135168
+1798811792	coin	Astarti	53	40205	dungeon.are	+104	loot	cast	corpse of An iron golem	3826135272
+1798811792	cmd	Astarti	53	40205	dungeon.are	fighting	92	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-66]	-	+
+1798811795	cmd	Astarti	53	40205	dungeon.are	standing	92	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 53 (15/17 cleared), 146 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1798811796	cmd	Astarti	53	40205	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798811796	cmd	Astarti	53	40210	dungeon.are	standing	92	0	-	north		A miners' shrine //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.  A cairn of pale stone left by	-	+
+1798811797	cmd	Astarti	53	40210	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798811799	cmd	Astarti	53	40210	dungeon.are	standing	92	0	-	kill	foe	An iron golem parries your attack. // An iron golem dodges your attack. // Your punch misses An iron golem. [-0]	-	-
+1798811801	cmd	Astarti	53	40210	dungeon.are	fighting	90	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798811802	cmd	Astarti	53	40210	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes An iron golem. [-6] // Your grasping hands decimates An iron golem! [-26]	-	+
