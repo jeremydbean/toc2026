@@ -44371,3 +44371,30 @@
 1798806242	cmd	Astarti	53	40167	dungeon.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
 1798806243	cmd	Astarti	53	40168	dungeon.are	standing	90	0	-	south		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1798806244	cmd	Astarti	53	40169	dungeon.are	standing	90	0	-	east		A chamber of fallen rock //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.	-	+
+1798806245	cmd	Astarti	53	40169	dungeon.are	standing	90	0	-	kill	foe	Your punch misses a Giant. [-0] // A Giant dodges your attack. // Your punch misses a Giant. [-0]	-	-
+1798806248	cmd	Astarti	53	40169	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle *** DEVASTATES *** a Giant! [-68]	-	+
+1798806251	cmd	Astarti	53	40169	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle MANGLES a Giant! [-55]	-	+
+1798806254	cmd	Astarti	53	40169	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle MUTILATES a Giant! [-39]	-	+
+1798806256	cmd	Astarti	53	40169	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798806259	got	Astarti	53	40169	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a Giant
+1798806259	coin	Astarti	53	40169	dungeon.are	+2	loot	autoloot	corpse of a Giant	3740152446
+1798806259	coin	Astarti	53	40169	dungeon.are	+100	loot	cast	corpse of a Giant	3740152546
+1798806259	cmd	Astarti	53	40169	dungeon.are	fighting	87	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle devastates a Giant! [-32]	-	+
+1798806262	cmd	Astarti	53	40169	dungeon.are	standing	87	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (7/18 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 779 experience, 0 quest points.	-	+
+1798806262	cmd	Astarti	53	40170	dungeon.are	standing	87	0	-	east		A treacherous passage //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.  The ledge here is undercut and the	-	+
+1798806263	cmd	Astarti	53	40170	dungeon.are	standing	86	0	-	east		Alas, you cannot go that way.	-	-
+1798806264	cmd	Astarti	53	40170	dungeon.are	standing	86	0	-	kill	foe	A Giant dodges your attack. // A Giant parries your attack. // A Giant dodges your attack.	-	-
+1798806266	cmd	Astarti	53	40170	dungeon.are	fighting	86	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle devastates a Giant! [-31]	-	+
+1798806269	cmd	Astarti	53	40170	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle DISMEMBERS a Giant! [-46]	-	+
+1798806271	moved	-	0	0	-	1115	component	71	a goblin's finger	86415	0	7517	astral.are	10042	glitter.are
+1798806271	moved	-	0	0	-	1114	herb	35	a sprig of angelica	86415	0	24353	chess.are	4723	dresden_xmas.are
+1798806271	moved	-	0	0	-	1113	herb	44	a sprig of aconite	86415	0	24386	chess.are	10063	glitter.are
+1798806271	moved	-	0	0	-	1108	herb	49	a pomegranate	86515	0	3576	midennir_xmas.are	7823	valley.are
+1798806272	got	Astarti	53	40170	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a Giant
+1798806272	coin	Astarti	53	40170	dungeon.are	+2	loot	autoloot	corpse of a Giant	3740152548
+1798806272	coin	Astarti	53	40170	dungeon.are	+100	loot	cast	corpse of a Giant	3740152648
+1798806272	cmd	Astarti	53	40170	dungeon.are	fighting	84	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle *** DEVASTATES *** a Giant! [-63]	-	+
+1798806275	cmd	Astarti	53	40170	dungeon.are	standing	84	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (8/18 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 879 experience, 0 quest points.	-	+
+1798806275	cmd	Astarti	53	40171	dungeon.are	standing	84	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A treacherous passage	-	+
+1798806275	cmd	Astarti	53	40172	dungeon.are	standing	84	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A sloping shaft of loose scree	-	+
+1798806276	cmd	Astarti	53	40172	dungeon.are	standing	83	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion iron golem. // Your tentacle hits a champion iron golem. [-11]	-	+
