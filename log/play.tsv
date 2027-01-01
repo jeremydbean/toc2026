@@ -38772,3 +38772,11 @@
 1798780241	cmd	Astarti	51	40092	dungeon.are	standing	19	0	-	west		A Healing Room //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.  This is a	-	+
 1798780242	cmd	Astarti	51	40092	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
 1798780408	item	Astarti	51	40092	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798780494	cmd	Astarti	51	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798780495	cmd	Astarti	51	40092	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798780497	cmd	Astarti	51	40093	dungeon.are	standing	100	0	-	east		A grotto of giant toadstools //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1798780498	cmd	Astarti	51	40094	dungeon.are	standing	100	0	-	east		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798780500	cmd	Astarti	51	40095	dungeon.are	standing	100	0	-	east		A cavern of ripe puffballs //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798780501	cmd	Astarti	51	40096	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A forest of pale stalks //   Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798780503	cmd	Astarti	51	40097	dungeon.are	standing	100	0	-	west		A cave of glowing caps //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798780504	cmd	Astarti	51	40098	dungeon.are	standing	100	0	-	west		A cavern of ripe puffballs //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
