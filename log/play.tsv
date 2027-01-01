@@ -45264,3 +45264,38 @@
 1798810202	moved	-	0	0	-	1252	herb	37	a sprig of catnip	86420	0	733	camelot.are	4028	moria.are
 1798810335	cmd	Astarti	53	40191	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1798810336	cmd	Astarti	53	40191	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798810338	cmd	Astarti	53	40190	dungeon.are	standing	98	0	-	west		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.  The way you came in is a	-	+
+1798810339	cmd	Astarti	53	40192	dungeon.are	standing	98	0	-	north		A wide grotto //   Veins of pale quartz catch what little light there is.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798810341	cmd	Astarti	53	40196	dungeon.are	standing	98	0	-	north		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.	-	+
+1798810342	cmd	Astarti	53	40200	dungeon.are	standing	98	0	-	east		A wide grotto //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1798810343	cmd	Astarti	53	40200	dungeon.are	standing	98	0	-	kill	foe	An iron golem parries your attack. // Your punch misses An iron golem. [-0] // An iron golem dodges your attack.	-	-
+1798810346	cmd	Astarti	53	40200	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-67]	-	+
+1798810349	cmd	Astarti	53	40200	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle hits An iron golem. [-10]	-	+
+1798810351	cmd	Astarti	53	40200	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798810354	cmd	Astarti	53	40200	dungeon.are	fighting	94	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798810354	cmd	Astarti	53	40200	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle devastates An iron golem! [-29]	-	+
+1798810358	cmd	Astarti	53	40200	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle MUTILATES An iron golem! [-39]	-	+
+1798810361	cmd	Astarti	53	40200	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle decimates An iron golem! [-27]	-	+
+1798810364	coin	Astarti	53	40200	dungeon.are	+2	loot	autoloot	corpse of An iron golem	3783144436
+1798810364	coin	Astarti	53	40200	dungeon.are	+106	loot	cast	corpse of An iron golem	3783144542
+1798810364	cmd	Astarti	53	40200	dungeon.are	fighting	92	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle DISEMBOWELS An iron golem! [-44]	-	+
+1798810367	cmd	Astarti	53	40200	dungeon.are	standing	92	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 53 (8/17 cleared), 170 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798810367	cmd	Astarti	53	40200	dungeon.are	standing	92	0	-	unlock	south	*Click*	-	-
+1798810367	cmd	Astarti	53	40200	dungeon.are	standing	92	0	-	open	south	Ok.	-	-
+1798810367	cmd	Astarti	53	40207	dungeon.are	standing	92	0	-	south		A sealed hoard-hole //   Veins of pale quartz catch what little light there is.  A cold wind // breathes out of a crack too narrow to follow.  A chest sits on a ledge,	-	+
+1798810368	cmd	Astarti	53	40207	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798810369	cmd	Astarti	53	40207	dungeon.are	standing	92	0	-	unlock	chest	*Click*	-	-
+1798810369	cmd	Astarti	53	40207	dungeon.are	standing	92	0	-	open	chest	Ok.	-	-
+1798810369	got	Astarti	53	40207	dungeon.are	39954	a flawless gloomstone	treasure	24	1224960	get	an iron-bound chest
+1798810369	got	Astarti	53	40207	dungeon.are	39833	a Battleworn band	armor	53	14331306	get	an iron-bound chest
+1798810369	coin	Astarti	53	40207	dungeon.are	+42990000	loot	get	an iron-bound chest	3826134542
+1798810369	cmd	Astarti	53	40207	dungeon.are	standing	92	0	-	get	all chest	You get a flawless gloomstone from an iron-bound chest. // You get a Battleworn band from an iron-bound chest. // About the same as Wrathloop of Breas.	-	+
+1798810370	cmd	Astarti	53	40200	dungeon.are	standing	92	0	-	north		A wide grotto //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1798810372	cmd	Astarti	53	40196	dungeon.are	standing	92	0	-	west		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.	-	+
+1798810373	cmd	Astarti	53	40201	dungeon.are	standing	92	0	-	west		A low winding tunnel //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1798810374	cmd	Astarti	53	40201	dungeon.are	standing	92	0	-	kill	foe	A Giant parries your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	-
+1798810377	cmd	Astarti	53	40201	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a Giant! [-119]	-	-
+1798810380	cmd	Astarti	53	40201	dungeon.are	fighting	92	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798810380	cmd	Astarti	53	40201	dungeon.are	fighting	92	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798810380	cmd	Astarti	53	40201	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere === OBLITERATES === a Giant! [-125]	-	-
+1798810383	cmd	Astarti	53	40201	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a Giant! [-102]	-	-
