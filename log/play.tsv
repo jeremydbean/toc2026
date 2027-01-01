@@ -48547,3 +48547,13 @@
 1798846383	cmd	Astarti	53	40098	dungeon.are	standing	33	0	-	north		A forest of pale stalks //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1798846385	cmd	Astarti	53	40094	dungeon.are	standing	33	0	-	north		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1798846386	cmd	Astarti	53	40094	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
+1798846657	cmd	Astarti	53	40094	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798846658	cmd	Astarti	53	40094	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798846663	cmd	Astarti	53	40094	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798846663	cmd	Astarti	53	40090	dungeon.are	standing	100	0	-	north		The foot of the root stair //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.  The	-	+
+1798846665	cmd	Astarti	53	40092	dungeon.are	standing	100	0	-	west		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798846672	cmd	Astarti	53	40092	dungeon.are	fighting	87	0	fight	kill	foe	You do the best you can!	-	-
+1798846672	cmd	Astarti	53	40092	dungeon.are	fighting	87	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-104]	-	-
+1798846675	cmd	Astarti	53	40092	dungeon.are	fighting	84	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-93]	-	-
+1798846676	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=6 secs=900
+1798846678	cmd	Astarti	53	40092	dungeon.are	fighting	80	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-168]	-	-
