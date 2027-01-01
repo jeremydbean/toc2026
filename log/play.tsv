@@ -36476,3 +36476,19 @@
 1798770016	cmd	Astarti	51	4721	dresden_xmas.are	standing	100	0	-	practice		armor               77%  embalm              75%  skeletal hands      86%   // vampiric touch     100%  evil eye            75%  animate parts       75%   // curse               75%  poison              75%  tentacles           78%  	-	+
 1798770018	cmd	Astarti	51	4721	dresden_xmas.are	standing	100	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798770025	cmd	Astarti	51	4720	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 21 training sessions and 19 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798770026	cmd	Astarti	51	4720	dresden_xmas.are	standing	100	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         90%  cause serious       98%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798770028	cmd	Astarti	51	4720	dresden_xmas.are	standing	100	0	-	practice	moonbeam max	But there is no one here to teach you!	-	-
+1798770029	cmd	Astarti	51	4720	dresden_xmas.are	standing	100	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798770033	cmd	Astarti	51	4717	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 21 training sessions and 19 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798770034	cmd	Astarti	51	4717	dresden_xmas.are	standing	100	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         90%  cause serious       98%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798770036	cmd	Astarti	51	4717	dresden_xmas.are	standing	100	0	-	practice	moonbeam max	But there is no one here to teach you!	-	-
+1798770038	cmd	Astarti	51	4717	dresden_xmas.are	standing	100	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798770044	area	Astarti	51	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	45	walkto
+1798770045	area	Astarti	51	2431	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798770054	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // soul exchange      3     army of the dead   3     heroism            2     	-	+
+1798770055	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	gain	heroism	Freddy Krugar trains you in the art of heroism.	-	-
+1798770056	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	gain	soul exchange	Freddy Krugar trains you in the art of soul exchange.	-	-
+1798770057	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	gain	army of the dead	Freddy Krugar trains you in the art of army of the dead.	-	-
+1798770059	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	practice		heroism              1%   // You have 19 practice sessions left.	-	-
+1798770060	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	0	-	practice	heroism max	You are now learned at heroism.	-	-
+1798770062	cmd	Astarti	51	4652	dresden_xmas.are	standing	100	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
