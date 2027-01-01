@@ -36643,3 +36643,25 @@
 1798770322	cmd	Astarti	51	40002	dungeon.are	standing	42	0	-	west		A Healing Room //   Every step raises a puff of drifting spores that glitter in the dark.  The // air is warm and wet, thick with a sweet, rotten smell.  This is a healing	-	+
 1798770324	cmd	Astarti	51	40002	dungeon.are	standing	42	0	-	fill	skin spring	Your container is full.	-	-
 1798770325	cmd	Astarti	51	40002	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
+1798770845	cmd	Astarti	51	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798770847	cmd	Astarti	51	40002	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798770849	cmd	Astarti	51	40003	dungeon.are	standing	100	0	-	east		A forest of pale stalks //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798770851	cmd	Astarti	51	40010	dungeon.are	standing	100	0	-	south		A cavern of ripe puffballs //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798770852	cmd	Astarti	51	40010	dungeon.are	standing	98	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes The nasty, old troll and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ The nasty, old troll! [-119]	-	-
+1798770855	cmd	Astarti	51	40010	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798770858	cmd	Astarti	51	40010	dungeon.are	fighting	95	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798770858	cmd	Astarti	51	40010	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
+1798770862	cmd	Astarti	51	40010	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798770862	cmd	Astarti	51	40010	dungeon.are	fighting	93	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798770862	cmd	Astarti	51	40010	dungeon.are	fighting	93	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798770863	cmd	Astarti	51	40010	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind grazes The nasty, old troll. [-6]	-	-
+1798770866	cmd	Astarti	51	40010	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch The nasty, old troll and devour his life force. // Your touch decimates The nasty, old troll! [-26]	-	-
+1798770869	cmd	Astarti	51	40010	dungeon.are	fighting	94	0	fight	cast	'cause serious'	Your spell mauls The nasty, old troll. [-24]	-	-
+1798770872	cmd	Astarti	51	40010	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch hits The nasty, old troll. [-10]	-	-
+1798770875	cmd	Astarti	51	40010	dungeon.are	fighting	91	0	fight	cast	'energy drain'	Your alignment has lowered by 50. // Wow....what a rush! // Your energy drain wounds The nasty, old troll. [-17]	-	-
+1798770879	cmd	Astarti	51	40010	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch The nasty, old troll and devour his life force. // Your touch mauls The nasty, old troll. [-21]	-	-
+1798770882	cmd	Astarti	51	40010	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'	You touch The nasty, old troll and devour his life force. // Your touch MUTILATES The nasty, old troll! [-39]	-	-
+1798770885	cmd	Astarti	51	40010	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'		-	-
+1798770888	cmd	Astarti	51	40010	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell decimates The nasty, old troll! [-25]	-	-
+1798770891	cmd	Astarti	51	40010	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell maims The nasty, old troll! [-34]	-	-
+1798770894	cmd	Astarti	51	40010	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell decimates The nasty, old troll! [-27]	-	-
