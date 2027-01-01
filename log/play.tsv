@@ -38461,3 +38461,30 @@
 1798778867	cmd	Astarti	51	40092	dungeon.are	standing	17	0	-	west		A Healing Room //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.  This is a	-	+
 1798778869	cmd	Astarti	51	40092	dungeon.are	standing	17	0	-	fill	skin spring	Your container is full.	-	-
 1798778870	cmd	Astarti	51	40092	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798778975	cmd	Astarti	51	40092	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1798778976	skill	Astarti	51	40092	dungeon.are	armor	78	80	mistake	cast
+1798778976	cmd	Astarti	51	40092	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration. // You learn from your mistakes, and your armor skill improves.	-	-
+1798778980	cmd	Astarti	51	40092	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798778981	cmd	Astarti	51	40093	dungeon.are	standing	100	0	-	east		A grotto of giant toadstools //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1798778982	cmd	Astarti	51	40094	dungeon.are	standing	100	0	-	east		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798778983	cmd	Astarti	51	40095	dungeon.are	standing	100	0	-	east		A cavern of ripe puffballs //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798778984	got	Astarti	51	40095	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798778984	cmd	Astarti	51	40095	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1798778985	cmd	Astarti	51	40096	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A forest of pale stalks //   Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798778987	cmd	Astarti	51	40097	dungeon.are	standing	100	0	-	west		A cave of glowing caps //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798778988	cmd	Astarti	51	40098	dungeon.are	standing	100	0	-	west		A cavern of ripe puffballs //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1798778989	cmd	Astarti	51	40099	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A forest of pale stalks	-	+
+1798778990	cmd	Astarti	51	40110	dungeon.are	standing	98	0	-	west		A narrow root-choked crawl //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798778992	cmd	Astarti	51	40111	dungeon.are	standing	98	0	-	south		A forest of pale stalks //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1798778993	cmd	Astarti	51	40112	dungeon.are	standing	98	0	-	west		A sunken mushroom grove //   The air is warm and wet, thick with a sweet, rotten smell.  Shelf fungus // juts from the rock in tiers like the steps of a stair.	-	+
+1798778994	cmd	Astarti	51	40113	dungeon.are	standing	98	0	-	south		A sunken mushroom grove //   Every step raises a puff of drifting spores that glitter in the dark.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798778995	cmd	Astarti	51	40114	dungeon.are	standing	98	0	-	south		A slime-slick passage //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798778997	cmd	Astarti	51	40115	dungeon.are	standing	98	0	-	south		A tunnel furred with mould //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798778998	cmd	Astarti	51	40116	dungeon.are	standing	98	0	-	east		A cavern of giant caps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798778999	cmd	Astarti	51	40117	dungeon.are	standing	98	0	-	east		The heart of the bloom //   Something has been dragged through here, leaving a trail of crushed caps. // Old mining timbers have rotted to sponge, bearded with grey mould.  A	-	+
+1798779000	cmd	Astarti	51	40117	dungeon.are	fighting	98	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798779001	cmd	Astarti	51	40117	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798779001	cmd	Astarti	51	40117	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798779001	cmd	Astarti	51	40117	dungeon.are	fighting	98	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798779001	cmd	Astarti	51	40117	dungeon.are	fighting	98	0	fight	cast	'cause serious'	Your spell injures Old Puffcap Grandfather of the Bloom. [-15]	-	-
+1798779005	cmd	Astarti	51	40117	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell decimates Old Puffcap Grandfather of the Bloom! [-26]	-	-
