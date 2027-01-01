@@ -35613,3 +35613,21 @@
 1798765800	cmd	Astarti	50	40252	dungeon.are	standing	20	0	-	sleep		You go to sleep.	-	-
 1798766127	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798766128	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798766134	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798766135	cmd	Astarti	50	40253	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798766136	cmd	Astarti	50	40254	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798766137	cmd	Astarti	50	40255	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798766139	cmd	Astarti	50	40256	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798766140	cmd	Astarti	50	40257	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1798766141	cmd	Astarti	50	40272	dungeon.are	standing	100	0	-	north		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.	-	+
+1798766143	cmd	Astarti	50	40272	dungeon.are	standing	100	0	-	kill	foe	Your stab misses the lost soul. [-0] // The lost soul parries your attack. // Your stab misses the lost soul. [-0]	-	-
+1798766146	cmd	Astarti	50	40272	dungeon.are	fighting	100	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798766146	cmd	Astarti	50	40272	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-145]	-	-
+1798766149	cmd	Astarti	50	40272	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the lost soul! [-109]	-	-
+1798766153	cmd	Astarti	50	40272	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-125]	-	-
+1798766156	skill	Astarti	50	40272	dungeon.are	shock sphere	79	80	mistake	cast
+1798766156	cmd	Astarti	50	40272	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	You lost your concentration. // You learn from your mistakes, and your shock sphere skill improves.	-	-
+1798766159	cmd	Astarti	50	40272	dungeon.are	fighting	95	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798766160	cmd	Astarti	50	40272	dungeon.are	fighting	95	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798766160	cmd	Astarti	50	40272	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-182]	-	-
+1798766163	cmd	Astarti	50	40272	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
