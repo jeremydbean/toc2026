@@ -36878,3 +36878,12 @@
 1798771801	cmd	Astarti	51	40022	dungeon.are	standing	69	0	-	north		A narrow root-choked crawl //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1798771802	cmd	Astarti	51	40022	dungeon.are	standing	69	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner dodges your attack.	-	-
 1798771805	cmd	Astarti	51	40022	dungeon.are	fighting	67	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle MUTILATES A Dwarven Miner! [-40]	-	+
+1798771808	cmd	Astarti	51	40022	dungeon.are	fighting	67	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798771810	cmd	Astarti	51	40022	dungeon.are	fighting	64	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEVASTATES *** A Dwarven Miner! [-66]	-	+
+1798771813	cmd	Astarti	51	40022	dungeon.are	fighting	62	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle decimates A Dwarven Miner! [-27]	-	+
+1798771816	coin	Astarti	51	40022	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397579632
+1798771816	coin	Astarti	51	40022	dungeon.are	+96	loot	cast	corpse of A Dwarven Miner	3397579728
+1798771816	cmd	Astarti	51	40022	dungeon.are	fighting	63	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle mauls A Dwarven Miner. [-22]	-	+
+1798771819	cmd	Astarti	51	40022	dungeon.are	standing	63	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (16/18 cleared), 212 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1959 experience, 0 quest points.	-	+
+1798771820	cmd	Astarti	51	40021	dungeon.are	standing	63	0	-	south		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798771820	cmd	Astarti	51	40009	dungeon.are	standing	63	0	-	south		A forest of pale stalks //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
