@@ -35234,3 +35234,8 @@
 1798764046	cmd	Astarti	50	40264	dungeon.are	standing	60	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1798764048	cmd	Astarti	50	40265	dungeon.are	standing	60	0	-	east		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
 1798764049	cmd	Astarti	50	40265	dungeon.are	standing	60	0	-	kill	foe	The Death knight parries your attack. // Your stab misses the Death knight. [-0] // Your stab misses the Death knight. [-0]	-	-
+1798764052	cmd	Astarti	50	40265	dungeon.are	fighting	57	0	fight	cast	'vampiric touch'	You touch the Death knight and devour his life force. // Your touch DISEMBOWELS the Death knight! [-42]	-	-
+1798764054	cmd	Astarti	50	40265	dungeon.are	fighting	59	0	fight	cast	'vampiric touch'	You touch the Death knight and devour his life force. // Your touch MANGLES the Death knight! [-53]	-	-
+1798764057	cmd	Astarti	50	40265	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The Death knight turns blue and shivers. // Your chilling touch injures the Death knight. [-14]	-	-
+1798764060	cmd	Astarti	50	40265	dungeon.are	fighting	59	0	fight	cast	'vampiric touch'		-	-
+1798764063	cmd	Astarti	50	40265	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Your chilling touch wounds the Death knight. [-18]	-	-
