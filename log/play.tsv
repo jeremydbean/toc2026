@@ -35500,3 +35500,18 @@
 1798764775	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=9 secs=900
 1798765531	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798765532	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798765537	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798765538	cmd	Astarti	50	40253	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798765539	cmd	Astarti	50	40254	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798765540	cmd	Astarti	50	40255	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798765541	cmd	Astarti	50	40256	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798765543	cmd	Astarti	50	40261	dungeon.are	standing	100	0	-	north		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1798765544	cmd	Astarti	50	40261	dungeon.are	standing	100	0	-	kill	foe	A lacedon dodges your attack. // A lacedon dodges your attack. // A lacedon parries your attack.	-	-
+1798765547	cmd	Astarti	50	40261	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere === OBLITERATES === a lacedon! [-150]	-	-
+1798765549	cmd	Astarti	50	40261	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798765550	cmd	Astarti	50	40261	dungeon.are	fighting	98	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798765550	cmd	Astarti	50	40261	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-191]	-	-
+1798765553	cmd	Astarti	50	40261	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798765557	cmd	Astarti	50	40261	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere === OBLITERATES === a lacedon! [-146]	-	-
+1798765560	cmd	Astarti	50	40261	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798765563	cmd	Astarti	50	40261	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-156]	-	-
