@@ -39882,3 +39882,22 @@
 1798784007	cmd	Astarti	52	40192	dungeon.are	standing	0	0	-	fill	skin spring	Your container is full.	-	-
 1798784008	cmd	Astarti	52	40192	dungeon.are	standing	0	0	-	sleep		You go to sleep.	-	-
 1798784490	cmd	Astarti	52	40192	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798784491	cmd	Astarti	52	40192	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798784493	cmd	Astarti	52	40193	dungeon.are	standing	98	0	-	north		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1798784494	cmd	Astarti	52	40194	dungeon.are	standing	98	0	-	east		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1798784496	cmd	Astarti	52	40194	dungeon.are	standing	98	0	-	kill	foe	An Ember Drake parries your attack. // Your punch misses An Ember Drake. [-0] // An Ember Drake parries your attack.	-	-
+1798784498	cmd	Astarti	52	40194	dungeon.are	fighting	98	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798784499	cmd	Astarti	52	40194	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-192]	-	-
+1798784502	cmd	Astarti	52	40194	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< An Ember Drake! [-206]	-	-
+1798784505	cmd	Astarti	52	40194	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-182]	-	-
+1798784508	coin	Astarti	52	40194	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	3487767019
+1798784508	coin	Astarti	52	40194	dungeon.are	+96	loot	cast	corpse of An Ember Drake	3487767115
+1798784508	cmd	Astarti	52	40194	dungeon.are	fighting	96	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-191]	-	+
+1798784511	cmd	Astarti	52	40194	dungeon.are	standing	96	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 52 (8/16 cleared), 207 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3430 experience, 16 quest points.	-	+
+1798784511	cmd	Astarti	52	40195	dungeon.are	standing	96	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798784511	cmd	Astarti	52	40196	dungeon.are	standing	96	0	-	east		A cooling lava tube //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1798784512	cmd	Astarti	52	40196	dungeon.are	standing	96	0	-	kill	foe	Your punch misses An Ember Drake. [-0] // Your punch misses An Ember Drake. [-0] // An Ember Drake dodges your attack.	-	-
+1798784515	cmd	Astarti	52	40196	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-192]	-	-
+1798784518	cmd	Astarti	52	40196	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-167]	-	-
+1798784521	cmd	Astarti	52	40196	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ember Drake! [-152]	-	-
+1798784523	cmd	Astarti	52	40196	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ember Drake and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ An Ember Drake! [-113]	-	-
