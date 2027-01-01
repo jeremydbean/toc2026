@@ -39313,3 +39313,19 @@
 1798782520	cmd	Astarti	52	40160	dungeon.are	standing	78	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798782521	cmd	Astarti	52	40160	dungeon.are	standing	78	0	-	look		The foot of the cinder stair //   A channel of molten rock glows sullen red along one wall.  The stone // underfoot is warm, and in places hot to the touch.  The stair you came	-	+
 1798782522	cmd	Astarti	52	40160	dungeon.are	standing	78	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
+1798782524	cmd	Astarti	52	40161	dungeon.are	standing	78	0	-	west		A smoking corridor //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  Vents in the	-	+
+1798782525	cmd	Astarti	52	40161	dungeon.are	standing	76	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle ^^^ DESTROYS ^^^ a hellhound! [-88]	-	+
+1798782528	cmd	Astarti	52	40161	dungeon.are	fighting	76	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hellhound. // Your tentacle injures a hellhound. [-16]	-	+
+1798782531	cmd	Astarti	52	40161	dungeon.are	fighting	76	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a hellhound and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a hellhound! [-164]	-	-
+1798782534	cmd	Astarti	52	40161	dungeon.are	fighting	75	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798782534	got	Astarti	52	40161	dungeon.are	39823	a Sturdy hauberk	armor	52	14060904	autoloot	corpse of a hellhound
+1798782534	coin	Astarti	52	40161	dungeon.are	+2	loot	autoloot	corpse of a hellhound	3481626581
+1798782534	coin	Astarti	52	40161	dungeon.are	+96	loot	cast	corpse of a hellhound	3481626677
+1798782534	cmd	Astarti	52	40161	dungeon.are	fighting	75	2	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES a hellhound! [-40] // A hellhound is DEAD!!	-	+
+1798782537	cmd	Astarti	52	40161	dungeon.are	standing	75	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 52 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798782537	cmd	Astarti	52	40162	dungeon.are	standing	75	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A ledge above glowing rock	-	+
+1798782537	cmd	Astarti	52	40162	dungeon.are	standing	74	0	-	west		Alas, you cannot go that way.	-	-
+1798782538	cmd	Astarti	52	40162	dungeon.are	standing	74	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An Ash Wraith. // Your tentacle *** DEVASTATES *** An Ash Wraith! [-63]	-	+
+1798782541	cmd	Astarti	52	40162	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
+1798782544	cmd	Astarti	52	40162	dungeon.are	fighting	73	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798782544	cmd	Astarti	52	40162	dungeon.are	fighting	73	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes An Ash Wraith and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> An Ash Wraith! [-191]	-	-
