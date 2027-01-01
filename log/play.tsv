@@ -37846,3 +37846,13 @@
 1798776362	cmd	Astarti	51	40106	dungeon.are	standing	66	0	-	dungeon		Gardens of Rot, floor 4 of 4 at level 51 (14/25 cleared), 136 min left. // Below waits Old Puffcap Grandfather of the Bloom: Fire Enchanted. // This run: +0.6 levels (cap 0), 8313 experience, 65 quest points.	-	+
 1798776362	cmd	Astarti	51	40107	dungeon.are	standing	66	0	-	south		A chamber of puffball heaps //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
 1798776363	cmd	Astarti	51	40107	dungeon.are	standing	66	0	-	kill	foe	The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack.	-	-
+1798776366	cmd	Astarti	51	40107	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798776369	cmd	Astarti	51	40107	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle devastates The nasty, old troll! [-31]	-	+
+1798776372	cmd	Astarti	51	40107	dungeon.are	fighting	64	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle devastates The nasty, old troll! [-31]	-	+
+1798776374	skill	Astarti	51	40107	dungeon.are	tentacles	80	82	mistake	cast
+1798776374	cmd	Astarti	51	40107	dungeon.are	fighting	64	0	fight	cast	'tentacles'	You lost your concentration. // You learn from your mistakes, and your tentacles skill improves.	-	-
+1798776377	cmd	Astarti	51	40107	dungeon.are	fighting	63	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle *** DEVASTATES *** The nasty, old troll! [-66]	-	+
+1798776380	got	Astarti	51	40107	dungeon.are	39826	Cracked sabatons	armor	51	13790502	autoloot	corpse of The nasty, old troll
+1798776380	coin	Astarti	51	40107	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	3425163662
+1798776380	coin	Astarti	51	40107	dungeon.are	+100	loot	cast	corpse of The nasty, old troll	3425163762
+1798776380	cmd	Astarti	51	40107	dungeon.are	fighting	61	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle grazes The nasty, old troll. [-8]	-	+
