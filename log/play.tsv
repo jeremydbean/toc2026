@@ -37607,3 +37607,21 @@
 1798775942	cmd	Astarti	51	40066	dungeon.are	standing	56	0	-	east		A cave of glowing caps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The floor is soft and gives underfoot, like walking on a wet	-	+
 1798775942	cmd	Astarti	51	40066	dungeon.are	standing	56	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle grazes The nasty, old troll. [-7]	-	+
 1798775945	cmd	Astarti	51	40066	dungeon.are	fighting	54	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle grazes The nasty, old troll. [-8]	-	+
+1798775947	cmd	Astarti	51	40066	dungeon.are	fighting	54	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798775950	cmd	Astarti	51	40066	dungeon.are	fighting	54	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle DISMEMBERS The nasty, old troll! [-45]	-	+
+1798775953	got	Astarti	51	40066	dungeon.are	39824	a Fine coif	armor	51	13790502	autoloot	corpse of The nasty, old troll
+1798775953	coin	Astarti	51	40066	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	3425161652
+1798775953	coin	Astarti	51	40066	dungeon.are	+100	loot	cast	corpse of The nasty, old troll	3425161752
+1798775953	got	Astarti	51	40066	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of The nasty, old troll
+1798775953	coin	Astarti	51	40066	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	3425161754
+1798775953	coin	Astarti	51	40066	dungeon.are	+94	loot	cast	corpse of The nasty, old troll	3425161848
+1798775953	skill	Astarti	51	40066	dungeon.are	tentacles	79	80	success	cast
+1798775953	cmd	Astarti	51	40066	dungeon.are	fighting	54	3	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle *** DEMOLISHES *** The nasty, old troll! [-58]	-	+
+1798775956	cmd	Astarti	51	40066	dungeon.are	standing	54	0	-	dungeon		Gardens of Rot, floor 3 of 4 at level 51 (6/25 cleared), 143 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798775956	cmd	Astarti	51	40066	dungeon.are	standing	54	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798775956	cmd	Astarti	51	40066	dungeon.are	standing	92	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798775957	cmd	Astarti	51	40067	dungeon.are	standing	100	0	-	east		A damp, spore-filled cavern //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798775958	cmd	Astarti	51	40067	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle scratches The nasty, old troll. [-1]	-	+
+1798775961	cmd	Astarti	51	40067	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798775964	cmd	Astarti	51	40067	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle MASSACRES The nasty, old troll! [-51]	-	+
+1798775967	cmd	Astarti	51	40067	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle ^^^ DESTROYS ^^^ The nasty, old troll! [-85]	-	+
