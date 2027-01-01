@@ -42517,3 +42517,25 @@
 1798797150	cmd	Astarti	52	40033	dungeon.are	standing	8	0	-	sleep		You go to sleep.	-	-
 1798797175	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=6 secs=900
 1798797662	cmd	Astarti	52	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798797663	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798797668	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798797673	cmd	Astarti	52	40033	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798797673	cmd	Astarti	52	40032	dungeon.are	standing	100	0	-	north		A narrow burial passage //   Water drips from the ceiling and pools between the flagstones.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798797674	cmd	Astarti	52	40045	dungeon.are	standing	100	0	-	west		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798797675	cmd	Astarti	52	40044	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1798797677	cmd	Astarti	52	40044	dungeon.are	standing	100	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes A Death Knight and they jiggle and shake. // Your shock sphere === OBLITERATES === A Death Knight! [-134]	-	-
+1798797679	cmd	Astarti	52	40044	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind injures A Death Knight. [-13]	-	-
+1798797682	cmd	Astarti	52	40044	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind hits A Death Knight. [-10]	-	-
+1798797685	cmd	Astarti	52	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind decimates A Death Knight! [-28]	-	-
+1798797688	cmd	Astarti	52	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-71]	-	-
+1798797690	cmd	Astarti	52	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind injures A Death Knight. [-13]	-	-
+1798797693	cmd	Astarti	52	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind hits A Death Knight. [-11]	-	-
+1798797696	cmd	Astarti	52	40044	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind devastates A Death Knight! [-32]	-	-
+1798797699	cmd	Astarti	52	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS A Death Knight! [-42]	-	-
+1798797702	cmd	Astarti	52	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind wounds A Death Knight. [-19]	-	-
+1798797705	cmd	Astarti	52	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-72]	-	-
+1798797708	cmd	Astarti	52	40044	dungeon.are	fighting	95	0	fight	time		It is 12 o'clock pm, Day of the Great Gods, 33rd the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 10:01:48 2027	-	+
+1798797709	cmd	Astarti	52	40044	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind wounds A Death Knight. [-18]	-	-
+1798797711	cmd	Astarti	52	40044	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-65]	-	-
+1798797714	cmd	Astarti	52	40044	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-80]	-	-
+1798797718	cmd	Astarti	52	40044	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES A Death Knight! [-37]	-	-
