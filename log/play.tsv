@@ -47871,3 +47871,35 @@
 1798843076	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
 1798843316	cmd	Astarti	53	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798843318	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798843323	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798843323	cmd	Astarti	53	40063	dungeon.are	standing	100	0	-	south		A hall of shelf fungus //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798843324	cmd	Astarti	53	40064	dungeon.are	standing	100	0	-	south		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1798843326	cmd	Astarti	53	40065	dungeon.are	standing	100	0	-	west		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798843327	cmd	Astarti	53	40068	dungeon.are	standing	100	0	-	south		A grotto of giant toadstools //   Pale threads of fungus web the walls and creak softly when touched. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798843329	cmd	Astarti	53	40069	dungeon.are	standing	100	0	-	east		A bend of rotting timbers //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798843330	cmd	Astarti	53	40070	dungeon.are	standing	100	0	-	east		A chamber of puffball heaps //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1798843331	cmd	Astarti	53	40071	dungeon.are	standing	100	0	-	east		A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798843333	cmd	Astarti	53	40072	dungeon.are	standing	100	0	-	east		A tunnel furred with mould //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1798843334	cmd	Astarti	53	40072	dungeon.are	standing	100	0	-	kill	foe	Your punch misses a giant spider. [-0] // Your punch misses a giant spider. [-0] // A giant spider parries your attack.	-	-
+1798843337	cmd	Astarti	53	40072	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant spider. // Your tentacle *** DEVASTATES *** a giant spider! [-71]	-	+
+1798843340	cmd	Astarti	53	40072	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a giant spider and they jiggle and shake. // Your shock sphere === OBLITERATES === a giant spider! [-147]	-	-
+1798843343	cmd	Astarti	53	40072	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a giant spider and they jiggle and shake. // Your shock sphere === OBLITERATES === a giant spider! [-121]	-	-
+1798843346	cmd	Astarti	53	40072	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant spider. // Your tentacle MUTILATES a giant spider! [-38]	-	+
+1798843349	coin	Astarti	53	40072	dungeon.are	+2	loot	autoloot	corpse of a giant spider	3955089530
+1798843349	coin	Astarti	53	40072	dungeon.are	+98	loot	cast	corpse of a giant spider	3955089628
+1798843349	cmd	Astarti	53	40072	dungeon.are	fighting	90	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a giant spider and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a giant spider! [-169]	-	+
+1798843352	cmd	Astarti	53	40072	dungeon.are	standing	90	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (14/23 cleared), 82 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5204 experience, 38 quest points.	-	+
+1798843352	got	Astarti	53	40072	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798843352	cmd	Astarti	53	40072	dungeon.are	standing	90	0	-	get	key	You get a tarnished vault key.	-	-
+1798843352	cmd	Astarti	53	40072	dungeon.are	standing	90	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798843357	cmd	Astarti	53	40072	dungeon.are	standing	90	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798843357	cmd	Astarti	53	40073	dungeon.are	standing	90	0	-	east		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798843358	cmd	Astarti	53	40073	dungeon.are	standing	90	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack. // Your punch misses A Dwarven Miner. [-0]	-	-
+1798843361	cmd	Astarti	53	40073	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind maims A Dwarven Miner! [-34]	-	-
+1798843364	cmd	Astarti	53	40073	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind scratches A Dwarven Miner. [-2]	-	-
+1798843367	cmd	Astarti	53	40073	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind ^^^ DESTROYS ^^^ A Dwarven Miner! [-83]	-	-
+1798843370	cmd	Astarti	53	40073	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS A Dwarven Miner! [-44]	-	-
+1798843373	cmd	Astarti	53	40073	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Dwarven Miner! [-64]	-	-
+1798843376	cmd	Astarti	53	40073	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** A Dwarven Miner! [-59]	-	-
+1798843379	cmd	Astarti	53	40073	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind maims A Dwarven Miner! [-36]	-	-
+1798843382	cmd	Astarti	53	40073	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS A Dwarven Miner! [-48]	-	-
