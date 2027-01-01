@@ -35301,3 +35301,21 @@
 1798764195	cmd	Astarti	50	40259	dungeon.are	standing	69	0	-	east		A trapped corridor //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.  Old pressure	-	+
 1798764197	cmd	Astarti	50	40254	dungeon.are	standing	68	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A choked tomb corridor	-	+
 1798764198	cmd	Astarti	50	40255	dungeon.are	standing	68	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798764199	cmd	Astarti	50	40269	dungeon.are	standing	68	0	-	north		A cramped burial cell //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1798764200	cmd	Astarti	50	40269	dungeon.are	standing	68	0	-	kill	foe	Your stab misses A Skeletal Warrior. [-0] // A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack.	-	-
+1798764203	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798764203	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798764204	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch A Skeletal Warrior and devour his life force. // Your touch decimates A Skeletal Warrior! [-28]	-	-
+1798764207	cmd	Astarti	50	40269	dungeon.are	fighting	69	0	fight	cast	'vampiric touch'	You touch A Skeletal Warrior and devour his life force. // Your touch mauls A Skeletal Warrior. [-23]	-	-
+1798764210	cmd	Astarti	50	40269	dungeon.are	fighting	70	0	fight	cast	'vampiric touch'	You touch A Skeletal Warrior and devour his life force. // Your touch mauls A Skeletal Warrior. [-24]	-	-
+1798764213	cmd	Astarti	50	40269	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'		-	-
+1798764216	cmd	Astarti	50	40269	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You touch A Skeletal Warrior and devour his life force. // Your touch mauls A Skeletal Warrior. [-24]	-	-
+1798764219	cmd	Astarti	50	40269	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'		-	-
+1798764222	cmd	Astarti	50	40269	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch A Skeletal Warrior and devour his life force. // Your touch hits A Skeletal Warrior. [-10]	-	-
+1798764225	cmd	Astarti	50	40269	dungeon.are	fighting	67	0	fight	cast	'vampiric touch'	You touch A Skeletal Warrior and devour his life force. // Your touch DISEMBOWELS A Skeletal Warrior! [-44]	-	-
+1798764228	cmd	Astarti	50	40269	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'		-	-
+1798764231	cmd	Astarti	50	40269	dungeon.are	fighting	66	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798764234	cmd	Astarti	50	40269	dungeon.are	fighting	64	0	fight	cast	'vampiric touch'	You touch A Skeletal Warrior and devour his life force. // Your touch wounds A Skeletal Warrior. [-17]	-	-
+1798764237	cmd	Astarti	50	40269	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates A Skeletal Warrior! [-29] // Your grasping hands hits A Skeletal Warrior. [-9]	-	+
+1798764240	cmd	Astarti	50	40269	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures A Skeletal Warrior. [-14] // Your grasping hands scratches A Skeletal Warrior. [-3]	-	+
+1798764243	cmd	Astarti	50	40269	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits A Skeletal Warrior. [-12] // Your grasping hands wounds A Skeletal Warrior. [-19]	-	+
