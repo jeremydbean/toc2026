@@ -34709,3 +34709,21 @@
 1798761745	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a lacedon. [-12] // Your grasping hands scratches a lacedon. [-2]	-	+
 1798761748	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
 1798761749	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a lacedon! [-88]	-	-
+1798761752	skill	Astarti	49	40224	dungeon.are	shock sphere	78	79	mistake	cast
+1798761752	cmd	Astarti	49	40224	dungeon.are	fighting	65	0	fight	cast	'shock sphere'	You lost your concentration. // You learn from your mistakes, and your shock sphere skill improves.	-	-
+1798761755	cmd	Astarti	49	40224	dungeon.are	fighting	62	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-165]	-	-
+1798761758	cmd	Astarti	49	40224	dungeon.are	fighting	60	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-172]	-	-
+1798761761	cmd	Astarti	49	40224	dungeon.are	fighting	60	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere === OBLITERATES === a lacedon! [-124]	-	-
+1798761764	cmd	Astarti	49	40224	dungeon.are	fighting	58	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798761767	coin	Astarti	49	40224	dungeon.are	+2	loot	autoloot	corpse of a lacedon	3380902058
+1798761767	coin	Astarti	49	40224	dungeon.are	+90	loot	cast	corpse of a lacedon	3380902148
+1798761767	cmd	Astarti	49	40224	dungeon.are	fighting	58	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a lacedon! [-177]	-	+
+1798761770	cmd	Astarti	49	40224	dungeon.are	standing	58	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 48 (15/19 cleared), 136 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 3968 experience, 161 quest points.	-	+
+1798761770	cmd	Astarti	49	40224	dungeon.are	standing	58	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798761770	cmd	Astarti	49	40225	dungeon.are	standing	58	0	-	north		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798761772	cmd	Astarti	49	40226	dungeon.are	standing	58	0	-	west		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798761773	cmd	Astarti	49	40226	dungeon.are	standing	58	0	-	kill	foe	The lost soul parries your attack. // Your stab misses the lost soul. [-0] // Your stab hits the lost soul. [-11]	-	-
+1798761776	cmd	Astarti	49	40226	dungeon.are	fighting	57	0	fight	cast	'cause serious'	Your spell hits the lost soul. [-9]	-	-
+1798761778	cmd	Astarti	49	40226	dungeon.are	fighting	55	0	fight	cast	'cause serious'	Your spell hits the lost soul. [-9]	-	-
+1798761781	cmd	Astarti	49	40226	dungeon.are	fighting	55	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798761784	cmd	Astarti	49	40226	dungeon.are	fighting	55	0	fight	cast	'cause serious'	Your spell grazes the lost soul. [-7]	-	-
