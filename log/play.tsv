@@ -46127,3 +46127,27 @@
 1798833866	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	look		The foot of the root stair //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
 1798833868	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1798833870	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798833875	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798833879	cmd	Astarti	53	40004	dungeon.are	standing	100	0	-	east		A Healing Room //   Pale threads of fungus web the walls and creak softly when touched.  The // air is warm and wet, thick with a sweet, rotten smell.  This is a healing	-	+
+1798833881	cmd	Astarti	53	40004	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798833881	got	Astarti	53	40004	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798833881	cmd	Astarti	53	40004	dungeon.are	standing	100	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798833881	got	Astarti	53	40004	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798833881	cmd	Astarti	53	40004	dungeon.are	standing	100	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798833882	cmd	Astarti	53	40008	dungeon.are	standing	100	0	-	east		A chamber of puffball heaps //   The air is warm and wet, thick with a sweet, rotten smell.  Shelf fungus // juts from the rock in tiers like the steps of a stair.	-	+
+1798833883	cmd	Astarti	53	40008	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle mauls A Dwarven Miner. [-21]	-	+
+1798833886	cmd	Astarti	53	40008	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEVASTATES *** A Dwarven Miner! [-73]	-	+
+1798833889	cmd	Astarti	53	40008	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-97]	-	-
+1798833892	cmd	Astarti	53	40008	dungeon.are	fighting	100	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798833892	cmd	Astarti	53	40008	dungeon.are	fighting	100	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates A Dwarven Miner! [-31] // Your grasping hands mauls A Dwarven Miner. [-22]	-	+
+1798833895	cmd	Astarti	53	40008	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798833896	cmd	Astarti	53	40008	dungeon.are	fighting	100	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798833896	got	Astarti	53	40008	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1798833896	coin	Astarti	53	40008	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3826115344
+1798833896	coin	Astarti	53	40008	dungeon.are	+100	loot	cast	corpse of A Dwarven Miner	3826115444
+1798833896	cmd	Astarti	53	40008	dungeon.are	fighting	100	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere === OBLITERATES === A Dwarven Miner! [-135]	-	+
+1798833899	cmd	Astarti	53	40008	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (1/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 101 experience, 0 quest points.	-	+
+1798833899	cmd	Astarti	53	40011	dungeon.are	standing	100	0	-	east		A dripping fungal gallery //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798833900	cmd	Astarti	53	40011	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798833901	cmd	Astarti	53	40011	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack.	-	-
+1798833904	cmd	Astarti	53	40011	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
