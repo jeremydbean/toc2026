@@ -40356,3 +40356,5 @@
 1798786319	cmd	Astarti	52	40222	dungeon.are	standing	19	0	-	west		A Healing Room //   The walls are streaked with soot in the shape of reaching hands.  Ash // drifts down from cracks in the ceiling like grey snow.  This is a healing	-	+
 1798786320	cmd	Astarti	52	40222	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
 1798786375	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=8 secs=900
+1798786798	cmd	Astarti	52	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798786799	cmd	Astarti	52	40222	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
