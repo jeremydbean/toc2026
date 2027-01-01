@@ -36394,3 +36394,8 @@
 1798769783	cmd	Astarti	50	40253	dungeon.are	standing	33	0	-	west		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
 1798769784	cmd	Astarti	50	40252	dungeon.are	standing	33	0	-	west		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  This is a	-	+
 1798769786	cmd	Astarti	50	40252	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
+1798769934	item	Astarti	50	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798769934	item	Astarti	50	40252	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798769937	cmd	Astarti	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798769938	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'plain sabatons'	A) Plain sabatons -- Common, item level 50 // B) Stout sabatons of the Sage -- Magic, item level 43 (worn) //                        A            B	-	+
+1798769939	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 50 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
