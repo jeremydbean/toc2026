@@ -44516,3 +44516,18 @@
 1798807020	skill	Astarti	53	40173	dungeon.are	tentacles	91	92	success	cast
 1798807020	cmd	Astarti	53	40173	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle ^^^ DESTROYS ^^^ An iron golem! [-84]	-	+
 1798807023	cmd	Astarti	53	40173	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle wounds An iron golem. [-19]	-	+
+1798807026	cmd	Astarti	53	40173	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle hits An iron golem. [-12]	-	+
+1798807029	cmd	Astarti	53	40173	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle devastates An iron golem! [-30]	-	+
+1798807032	coin	Astarti	53	40173	dungeon.are	+2	loot	autoloot	corpse of An iron golem	3740153066
+1798807032	coin	Astarti	53	40173	dungeon.are	+102	loot	cast	corpse of An iron golem	3740153168
+1798807032	cmd	Astarti	53	40173	dungeon.are	fighting	95	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-77]	-	+
+1798807035	cmd	Astarti	53	40173	dungeon.are	standing	95	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (13/18 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1502 experience, 0 quest points.	-	+
+1798807036	cmd	Astarti	53	40173	dungeon.are	standing	95	0	-	cast	'shield'	You lost your concentration.	-	-
+1798807040	cmd	Astarti	53	40173	dungeon.are	standing	95	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798807040	cmd	Astarti	53	40176	dungeon.are	standing	95	0	-	north		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798807042	cmd	Astarti	53	40176	dungeon.are	standing	95	0	-	kill	foe	An iron golem dodges your attack. // An iron golem dodges your attack. // Your punch misses An iron golem. [-0]	-	-
+1798807044	moved	-	0	0	-	1145	component	87	a vial of grey ooze	86410	0	6544	dwarves.are	2229	draconia.are
+1798807044	moved	-	0	0	-	1144	herb	36	a belladonna plant	86410	0	6606	daycare.are	20115	prison.are
+1798807044	moved	-	0	0	-	1143	herb	45	a sarsaparilla vine	86410	0	6602	daycare.are	1826	haven.are
+1798807044	cmd	Astarti	53	40176	dungeon.are	fighting	95	0	fight	cast	'cause light'	Your spell mauls An iron golem. [-22]	-	-
+1798807047	cmd	Astarti	53	40176	dungeon.are	fighting	93	0	fight	cast	'cause light'	Your spell injures An iron golem. [-16]	-	-
