@@ -44331,3 +44331,14 @@
 1798806180	cmd	Astarti	53	40165	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle mauls An iron golem. [-22]	-	+
 1798806182	cmd	Astarti	53	40165	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle maims An iron golem! [-36]	-	+
 1798806185	cmd	Astarti	53	40165	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle MANGLES An iron golem! [-53]	-	+
+1798806188	got	Astarti	53	40165	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of An iron golem
+1798806188	coin	Astarti	53	40165	dungeon.are	+2	loot	autoloot	corpse of An iron golem	3740152136
+1798806188	coin	Astarti	53	40165	dungeon.are	+104	loot	cast	corpse of An iron golem	3740152240
+1798806188	cmd	Astarti	53	40165	dungeon.are	fighting	73	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-73]	-	+
+1798806191	cmd	Astarti	53	40165	dungeon.are	standing	73	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (4/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 468 experience, 0 quest points.	-	+
+1798806191	cmd	Astarti	53	40166	dungeon.are	standing	73	0	-	north		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798806192	cmd	Astarti	53	40166	dungeon.are	standing	73	0	-	north		Alas, you cannot go that way.	-	-
+1798806192	moved	-	0	0	-	1110	component	85	a vial of crushed tarrasque scale	86436	0	10016	glitter.are	24594	abyss.are
+1798806192	moved	-	0	0	-	1109	herb	34	an amaranth plant	86436	0	3500	midennir_xmas.are	8717	kerofk.are
+1798806193	cmd	Astarti	53	40166	dungeon.are	standing	74	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle MANGLES a Giant! [-55]	-	+
+1798806196	cmd	Astarti	53	40166	dungeon.are	fighting	74	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Giant. // Your tentacle devastates a Giant! [-29]	-	+
