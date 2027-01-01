@@ -36184,3 +36184,25 @@
 1798768796	cmd	Astarti	50	40252	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
 1798768992	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798768994	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798768999	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798768999	cmd	Astarti	50	40253	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798769000	cmd	Astarti	50	40254	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798769002	cmd	Astarti	50	40255	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798769003	cmd	Astarti	50	40256	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798769005	cmd	Astarti	50	40266	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798769006	cmd	Astarti	50	40267	dungeon.are	standing	100	0	-	south		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1798769008	cmd	Astarti	50	40268	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798769010	cmd	Astarti	50	40268	dungeon.are	fighting	100	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch scratches Sexton Mordaunt. [-1]	-	-
+1798769013	cmd	Astarti	50	40268	dungeon.are	fighting	100	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch hits Sexton Mordaunt. [-11]	-	-
+1798769016	cmd	Astarti	50	40268	dungeon.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch injures Sexton Mordaunt. [-14]	-	-
+1798769019	cmd	Astarti	50	40268	dungeon.are	fighting	95	0	fight	cast	'chill touch'	Your chilling touch hits Sexton Mordaunt. [-10]	-	-
+1798769022	cmd	Astarti	50	40268	dungeon.are	fighting	95	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch grazes Sexton Mordaunt. [-5]	-	-
+1798769026	cmd	Astarti	50	40268	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch decimates Sexton Mordaunt! [-26]	-	-
+1798769029	cmd	Astarti	50	40268	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch grazes Sexton Mordaunt. [-5]	-	-
+1798769032	cmd	Astarti	50	40268	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch hits Sexton Mordaunt. [-12]	-	-
+1798769035	cmd	Astarti	50	40268	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch injures Sexton Mordaunt. [-14]	-	-
+1798769038	cmd	Astarti	50	40268	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch injures Sexton Mordaunt. [-14]	-	-
+1798769041	cmd	Astarti	50	40268	dungeon.are	fighting	89	0	fight	time		It is 3 o'clock pm, Day of the Sun, 13th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 02:04:01 2027	-	+
+1798769042	cmd	Astarti	50	40268	dungeon.are	fighting	89	0	fight	cast	'chill touch'	Sexton Mordaunt turns blue and shivers. // Your chilling touch injures Sexton Mordaunt. [-13]	-	-
+1798769045	cmd	Astarti	50	40268	dungeon.are	fighting	89	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798769045	cmd	Astarti	50	40268	dungeon.are	fighting	89	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
