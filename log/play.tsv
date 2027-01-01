@@ -34669,3 +34669,25 @@
 1798761428	cmd	Astarti	49	40235	dungeon.are	standing	32	0	-	north		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
 1798761429	cmd	Astarti	49	40221	dungeon.are	standing	32	0	-	north		A Healing Room //   The air is cold and smells of wet stone and old incense.  A draught moves // along the floor, though there is no door to let it in.  This is a healing	-	+
 1798761430	cmd	Astarti	49	40221	dungeon.are	standing	32	0	-	sleep		You go to sleep.	-	-
+1798761676	cmd	Astarti	49	40221	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798761677	cmd	Astarti	49	40221	dungeon.are	standing	99	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798761679	cmd	Astarti	49	40235	dungeon.are	standing	99	0	-	south		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798761680	cmd	Astarti	49	40233	dungeon.are	standing	99	0	-	west		A hall of stone coffins //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798761681	cmd	Astarti	49	40233	dungeon.are	standing	99	0	-	kill	foe	A Death Knight parries your attack. // Your stab misses A Death Knight. [-0] // A Death Knight parries your attack.	-	-
+1798761684	cmd	Astarti	49	40233	dungeon.are	fighting	99	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798761684	cmd	Astarti	49	40233	dungeon.are	fighting	99	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798761685	cmd	Astarti	49	40233	dungeon.are	fighting	99	0	fight	cast	'dust devil'	Your shrieking wind grazes A Death Knight. [-8]	-	-
+1798761688	cmd	Astarti	49	40233	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind mauls A Death Knight. [-22]	-	-
+1798761691	cmd	Astarti	49	40233	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind hits A Death Knight. [-10]	-	-
+1798761694	cmd	Astarti	49	40233	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind devastates A Death Knight! [-30]	-	-
+1798761697	cmd	Astarti	49	40233	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind decimates A Death Knight! [-28]	-	-
+1798761700	cmd	Astarti	49	40233	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-70]	-	-
+1798761703	cmd	Astarti	49	40233	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS A Death Knight! [-48]	-	-
+1798761706	cmd	Astarti	49	40233	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-71]	-	-
+1798761709	cmd	Astarti	49	40233	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind injures A Death Knight. [-16]	-	-
+1798761712	cmd	Astarti	49	40233	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind hits A Death Knight. [-10]	-	-
+1798761715	cmd	Astarti	49	40233	dungeon.are	fighting	82	0	fight	time		It is 2 o'clock pm, Day of the Bull, 8th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 00:01:55 2027	-	+
+1798761715	cmd	Astarti	49	40233	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Death Knight! [-63]	-	-
+1798761718	cmd	Astarti	49	40233	dungeon.are	fighting	79	0	fight	cast	'dust devil'	Your shrieking wind mauls A Death Knight. [-21]	-	-
+1798761721	cmd	Astarti	49	40233	dungeon.are	fighting	79	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES A Death Knight! [-40]	-	-
+1798761724	cmd	Astarti	49	40233	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Death Knight! [-55]	-	-
