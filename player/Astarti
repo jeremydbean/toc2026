@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798805973
+LogO 1798806004
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 303740
+Plyd 303771
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -103,7 +103,7 @@ NoteSeq 79
 SkillDamage 1371 888 53
 MeleeRatio 740 622
 Scro 22
-Room 39800
+Room 2429
 Dungeon 0 1798793215 20819 311 455
 DRenown 1173 1173 0 20819 77 20819 11 0 0 20819 2974 14 5 1 0 6 1 1 4 1 1 2 150 150 -
 DMastery ember 7
@@ -116,11 +116,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 5
-HMV  241 1167 295 4164 800 800
-NewGold 7
-NewPlat 3739
-NewCopp 233
-NewSilv 61
+HMV  249 1167 313 4164 798 800
+NewGold 15
+NewPlat 3740
+NewCopp 26
+NewSilv 18
 BankCP 0
 IntTime 1798759774
 IntTotal 0
@@ -214,7 +214,7 @@ Achv bounty-first 1798501131
 Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
-AchCount repairs 63
+AchCount repairs 67
 AchCount dungeon-runs 58
 AchCount dungeon-floors 134
 AchCount dungeon-bosses 58
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7508 7512 7514-7515 7518 7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798805973
+LastOut  1798806004
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -369,10 +369,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  53  22 -20  17          0          0
-AffD 'haste'  41  10   4   2    2097152          0
-AffD 'sanctuary'  41  10   0   0        128          0
-AffD 'shield'  43   8 -20  17          0          0
+AffD 'armor'  53  21 -20  17          0          0
+AffD 'haste'  41   9   4   2    2097152          0
+AffD 'sanctuary'  41   9   0   0        128          0
+AffD 'shield'  43   7 -20  17          0          0
 End
 
 #O
@@ -488,8 +488,8 @@ Vnum 3138
 Nest 0
 Wear -1
 Cost 48
-Cond 90
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -507,8 +507,8 @@ Vnum 3042
 Nest 0
 Wear -1
 Cost 10000
-Cond 53
-Repd 0
+Cond 100
+Repd 1
 Spell 1 'word of recall'
 End
 
@@ -599,8 +599,8 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 76
-Repd 0
+Cond 100
+Repd 1
 Spell 1 'word of recall'
 End
 
@@ -629,8 +629,8 @@ ExtF 64
 Wear 9
 Lev  49
 Cost 1499988
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Val  2 2 2 2 0
 Affect -1 49 -1 30 13 0 0
 ExDe gloves oak magic provenance~ gloves of the Oak, item level 49.
@@ -953,42 +953,6 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy amulet common~
-ShD  a Sturdy amulet~
-Desc A Sturdy amulet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 53.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798805860000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe plain leggings common provenance~ Plain leggings, item level 53.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Sunken Crypt (run 268), 2027-01-01; serial 1798805970000.
-~
 End
 
 #O
