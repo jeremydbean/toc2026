@@ -36607,3 +36607,25 @@
 1798770258	cmd	Astarti	51	40009	dungeon.are	fighting	57	0	fight	cast	'tentacles'	You lost your concentration.	-	-
 1798770260	cmd	Astarti	51	40009	dungeon.are	fighting	58	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a giant spider and they jiggle and shake. // Your shock sphere === OBLITERATES === a giant spider! [-147]	-	-
 1798770263	cmd	Astarti	51	40009	dungeon.are	fighting	58	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a giant spider. [-15] // Your grasping hands scratches a giant spider. [-3]	-	+
+1798770266	cmd	Astarti	51	40009	dungeon.are	fighting	56	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a giant spider and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a giant spider! [-179]	-	-
+1798770269	cmd	Astarti	51	40009	dungeon.are	fighting	56	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a giant spider and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a giant spider! [-115]	-	-
+1798770271	cmd	Astarti	51	40009	dungeon.are	fighting	53	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798770274	cmd	Astarti	51	40009	dungeon.are	fighting	51	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798770277	cmd	Astarti	51	40009	dungeon.are	fighting	51	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS a giant spider! [-44]	-	-
+1798770280	cmd	Astarti	51	40009	dungeon.are	fighting	49	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798770284	cmd	Astarti	51	40009	dungeon.are	fighting	47	0	fight	cast	'vampiric touch'		-	-
+1798770287	cmd	Astarti	51	40009	dungeon.are	fighting	47	0	fight	cast	'dust devil'	Your shrieking wind mauls a giant spider. [-21]	-	-
+1798770290	cmd	Astarti	51	40009	dungeon.are	fighting	45	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES a giant spider! [-37]	-	-
+1798770293	cmd	Astarti	51	40009	dungeon.are	fighting	43	0	fight	cast	'dust devil'	Your shrieking wind injures a giant spider. [-13]	-	-
+1798770296	got	Astarti	51	40009	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of a giant spider
+1798770296	coin	Astarti	51	40009	dungeon.are	+2	loot	autoloot	corpse of a giant spider	3397578716
+1798770296	coin	Astarti	51	40009	dungeon.are	+98	loot	cast	corpse of a giant spider	3397578814
+1798770296	cmd	Astarti	51	40009	dungeon.are	fighting	43	1	fight	cast	'cause serious'	Your spell wounds a giant spider. [-20] // A giant spider is DEAD!! // You receive 111 experience points.	-	+
+1798770299	cmd	Astarti	51	40009	dungeon.are	standing	43	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (7/18 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 778 experience, 0 quest points.	-	+
+1798770299	cmd	Astarti	51	40008	dungeon.are	standing	43	0	-	west		A tunnel furred with mould //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798770299	cmd	Astarti	51	40007	dungeon.are	standing	43	0	-	west		A chamber of puffball heaps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Something has been dragged through here, leaving a trail of	-	+
+1798770300	cmd	Astarti	51	40006	dungeon.are	standing	43	0	-	west		A damp, spore-filled cavern //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798770302	cmd	Astarti	51	40007	dungeon.are	standing	43	0	-	east		A chamber of puffball heaps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Something has been dragged through here, leaving a trail of	-	+
+1798770303	cmd	Astarti	51	40006	dungeon.are	standing	43	0	-	west		A damp, spore-filled cavern //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798770304	cmd	Astarti	51	40006	dungeon.are	standing	43	0	-	east		A Dwarven Miner lunges into your path before you can get away! // You dodge A Dwarven Miner's attack.	-	-
+1798770304	cmd	Astarti	51	40006	dungeon.are	fighting	43	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle devastates A Dwarven Miner! [-31]	-	+
