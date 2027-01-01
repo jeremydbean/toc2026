@@ -45444,3 +45444,19 @@
 1798810878	moved	-	0	0	-	1256	component	66	a strand of hair	86467	0	15154	campus.are	20562	emerald.are
 1798810995	moved	-	0	0	-	1257	component	72	a minotaur's ear	86431	0	5379	mirror.are	2354	mahntor.are
 1798811188	moved	-	0	0	-	1258	component	55	a unicorn horn	86448	0	15070	campus.are	5609	tarin.are
+1798811195	cmd	Astarti	53	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798811196	cmd	Astarti	53	40191	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798811201	cmd	Astarti	53	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798811201	cmd	Astarti	53	40190	dungeon.are	standing	100	0	-	west		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.  The way you came in is a	-	+
+1798811202	cmd	Astarti	53	40194	dungeon.are	standing	100	0	-	west		A treacherous passage //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.  The ledge here is undercut and the	-	+
+1798811203	cmd	Astarti	53	40198	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift	-	+
+1798811205	cmd	Astarti	53	40199	dungeon.are	standing	100	0	-	west		A sloping shaft of loose scree //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798811206	cmd	Astarti	53	40199	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a Giant! [-212]	-	-
+1798811209	cmd	Astarti	53	40199	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a Giant! [-210]	-	-
+1798811212	cmd	Astarti	53	40199	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a Giant! [-109]	-	-
+1798811215	cmd	Astarti	53	40199	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere === OBLITERATES === a Giant! [-139]	-	-
+1798811218	cmd	Astarti	53	40199	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a Giant! [-195]	-	-
+1798811221	cmd	Astarti	53	40199	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a Giant! [-178]	-	-
+1798811224	coin	Astarti	53	40199	dungeon.are	+2	loot	autoloot	corpse of a Giant	3826134964
+1798811224	coin	Astarti	53	40199	dungeon.are	+102	loot	cast	corpse of a Giant	3826135066
+1798811224	cmd	Astarti	53	40199	dungeon.are	fighting	94	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere === OBLITERATES === a Giant! [-137]	-	+
