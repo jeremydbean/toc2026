@@ -46061,3 +46061,8 @@
 1798833771	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 15 training sessions and 17 practices (GAIN CONVERT: 10 practices for one 	-	+
 1798833772	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	0	-	practice		heroism             75%   // You have 17 practice sessions left.	-	-
 1798833775	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798833787	area	Astarti	53	300	plains.are	dresden_xmas.are	plains.are	24	walkto
+1798833788	area	Astarti	53	61	connect.are	plains.are	connect.are	1	walkto
+1798833789	area	Astarti	53	7500	astral.are	connect.are	astral.are	1	walkto
+1798833792	spotted	Astarti	53	7504	astral.are	2439	herb	37	a sprig of catnip	31799	2	moved	arrive
+1798833793	passed	Astarti	53	7505	astral.are	2439	herb	37	a sprig of catnip	31800	1	2	moved	7504	left
