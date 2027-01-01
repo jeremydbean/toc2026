@@ -36751,3 +36751,28 @@
 1798771320	cmd	Astarti	51	40008	dungeon.are	standing	92	0	-	east		A tunnel furred with mould //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
 1798771322	cmd	Astarti	51	40013	dungeon.are	standing	92	0	-	north		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1798771323	cmd	Astarti	51	40013	dungeon.are	standing	92	0	-	kill	foe	A Dwarven Miner parries your attack. // Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack.	-	-
+1798771326	cmd	Astarti	51	40013	dungeon.are	fighting	89	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798771326	cmd	Astarti	51	40013	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere *** DEVASTATES *** A Dwarven Miner! [-73]	-	-
+1798771330	cmd	Astarti	51	40013	dungeon.are	fighting	88	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798771330	cmd	Astarti	51	40013	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-178]	-	-
+1798771333	cmd	Astarti	51	40013	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< A Dwarven Miner! [-204]	-	-
+1798771336	cmd	Astarti	51	40013	dungeon.are	fighting	85	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere === OBLITERATES === A Dwarven Miner! [-130]	-	-
+1798771339	cmd	Astarti	51	40013	dungeon.are	fighting	83	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798771343	cmd	Astarti	51	40013	dungeon.are	fighting	81	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Dwarven Miner! [-73]	-	-
+1798771346	cmd	Astarti	51	40013	dungeon.are	fighting	81	0	fight	cast	'dust devil'	Your shrieking wind injures A Dwarven Miner. [-14]	-	-
+1798771349	coin	Astarti	51	40013	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397579124
+1798771349	coin	Astarti	51	40013	dungeon.are	+96	loot	cast	corpse of A Dwarven Miner	3397579220
+1798771349	skill	Astarti	51	40013	dungeon.are	shock sphere	80	81	success	cast
+1798771349	cmd	Astarti	51	40013	dungeon.are	fighting	81	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-177]	-	+
+1798771352	cmd	Astarti	51	40013	dungeon.are	standing	81	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (11/18 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1302 experience, 0 quest points.	-	+
+1798771352	cmd	Astarti	51	40013	dungeon.are	standing	81	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798771353	cmd	Astarti	51	40008	dungeon.are	standing	81	0	-	south		A tunnel furred with mould //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798771354	cmd	Astarti	51	40020	dungeon.are	standing	81	0	-	south		A dripping fungal gallery //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798771356	cmd	Astarti	51	40020	dungeon.are	standing	81	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0]	-	-
+1798771358	cmd	Astarti	51	40020	dungeon.are	fighting	81	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** A Dwarven Miner! [-60]	-	-
+1798771361	cmd	Astarti	51	40020	dungeon.are	fighting	78	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS A Dwarven Miner! [-43]	-	-
+1798771364	cmd	Astarti	51	40020	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Dwarven Miner! [-73]	-	-
+1798771367	cmd	Astarti	51	40020	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Dwarven Miner! [-65]	-	-
+1798771370	cmd	Astarti	51	40020	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind grazes A Dwarven Miner. [-6]	-	-
+1798771373	cmd	Astarti	51	40020	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'		-	-
+1798771377	cmd	Astarti	51	40020	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind grazes A Dwarven Miner. [-8]	-	-
