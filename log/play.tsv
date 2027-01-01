@@ -42756,3 +42756,11 @@
 1798798141	cmd	Astarti	52	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
 1798798142	area	Astarti	52	40030	dungeon.are	dresden_xmas.are	dungeon.are	17	dungeon
 1798798142	cmd	Astarti	52	40030	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the stair //   Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798798146	cmd	Astarti	52	40031	dungeon.are	standing	1	0	-	west		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1798798148	cmd	Astarti	52	40032	dungeon.are	standing	1	0	-	west		A narrow burial passage //   Water drips from the ceiling and pools between the flagstones.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798798149	cmd	Astarti	52	40033	dungeon.are	standing	1	0	-	south		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.  This	-	+
+1798798150	got	Astarti	52	40033	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798798150	cmd	Astarti	52	40033	dungeon.are	standing	1	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798798150	got	Astarti	52	40033	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798798150	cmd	Astarti	52	40033	dungeon.are	standing	1	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798798151	cmd	Astarti	52	40033	dungeon.are	standing	1	0	-	sleep		You go to sleep.	-	-
