@@ -39247,3 +39247,27 @@
 1798782402	cmd	Astarti	52	40117	dungeon.are	standing	75	0	-	wear	'lucky bracer'	You do not have that item.	-	-
 1798782402	cmd	Astarti	52	39800	dungeon.are	standing	75	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798782402	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798782406	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	compare	'rusted bracer'	A) a Rusted bracer -- Junk, item level 49 // B) a Lucky bracer -- Magic, item level 52 (worn) //                        A            B	-	+
+1798782407	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798782408	item	Astarti	52	39800	dungeon.are	39832	a Rusted bracer	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798782408	coin	Astarti	52	39800	dungeon.are	+688770	other	salvage	-	3481626579
+1798782408	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	salvage	magic all	Mirabel breaks a Rusted bracer down at her bench. // 1 piece: 68g 87s 70c.	-	-
+1798782408	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	remove	'lucky bracer'	You stop using a Lucky bracer.	-	-
+1798782408	item	Astarti	52	39800	dungeon.are	39954	a flawless gloomstone	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798782408	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	socket	'flawless gloomstone' 'lucky bracer'	Mirabel sets a flawless gloomstone with a few quick turns of her pliers. // A Lucky bracer has 1 socket: //   1) a flawless gloomstone	-	-
+1798782408	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	wear	'lucky bracer'	You wear a Lucky bracer around your right wrist.	-	-
+1798782409	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	remove	'rimecrown coif'	You stop using Rimecrown, a coif.	-	-
+1798782410	item	Astarti	52	39800	dungeon.are	39943	a clear sapphire	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798782410	cmd	Astarti	52	39800	dungeon.are	standing	77	0	-	socket	'clear sapphire' 'rimecrown coif'	Mirabel sets a clear sapphire with a few quick turns of her pliers. // Rimecrown, a coif has 2 sockets: //   1) a clear sapphire	-	+
+1798782410	cmd	Astarti	52	39800	dungeon.are	standing	77	0	-	wear	'rimecrown coif'	You wear Rimecrown, a coif on your head.	-	-
+1798782411	state	Astarti	52	39800	dungeon.are	lvl=52 hp=884/1173 mana=3799/4052 mv=784/792 align=-600 exp=112261 coin=3481626579 bank=0 qp=3936 prac=17 train=14 stash=2/50 remorts=2
+1798782411	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	score		| Name:      Astarti | Level:           52 | Class:     Necromancer | // | Played:   77 hours | Sex:           Male | Guild:           Necro | // | Age:      20 years | Race:         Human | Castle:           None |	-	+
+1798782412	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	practice		animate parts       75%  armor               80%  blindness           75%   // cancellation        75%  cause light         91%  cause serious       99%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798782414	cmd	Astarti	52	39800	dungeon.are	standing	75	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798782414	area	Astarti	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3556	walkto
+1798782418	spotted	Astarti	52	2429	dresden_xmas.are	1065	herb	45	a sarsaparilla vine	63826	3	scatter	arrive
+1798782418	passed	Astarti	52	2430	dresden_xmas.are	1065	herb	45	a sarsaparilla vine	63826	0	3	scatter	2429	left
+1798782420	area	Astarti	52	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798782421	area	Astarti	52	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798782424	cmd	Astarti	52	4702	dresden_xmas.are	standing	76	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 14 training sessions and 17 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798782425	cmd	Astarti	52	4702	dresden_xmas.are	standing	76	0	-	practice		dodge              100%  meditation          88%  staves              75%   // You have 17 practice sessions left.	-	-
