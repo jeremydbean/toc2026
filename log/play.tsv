@@ -48180,3 +48180,5 @@
 1798844539	cmd	Astarti	53	40063	dungeon.are	standing	29	0	-	north		A hall of shelf fungus //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1798844541	cmd	Astarti	53	40062	dungeon.are	standing	30	0	-	north		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
 1798844542	cmd	Astarti	53	40062	dungeon.are	standing	30	0	-	sleep		You go to sleep.	-	-
+1798844856	cmd	Astarti	53	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798844858	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
