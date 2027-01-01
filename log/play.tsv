@@ -47114,3 +47114,28 @@
 1798839610	cmd	Astarti	53	40034	dungeon.are	standing	16	0	-	sleep		You go to sleep.	-	-
 1798839963	cmd	Astarti	53	40034	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798839964	cmd	Astarti	53	40034	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798839969	cmd	Astarti	53	40034	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798839969	cmd	Astarti	53	40039	dungeon.are	standing	100	0	-	east		A dripping fungal gallery //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798839970	cmd	Astarti	53	40040	dungeon.are	standing	100	0	-	east		A dripping fungal gallery //   The air is warm and wet, thick with a sweet, rotten smell.  Pale threads // of fungus web the walls and creak softly when touched.	-	+
+1798839972	cmd	Astarti	53	40041	dungeon.are	standing	100	0	-	east		A narrow root-choked crawl //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798839973	cmd	Astarti	53	40042	dungeon.are	standing	100	0	-	east		A sunken mushroom grove //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798839975	cmd	Astarti	53	40043	dungeon.are	standing	100	0	-	east		A cave of glowing caps //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798839976	cmd	Astarti	53	40044	dungeon.are	standing	100	0	-	east		A tunnel furred with mould //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798839978	cmd	Astarti	53	40045	dungeon.are	standing	100	0	-	east		A bend of rotting timbers //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798839979	cmd	Astarti	53	40046	dungeon.are	standing	100	0	-	north		A cavern of ripe puffballs //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Shelf fungus juts from the rock in tiers like the steps of a stair.  The	-	+
+1798839981	cmd	Astarti	53	40047	dungeon.are	standing	99	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A bend of rotting timbers	-	+
+1798839982	cmd	Astarti	53	40047	dungeon.are	standing	99	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	-
+1798839985	cmd	Astarti	53	40047	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-189]	-	-
+1798839988	cmd	Astarti	53	40047	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-114]	-	-
+1798839991	cmd	Astarti	53	40047	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere === OBLITERATES === A Dwarven Miner! [-148]	-	-
+1798839994	cmd	Astarti	53	40047	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere === OBLITERATES === A Dwarven Miner! [-141]	-	-
+1798839997	cmd	Astarti	53	40047	dungeon.are	fighting	90	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< A Dwarven Miner! [-206]	-	-
+1798840000	cmd	Astarti	53	40047	dungeon.are	fighting	87	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-179]	-	-
+1798840003	coin	Astarti	53	40047	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3912097642
+1798840003	coin	Astarti	53	40047	dungeon.are	+102	loot	cast	corpse of A Dwarven Miner	3912097744
+1798840003	cmd	Astarti	53	40047	dungeon.are	fighting	87	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-190]	-	+
+1798840006	cmd	Astarti	53	40047	dungeon.are	standing	87	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (15/19 cleared), 138 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3019 experience, 16 quest points.	-	+
+1798840007	cmd	Astarti	53	40047	dungeon.are	standing	87	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798840007	cmd	Astarti	53	40048	dungeon.are	standing	87	0	-	north		A tunnel furred with mould //   Every step raises a puff of drifting spores that glitter in the dark. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798840009	skill	Astarti	53	40048	dungeon.are	armor	80	81	success	cast
+1798840009	cmd	Astarti	53	40048	dungeon.are	standing	89	0	-	cast	'armor'	You are clothed in mystical armor. // You have become better at armor!	-	-
