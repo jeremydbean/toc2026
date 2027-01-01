@@ -36063,3 +36063,16 @@
 1798768248	cmd	Astarti	50	40252	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
 1798768358	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798768360	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798768362	cmd	Astarti	50	40253	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798768363	cmd	Astarti	50	40254	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798768365	cmd	Astarti	50	40255	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798768366	cmd	Astarti	50	40256	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798768367	cmd	Astarti	50	40266	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798768369	cmd	Astarti	50	40267	dungeon.are	standing	100	0	-	south		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1798768370	cmd	Astarti	50	40268	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798768372	cmd	Astarti	50	40268	dungeon.are	fighting	100	0	fight	cast	'cause light'	Your spell hits Sexton Mordaunt. [-10]	-	-
+1798768375	cmd	Astarti	50	40268	dungeon.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798768375	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798768378	cmd	Astarti	50	40268	dungeon.are	fighting	95	0	fight	cast	'cause light'	Your spell wounds Sexton Mordaunt. [-17]	-	-
+1798768382	cmd	Astarti	50	40268	dungeon.are	fighting	95	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798768385	cmd	Astarti	50	40268	dungeon.are	fighting	95	0	fight	cast	'cause light'	Your spell hits Sexton Mordaunt. [-12]	-	-
