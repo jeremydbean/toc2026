@@ -37829,3 +37829,20 @@
 1798776334	cmd	Astarti	51	40105	dungeon.are	standing	71	0	-	cast	'tentacles'	You lost your concentration.	-	-
 1798776337	cmd	Astarti	51	40105	dungeon.are	standing	71	0	-	dungeon		Gardens of Rot, floor 4 of 4 at level 51 (12/24 cleared), 136 min left. // Below waits Old Puffcap Grandfather of the Bloom: Fire Enchanted. // This run: +0.6 levels (cap 0), 8013 experience, 65 quest points.	-	+
 1798776338	cmd	Astarti	51	40106	dungeon.are	standing	71	0	-	west		A narrow root-choked crawl //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798776338	cmd	Astarti	51	40106	dungeon.are	standing	71	0	-	west		Alas, you cannot go that way.	-	-
+1798776339	cmd	Astarti	51	40106	dungeon.are	standing	71	0	-	kill	foe	Your punch misses The nasty, old troll. [-0] // The nasty, old troll dodges your attack. // Your punch misses The nasty, old troll. [-0]	-	-
+1798776342	cmd	Astarti	51	40106	dungeon.are	fighting	71	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798776344	cmd	Astarti	51	40106	dungeon.are	fighting	71	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle hits The nasty, old troll. [-12]	-	+
+1798776347	cmd	Astarti	51	40106	dungeon.are	fighting	68	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle MASSACRES The nasty, old troll! [-51]	-	+
+1798776350	cmd	Astarti	51	40106	dungeon.are	fighting	68	0	fight	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1798776353	cmd	Astarti	51	40106	dungeon.are	fighting	68	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle MASSACRES The nasty, old troll! [-49]	-	+
+1798776356	cmd	Astarti	51	40106	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798776359	got	Astarti	51	40106	dungeon.are	39829	a Rusted buckler	armor	51	13790502	autoloot	corpse of The nasty, old troll
+1798776359	coin	Astarti	51	40106	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	3425163466
+1798776359	coin	Astarti	51	40106	dungeon.are	+98	loot	cast	corpse of The nasty, old troll	3425163564
+1798776359	coin	Astarti	51	40106	dungeon.are	+2	loot	autoloot	corpse of a giant spider	3425163566
+1798776359	coin	Astarti	51	40106	dungeon.are	+94	loot	cast	corpse of a giant spider	3425163660
+1798776359	cmd	Astarti	51	40106	dungeon.are	fighting	66	3	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The nasty, old troll. // Your tentacle grazes The nasty, old troll. [-6]	-	+
+1798776362	cmd	Astarti	51	40106	dungeon.are	standing	66	0	-	dungeon		Gardens of Rot, floor 4 of 4 at level 51 (14/25 cleared), 136 min left. // Below waits Old Puffcap Grandfather of the Bloom: Fire Enchanted. // This run: +0.6 levels (cap 0), 8313 experience, 65 quest points.	-	+
+1798776362	cmd	Astarti	51	40107	dungeon.are	standing	66	0	-	south		A chamber of puffball heaps //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1798776363	cmd	Astarti	51	40107	dungeon.are	standing	66	0	-	kill	foe	The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack.	-	-
