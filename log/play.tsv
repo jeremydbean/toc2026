@@ -48690,3 +48690,16 @@
 1798847010	cmd	Astarti	53	40090	dungeon.are	standing	30	0	-	east		The foot of the root stair //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.  The	-	+
 1798847011	cmd	Astarti	53	40094	dungeon.are	standing	30	0	-	south		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1798847013	cmd	Astarti	53	40094	dungeon.are	standing	30	0	-	sleep		You go to sleep.	-	-
+1798847315	cmd	Astarti	53	40094	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798847316	cmd	Astarti	53	40094	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798847318	cmd	Astarti	53	40090	dungeon.are	standing	100	0	-	north		The foot of the root stair //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.  The	-	+
+1798847320	cmd	Astarti	53	40091	dungeon.are	standing	100	0	-	north		A slime-slick passage //   Old mining timbers have rotted to sponge, bearded with grey mould. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798847321	cmd	Astarti	53	40091	dungeon.are	standing	100	0	-	kill	foe	Your punch scratches A Dwarven Miner. [-1] // Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner dodges your attack.	-	-
+1798847324	cmd	Astarti	53	40091	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Dwarven Miner! [-74]	-	-
+1798847326	cmd	Astarti	53	40091	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Dwarven Miner! [-54]	-	-
+1798847329	cmd	Astarti	53	40091	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS A Dwarven Miner! [-44]	-	-
+1798847332	cmd	Astarti	53	40091	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind devastates A Dwarven Miner! [-31]	-	-
+1798847335	cmd	Astarti	53	40091	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Dwarven Miner! [-56]	-	-
+1798847338	cmd	Astarti	53	40091	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind decimates A Dwarven Miner! [-27]	-	-
+1798847342	cmd	Astarti	53	40091	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES A Dwarven Miner! [-37]	-	-
+1798847345	cmd	Astarti	53	40091	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** A Dwarven Miner! [-57]	-	-
