@@ -36726,3 +36726,28 @@
 1798771075	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=7 secs=900
 1798771282	cmd	Astarti	51	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798771284	cmd	Astarti	51	40002	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798771286	cmd	Astarti	51	40003	dungeon.are	standing	100	0	-	east		A forest of pale stalks //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798771287	cmd	Astarti	51	40004	dungeon.are	standing	100	0	-	east		A slime-slick passage //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798771289	cmd	Astarti	51	40014	dungeon.are	standing	100	0	-	south		A slime-slick passage //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798771290	cmd	Astarti	51	40014	dungeon.are	standing	100	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0]	-	-
+1798771293	cmd	Astarti	51	40014	dungeon.are	fighting	100	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798771293	cmd	Astarti	51	40014	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle wounds A Dwarven Miner. [-19]	-	+
+1798771297	cmd	Astarti	51	40014	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798771300	cmd	Astarti	51	40014	dungeon.are	fighting	93	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798771300	cmd	Astarti	51	40014	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle ^^^ DESTROYS ^^^ A Dwarven Miner! [-90]	-	+
+1798771304	cmd	Astarti	51	40014	dungeon.are	fighting	91	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle *** DEVASTATES *** A Dwarven Miner! [-71]	-	+
+1798771307	got	Astarti	51	40014	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of A Dwarven Miner
+1798771307	coin	Astarti	51	40014	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397579020
+1798771307	coin	Astarti	51	40014	dungeon.are	+102	loot	cast	corpse of A Dwarven Miner	3397579122
+1798771307	cmd	Astarti	51	40014	dungeon.are	fighting	91	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle devastates A Dwarven Miner! [-31]	-	+
+1798771310	cmd	Astarti	51	40014	dungeon.are	standing	91	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (10/18 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1202 experience, 0 quest points.	-	+
+1798771310	cmd	Astarti	51	40004	dungeon.are	standing	91	0	-	north		A slime-slick passage //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798771310	cmd	Astarti	51	40005	dungeon.are	standing	91	0	-	east		A dripping fungal gallery //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798771312	cmd	Astarti	51	40019	dungeon.are	standing	91	0	-	north		A narrow root-choked crawl //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798771313	cmd	Astarti	51	40005	dungeon.are	standing	91	0	-	south		A dripping fungal gallery //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798771315	cmd	Astarti	51	40005	dungeon.are	standing	91	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798771317	cmd	Astarti	51	40006	dungeon.are	standing	91	0	-	east		A damp, spore-filled cavern //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798771319	cmd	Astarti	51	40007	dungeon.are	standing	91	0	-	east		A chamber of puffball heaps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Something has been dragged through here, leaving a trail of	-	+
+1798771320	cmd	Astarti	51	40008	dungeon.are	standing	92	0	-	east		A tunnel furred with mould //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798771322	cmd	Astarti	51	40013	dungeon.are	standing	92	0	-	north		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798771323	cmd	Astarti	51	40013	dungeon.are	standing	92	0	-	kill	foe	A Dwarven Miner parries your attack. // Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack.	-	-
