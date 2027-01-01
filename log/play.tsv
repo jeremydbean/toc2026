@@ -35146,3 +35146,12 @@
 1798763537	cmd	Astarti	50	40252	dungeon.are	standing	34	0	-	west		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  This is a	-	+
 1798763539	cmd	Astarti	50	40252	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
 1798763875	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=8 secs=900
+1798763881	cmd	Astarti	50	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798763882	cmd	Astarti	50	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798763884	cmd	Astarti	50	40270	dungeon.are	standing	100	0	-	north		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1798763885	cmd	Astarti	50	40271	dungeon.are	standing	100	0	-	north		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798763886	cmd	Astarti	50	40271	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle devastates The Demi-Lich! [-29]	-	+
+1798763889	cmd	Astarti	50	40271	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798763889	cmd	Astarti	50	40271	dungeon.are	fighting	100	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798763890	cmd	Astarti	50	40271	dungeon.are	fighting	100	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures The Demi-Lich. [-15] // Your grasping hands hits The Demi-Lich. [-11]	-	+
+1798763893	cmd	Astarti	50	40271	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches The Demi-Lich. [-4] // Your grasping hands scratches The Demi-Lich. [-1]	-	+
