@@ -36399,3 +36399,55 @@
 1798769937	cmd	Astarti	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798769938	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'plain sabatons'	A) Plain sabatons -- Common, item level 50 // B) Stout sabatons of the Sage -- Magic, item level 43 (worn) //                        A            B	-	+
 1798769939	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 50 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
+1798769941	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'cracked buckler'	A) a Cracked buckler -- Junk, item level 50 // B) a Sturdy kite shield -- Common, item level 45 (worn) //                        A            B	-	+
+1798769942	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'lucky coif'	A) a Lucky coif -- Magic, item level 49 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798769944	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'fine circlet'	A) a Fine circlet -- Common, item level 50 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798769945	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'plain gloves'	A) Plain gloves -- Common, item level 49 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
+1798769947	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'cracked hauberk'	A) a Cracked hauberk -- Junk, item level 49 // B) a Sturdy robe -- Common, item level 46 (worn) //                        A            B	-	+
+1798769948	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'lucky leggings devota'	A) Lucky leggings of Devota -- Magic, item level 49 // B) legguards of Elestair -- Magic, item level 44 (worn) //                        A            B	-	+
+1798769950	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'sound coif'	A) a Sound coif -- Common, item level 48 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798769951	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'battleworn coif'	A) a Battleworn coif -- Junk, item level 49 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798769953	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'plain armguards'	A) Plain armguards -- Common, item level 49 // B) Sound sleeves -- Common, item level 45 (worn) //                        A            B	-	+
+1798769954	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'lucky girdle devota'	A) a Lucky girdle of Devota -- Magic, item level 49 // B) a girdle of the Ox -- Magic, item level 47 (worn) //                        A            B	-	+
+1798769956	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'plain pendant'	A) a Plain pendant -- Common, item level 48 // B) a Lucky torc of Breas -- Magic, item level 45 (worn) //                        A            B	-	+
+1798769957	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'moth-eaten sandals'	A) Moth-eaten sandals -- Junk, item level 48 // B) Stout sabatons of the Sage -- Magic, item level 43 (worn) //                        A            B	-	+
+1798769959	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'arcane amulet'	A) an Arcane amulet -- Magic, item level 48 // B) a Lucky torc of Breas -- Magic, item level 45 (worn) //                        A            B	-	+
+1798769960	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'plain leggings'	A) Plain leggings -- Common, item level 47 // B) legguards of Elestair -- Magic, item level 44 (worn) //                        A            B	-	+
+1798769962	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'cinderweave hood'	A) the Cinderweave hood -- Epic, item level 47 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798769963	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy gauntlets'	A) Sturdy gauntlets -- Common, item level 43 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
+1798769965	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	compare	'rimecrown coif'	A) Rimecrown, a coif -- Rare, item level 42 // B) a Stout coif of Devota -- Magic, item level 47 (worn) //                        A            B	-	+
+1798769966	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	wear	upgrade	You stop using a Stout coif of Devota. // You wear Rimecrown, a coif on your head. // You stop using Rimecrown, a coif.	-	+
+1798769966	item	Astarti	50	39800	dungeon.are	39826	Plain sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39829	a Cracked buckler	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39824	a Lucky coif	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39824	a Fine circlet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39827	Plain gloves	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39823	a Cracked hauberk	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39825	Lucky leggings of Devota	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39824	a Sound coif	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39824	a Battleworn coif	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39828	Plain armguards	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39831	a Lucky girdle of Devota	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39834	a Plain pendant	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39826	Moth-eaten sandals	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39834	an Arcane amulet	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39825	Plain leggings	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	item	Astarti	50	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798769966	coin	Astarti	50	39800	dungeon.are	+14433558	other	salvage	-	3397578120
+1798769966	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 14p 43g 35s 58c.	-	-
+1798769967	cmd	Astarti	50	39800	dungeon.are	standing	100	0	-	aquest	points	Quest Points: 8829	-	-
+1798769969	area	Astarti	50	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	14455	west
+1798769969	cmd	Astarti	50	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798769970	cmd	Astarti	50	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798769971	cmd	Astarti	50	2410	dresden_xmas.are	standing	100	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1798769973	cmd	Astarti	50	2411	dresden_xmas.are	standing	100	0	-	up		It is pitch black ... 	-	-
+1798769974	cmd	Astarti	50	2414	dresden_xmas.are	standing	100	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1798769976	cmd	Astarti	50	2497	dresden_xmas.are	standing	100	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798769977	level	Astarti	51	2497	dresden_xmas.are	50	51	Necro	2	102000	6668	aquest
+1798769977	cmd	Astarti	51	2497	dresden_xmas.are	standing	100	53	-	aquest	buy hero	You raise a level!  Your gain is: 11/1125 hp, 32/3980 m, 8/784 end 2/29 prac. // [INFO] Astarti is now a hero!	-	-
+1798769977	cmd	Astarti	51	2497	dresden_xmas.are	standing	99	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798769978	cmd	Astarti	51	2497	dresden_xmas.are	standing	99	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         90%  cause serious       98%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798769978	cmd	Astarti	51	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798769980	cmd	Astarti	51	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798769981	cmd	Astarti	51	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+

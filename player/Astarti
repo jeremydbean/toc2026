@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798769934
+LogO 1798769978
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 50
+Levl 51
 Tru  70
-Plyd 267701
+Plyd 267745
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -103,8 +103,8 @@ NoteSeq 79
 SkillDamage 658 689 50
 MeleeRatio 740 622
 Scro 22
-Room 39800
-Dungeon 265 1798756716 20817 779 455
+Room 2497
+Dungeon 0 1798756716 20817 779 455
 DRenown 1040 1040 0 20819 4 20817 9 0 0 20819 2974 8 5 1 0 6 1 0 4 1 0 2 150 150 -
 DMastery ember 6
 DMastery void 9
@@ -116,11 +116,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  1114 1114 3948 3948 776 776
-NewGold 613
-NewPlat 3377
-NewCopp 6062
-NewSilv 85
+HMV  1125 1125 3968 3980 784 784
+NewGold 57
+NewPlat 3397
+NewCopp 20
+NewSilv 81
 BankCP 0
 IntTime 1798759774
 IntTotal 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7508 7514 7518 7530 7533 7545 7580-7581 7586 7597-7599 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798769934
+LastOut  1798769978
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -237,8 +237,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 8829
-Exp  100025
+QuestPnts 3829
+Exp  102000
 Act  66812
 AfBy 16777216
 Comm 24576
@@ -267,9 +267,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 27
-Trai 20
+Pos  8
+Prac 29
+Trai 21
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
@@ -279,11 +279,11 @@ ACs -51 -51 -51 -51
 Attr 13 13 13 13 13 9
 AMod -9 3 2 0 2 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Master of the Undead~
+Titl  the Hero of the Fifth Order~
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 973 3907 776
+HMVP 984 3939 784
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -366,8 +366,8 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'weaken'  47  18  -9   1   16777216          0
-AffD 'armor'  46   3 -20  17          0          0
+AffD 'weaken'  47  17  -9   1   16777216          0
+AffD 'armor'  45   2 -20  17          0          0
 End
 
 #O
@@ -539,24 +539,6 @@ Affect -1 43 -1 1 3 0 0
 ExDe stout sabatons sage magic provenance~ Stout sabatons of the Sage, item level 43.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798733186000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 43.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 263), 2026-12-31; serial 1798733287000.
 ~
 End
 
@@ -767,24 +749,6 @@ Spell 1 'word of recall'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain leggings common provenance~ Plain leggings, item level 47.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798756515000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -797,83 +761,6 @@ Cond 100
 Repd 0
 Val  47 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name arcane amulet magic~
-ShD  an Arcane amulet~
-Desc An Arcane amulet lies here.~
-ExtF 64
-Wear -1
-Lev  48
-Cost 1469376
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 48 -1 30 12 0 0
-ExDe arcane amulet magic provenance~ an Arcane amulet, item level 48.
-Quality: magic; made for a mage.
-Found by Astarti on floor 1 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798756757000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten sandals junk~
-ShD  Moth-eaten sandals~
-Desc Moth-eaten sandals lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 48.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 2 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798757969000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain pendant common~
-ShD  a Plain pendant~
-Desc A Plain pendant lies here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain pendant common provenance~ a Plain pendant, item level 48.
-Quality: common; made for a monk.
-Found by Astarti on floor 2 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798759052000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name lucky girdle devota magic~
-ShD  a Lucky girdle of Devota~
-Desc A Lucky girdle of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Affect -1 49 -1 -3 24 0 0
-Affect -1 49 -1 7 12 0 0
-Affect -1 49 -1 1 4 0 0
-ExDe lucky girdle devota magic provenance~ a Lucky girdle of Devota, item level 49.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798759934000.
-~
 End
 
 #O
@@ -895,100 +782,6 @@ ExDe rusted bracer junk provenance~ a Rusted bracer, item level 49.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain armguards common provenance~ Plain armguards, item level 49.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798760274000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn coif junk~
-ShD  a Battleworn coif~
-Desc A Battleworn coif lies here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe battleworn coif junk provenance~ a Battleworn coif, item level 49.
-Quality: junk; made for a cleric.
-Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798760496000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound coif common~
-ShD  a Sound coif~
-Desc A Sound coif lies here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound coif common provenance~ a Sound coif, item level 48.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798759750000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name lucky leggings devota magic~
-ShD  Lucky leggings of Devota~
-Desc Lucky leggings of Devota lie here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Affect -1 49 -1 -3 24 0 0
-Affect -1 49 -1 21 12 0 0
-Affect -1 49 -1 1 4 0 0
-ExDe lucky leggings devota magic provenance~ Lucky leggings of Devota, item level 49.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2026-12-31; serial 1798761237000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked hauberk junk~
-ShD  a Cracked hauberk~
-Desc A Cracked hauberk lies here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked hauberk junk provenance~ a Cracked hauberk, item level 49.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798762302000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1001,24 +794,6 @@ Cond 100
 Repd 0
 Val  49 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain gloves common provenance~ Plain gloves, item level 49.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798762340000.
-~
 End
 
 #O
@@ -1038,98 +813,6 @@ Affect -1 49 -1 30 13 0 0
 ExDe gloves oak magic provenance~ gloves of the Oak, item level 49.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 3 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798763025000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine circlet common~
-ShD  a Fine circlet~
-Desc A Fine circlet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe fine circlet common provenance~ a Fine circlet, item level 50.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798763932000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name lucky coif magic~
-ShD  a Lucky coif~
-Desc A Lucky coif lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-Affect -1 49 -1 -3 24 0 0
-ExDe lucky coif magic provenance~ a Lucky coif, item level 49.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798763289000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked buckler junk~
-ShD  a Cracked buckler~
-Desc A Cracked buckler lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked buckler junk provenance~ a Cracked buckler, item level 50.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798764321000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 50.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798765568000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 50.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Vaults of the Last Vigil (run 265), 2027-01-01; serial 1798766170000.
 ~
 End
 
