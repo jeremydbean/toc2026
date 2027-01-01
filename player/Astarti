@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798783742
+LogO 1798783815
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 281509
+Plyd 281582
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,7 +100,7 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1940 781 52
+SkillDamage 1808 782 52
 MeleeRatio 740 622
 Scro 22
 Room 39800
@@ -116,11 +116,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  1066 1173 3201 4052 792 792
-NewGold 62
-NewPlat 3481
-NewCopp 2717
-NewSilv 65
+HMV  990 1173 3026 4052 792 792
+NewGold 76
+NewPlat 3487
+NewCopp 17
+NewSilv 70
 BankCP 0
 IntTime 1798759774
 IntTotal 0
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3642
+AchKills 3643
 AchQuests 0
 AchDeaths 16
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7508 7512 7514-7515 7518 7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798783742
+LastOut  1798783815
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3952
-Exp  115502
+Exp  115605
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -327,7 +327,7 @@ Sk 75 'shield'
 Sk 75 'shroud'
 Sk 75 'ghostly presence'
 Sk 92 'shock sphere'
-Sk 91 'skeletal hands'
+Sk 92 'skeletal hands'
 Sk 86 'tentacles'
 Sk 75 'trap the soul'
 Sk 100 'vampiric touch'
@@ -369,10 +369,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  51  23 -20  17          0          0
-AffD 'haste'  48  47   4   2    2097152          0
-AffD 'sanctuary'  46  47   0   0        128          0
-AffD 'shield'  40  14 -20  17          0          0
+AffD 'armor'  51  22 -20  17          0          0
+AffD 'haste'  48  46   4   2    2097152          0
+AffD 'sanctuary'  46  46   0   0        128          0
+AffD 'shield'  40  13 -20  17          0          0
 End
 
 #O
@@ -853,155 +853,6 @@ Affect -1 52 -1 -3 24 0 0
 ExDe lucky bracer magic provenance~ a Lucky bracer, item level 52.
 Quality: magic; made for a mage.
 Found by Astarti on floor 4 of Gardens of Rot (run 266), 2027-01-01; serial 1798782397000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy hauberk common~
-ShD  a Sturdy hauberk~
-Desc A Sturdy hauberk lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy hauberk common provenance~ a Sturdy hauberk, item level 52.
-Quality: common; made for a monk.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782534000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain greaves common~
-ShD  Plain greaves~
-Desc Plain greaves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe plain greaves common provenance~ Plain greaves, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782609000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gloves common~
-ShD  Sound gloves~
-Desc Sound gloves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe sound gloves common provenance~ Sound gloves, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782672000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe plain leggings common provenance~ Plain leggings, item level 52.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782716000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name moth-eaten shield junk~
-ShD  a Moth-eaten shield~
-Desc A Moth-eaten shield lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe moth-eaten shield junk provenance~ a Moth-eaten shield, item level 52.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782729000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name girdle elestair magic~
-ShD  a girdle of Elestair~
-Desc A girdle of Elestair lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 15 12 0 0
-ExDe girdle elestair magic provenance~ a girdle of Elestair, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782761000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name arcane belt magic~
-ShD  an Arcane belt~
-Desc An Arcane belt lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 13 12 0 0
-ExDe arcane belt magic provenance~ an Arcane belt, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782782000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name rusted signet junk~
-ShD  a Rusted signet~
-Desc A Rusted signet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted signet junk provenance~ a Rusted signet, item level 52.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of The Cinder Halls (run 267), 2027-01-01; serial 1798782963000.
 ~
 End
 
