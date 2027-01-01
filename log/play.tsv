@@ -35723,3 +35723,34 @@
 1798766651	cmd	Astarti	50	40252	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
 1798766652	cmd	Astarti	50	40252	dungeon.are	standing	99	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798766654	cmd	Astarti	50	40253	dungeon.are	standing	99	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798766655	cmd	Astarti	50	40254	dungeon.are	standing	99	0	-	east		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798766656	cmd	Astarti	50	40255	dungeon.are	standing	99	0	-	east		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798766658	cmd	Astarti	50	40256	dungeon.are	standing	99	0	-	east		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798766659	cmd	Astarti	50	40266	dungeon.are	standing	99	0	-	south		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798766660	cmd	Astarti	50	40267	dungeon.are	standing	99	0	-	south		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1798766661	cmd	Astarti	50	40267	dungeon.are	standing	99	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-121]	-	-
+1798766664	cmd	Astarti	50	40267	dungeon.are	fighting	99	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798766664	cmd	Astarti	50	40267	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798766665	cmd	Astarti	50	40267	dungeon.are	fighting	98	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798766665	cmd	Astarti	50	40267	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the lost soul! [-94]	-	-
+1798766668	cmd	Astarti	50	40267	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-183]	-	-
+1798766671	cmd	Astarti	50	40267	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798766674	cmd	Astarti	50	40267	dungeon.are	fighting	83	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798766677	cmd	Astarti	50	40267	dungeon.are	fighting	80	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-198]	-	-
+1798766680	coin	Astarti	50	40267	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3383144268
+1798766680	coin	Astarti	50	40267	dungeon.are	+96	loot	cast	corpse of the lost soul	3383144364
+1798766680	cmd	Astarti	50	40267	dungeon.are	fighting	79	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-197]	-	+
+1798766683	cmd	Astarti	50	40267	dungeon.are	fighting	77	0	fight	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 49 (19/23 cleared), 54 min left. // Below waits Ilsabet the Bone Abbess: Vampiric. // This run: +2.3 levels (cap 0), 4678 experience, 295 quest points.	-	+
+1798766683	cmd	Astarti	50	40267	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the lost soul! [-84]	-	-
+1798766686	cmd	Astarti	50	40267	dungeon.are	fighting	74	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-150]	-	-
+1798766689	cmd	Astarti	50	40267	dungeon.are	fighting	74	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-166]	-	-
+1798766692	cmd	Astarti	50	40267	dungeon.are	fighting	70	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< the lost soul! [-214]	-	-
+1798766694	coin	Astarti	50	40267	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3383144366
+1798766694	coin	Astarti	50	40267	dungeon.are	+96	loot	cast	corpse of the lost soul	3383144462
+1798766694	cmd	Astarti	50	40267	dungeon.are	fighting	68	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the lost soul! [-114]	-	+
+1798766697	cmd	Astarti	50	40267	dungeon.are	fighting	68	0	fight	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 49 (20/23 cleared), 54 min left. // Below waits Ilsabet the Bone Abbess: Vampiric. // This run: +2.3 levels (cap 0), 4678 experience, 295 quest points.	-	+
+1798766698	cmd	Astarti	50	40267	dungeon.are	fighting	68	0	fight	kill	foe	You do the best you can!	-	-
+1798766698	cmd	Astarti	50	40267	dungeon.are	fighting	68	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798766698	cmd	Astarti	50	40267	dungeon.are	fighting	68	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls A Skeletal Warrior. [-22] // Your grasping hands injures A Skeletal Warrior. [-13]	-	+
+1798766701	cmd	Astarti	50	40267	dungeon.are	fighting	68	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures A Skeletal Warrior. [-16] // Your grasping hands grazes A Skeletal Warrior. [-5]	-	+
+1798766704	cmd	Astarti	50	40267	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind wounds A Skeletal Warrior. [-17]	-	-
