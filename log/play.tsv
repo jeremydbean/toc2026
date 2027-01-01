@@ -39688,3 +39688,8 @@
 1798783192	cmd	Astarti	52	40192	dungeon.are	standing	31	0	-	fill	skin spring	Your container is full.	-	-
 1798783193	cmd	Astarti	52	40192	dungeon.are	standing	31	0	-	sleep		You go to sleep.	-	-
 1798783675	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=9 secs=900
+1798783681	cmd	Astarti	52	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798783682	cmd	Astarti	52	40192	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798783687	cmd	Astarti	52	40192	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798783687	cmd	Astarti	52	40191	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
+1798783689	cmd	Astarti	52	40190	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.  The stair you came down has	-	+
