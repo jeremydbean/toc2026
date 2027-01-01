@@ -36629,3 +36629,17 @@
 1798770303	cmd	Astarti	51	40006	dungeon.are	standing	43	0	-	west		A damp, spore-filled cavern //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1798770304	cmd	Astarti	51	40006	dungeon.are	standing	43	0	-	east		A Dwarven Miner lunges into your path before you can get away! // You dodge A Dwarven Miner's attack.	-	-
 1798770304	cmd	Astarti	51	40006	dungeon.are	fighting	43	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle devastates A Dwarven Miner! [-31]	-	+
+1798770307	cmd	Astarti	51	40006	dungeon.are	fighting	43	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle mauls A Dwarven Miner. [-22]	-	+
+1798770310	cmd	Astarti	51	40006	dungeon.are	fighting	43	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle scratches A Dwarven Miner. [-1]	-	+
+1798770313	cmd	Astarti	51	40006	dungeon.are	fighting	43	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798770317	got	Astarti	51	40006	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of A Dwarven Miner
+1798770317	coin	Astarti	51	40006	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3397578816
+1798770317	coin	Astarti	51	40006	dungeon.are	+100	loot	cast	corpse of A Dwarven Miner	3397578916
+1798770317	cmd	Astarti	51	40006	dungeon.are	fighting	42	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Dwarven Miner. // Your tentacle maims A Dwarven Miner! [-34]	-	+
+1798770320	cmd	Astarti	51	40006	dungeon.are	standing	42	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 51 (8/18 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 912 experience, 0 quest points.	-	+
+1798770320	cmd	Astarti	51	40005	dungeon.are	standing	42	0	-	west		A dripping fungal gallery //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798770320	cmd	Astarti	51	40004	dungeon.are	standing	42	0	-	west		A slime-slick passage //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798770321	cmd	Astarti	51	40003	dungeon.are	standing	42	0	-	west		A forest of pale stalks //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798770322	cmd	Astarti	51	40002	dungeon.are	standing	42	0	-	west		A Healing Room //   Every step raises a puff of drifting spores that glitter in the dark.  The // air is warm and wet, thick with a sweet, rotten smell.  This is a healing	-	+
+1798770324	cmd	Astarti	51	40002	dungeon.are	standing	42	0	-	fill	skin spring	Your container is full.	-	-
+1798770325	cmd	Astarti	51	40002	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
