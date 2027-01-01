@@ -46740,3 +46740,25 @@
 1798838462	cmd	Astarti	53	40036	dungeon.are	fighting	95	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits The nasty, old troll. [-12] // The nasty, old troll is DEAD!!	-	+
 1798838465	cmd	Astarti	53	40036	dungeon.are	standing	95	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (7/19 cleared), 164 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2084 experience, 16 quest points.	-	+
 1798838465	cmd	Astarti	53	40037	dungeon.are	standing	95	0	-	north		A cavern of ripe puffballs //   Something has been dragged through here, leaving a trail of crushed caps. // Old mining timbers have rotted to sponge, bearded with grey mould.  The	-	+
+1798838465	cmd	Astarti	53	40037	dungeon.are	standing	94	0	-	north		Alas, you cannot go that way.	-	-
+1798838467	cmd	Astarti	53	40037	dungeon.are	standing	94	0	-	unlock	east	*Click*	-	-
+1798838467	cmd	Astarti	53	40037	dungeon.are	standing	94	0	-	open	east	Ok.	-	-
+1798838467	cmd	Astarti	53	40038	dungeon.are	standing	94	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You injure yourself. [-13] // A sealed spore cellar	-	+
+1798838468	cmd	Astarti	53	40038	dungeon.are	standing	93	0	-	unlock	chest	*Click*	-	-
+1798838469	cmd	Astarti	53	40038	dungeon.are	standing	93	0	-	open	chest	Ok.	-	-
+1798838469	got	Astarti	53	40038	dungeon.are	39824	a Lucky hood of the Ox	armor	53	28662612	get	an iron-bound chest
+1798838469	coin	Astarti	53	40038	dungeon.are	+42990000	loot	get	an iron-bound chest	3869106908
+1798838469	cmd	Astarti	53	40038	dungeon.are	standing	93	0	-	get	all chest	You get a Lucky hood of the Ox from an iron-bound chest. // Upgrade: +6% toughness over an empty slot. // You get 4299 gold coins from an iron-bound chest.	-	-
+1798838469	cmd	Astarti	53	40038	dungeon.are	standing	93	0	-	wear	'lucky hood ox'	You wear a Lucky hood of the Ox on your head.	-	-
+1798838470	cmd	Astarti	53	40038	dungeon.are	standing	93	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798838472	cmd	Astarti	53	40037	dungeon.are	standing	93	0	-	west		A cavern of ripe puffballs //   Something has been dragged through here, leaving a trail of crushed caps. // Old mining timbers have rotted to sponge, bearded with grey mould.  The	-	+
+1798838474	cmd	Astarti	53	40036	dungeon.are	standing	92	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A grotto of giant toadstools	-	+
+1798838475	cmd	Astarti	53	40035	dungeon.are	standing	91	0	-	east		A bend of rotting timbers //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Clusters of tiny luminous mushrooms make a field of faint green	-	+
+1798838476	cmd	Astarti	53	40034	dungeon.are	standing	91	0	-	east		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798838477	cmd	Astarti	53	40039	dungeon.are	standing	91	0	-	east		A dripping fungal gallery //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798838479	cmd	Astarti	53	40040	dungeon.are	standing	91	0	-	east		A dripping fungal gallery //   The air is warm and wet, thick with a sweet, rotten smell.  Pale threads // of fungus web the walls and creak softly when touched.	-	+
+1798838480	cmd	Astarti	53	40041	dungeon.are	standing	91	0	-	east		A narrow root-choked crawl //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798838481	cmd	Astarti	53	40041	dungeon.are	standing	91	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack. // Your punch misses A Dwarven Miner. [-0]	-	-
+1798838484	cmd	Astarti	53	40041	dungeon.are	fighting	91	0	fight	cast	'shock sphere'	You lost your concentration.	-	-
+1798838487	cmd	Astarti	53	40041	dungeon.are	fighting	91	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-119]	-	-
+1798838490	cmd	Astarti	53	40041	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-88]	-	-
