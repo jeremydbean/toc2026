@@ -45037,3 +45037,25 @@
 1798809171	moved	-	0	0	-	1225	herb	35	a sprig of angelica	86422	0	5112	drow1.are	9647	newthalo.are
 1798809174	cmd	Astarti	53	40197	dungeon.are	fighting	73	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere === OBLITERATES === a Giant! [-148]	-	-
 1798809177	cmd	Astarti	53	40197	dungeon.are	fighting	70	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a Giant! [-213]	-	-
+1798809180	cmd	Astarti	53	40197	dungeon.are	fighting	70	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a Giant! [-183]	-	-
+1798809183	coin	Astarti	53	40197	dungeon.are	+2	loot	autoloot	corpse of a Giant	3783144008
+1798809183	coin	Astarti	53	40197	dungeon.are	+104	loot	cast	corpse of a Giant	3783144112
+1798809183	cmd	Astarti	53	40197	dungeon.are	fighting	68	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a Giant! [-96]	-	+
+1798809186	cmd	Astarti	53	40197	dungeon.are	standing	68	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 53 (4/17 cleared), 189 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798809186	cmd	Astarti	53	40197	dungeon.are	standing	68	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798809186	cmd	Astarti	53	40203	dungeon.are	standing	68	0	-	east		A wide grotto //   The floor is slick with mud and the droppings of bats.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798809187	cmd	Astarti	53	40203	dungeon.are	standing	68	0	-	kill	foe	Your punch scratches a Giant. [-1] // A Giant parries your attack. // A Giant dodges your attack.	-	-
+1798809190	cmd	Astarti	53	40203	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind hits a Giant. [-10]	-	-
+1798809193	cmd	Astarti	53	40203	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch a Giant and devour his life force. // Your touch mauls a Giant. [-24]	-	-
+1798809196	cmd	Astarti	53	40203	dungeon.are	fighting	69	0	fight	cast	'cause serious'	Your spell grazes a Giant. [-7]	-	-
+1798809198	cmd	Astarti	53	40203	dungeon.are	fighting	67	0	fight	cast	'chill touch'	A Giant turns blue and shivers. // Your chilling touch grazes a Giant. [-7]	-	-
+1798809201	cmd	Astarti	53	40203	dungeon.are	fighting	67	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain mauls a Giant. [-21]	-	-
+1798809204	cmd	Astarti	53	40203	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch a Giant and devour his life force. // Your touch mauls a Giant. [-22]	-	-
+1798809207	cmd	Astarti	53	40203	dungeon.are	fighting	69	0	fight	cast	'vampiric touch'		-	-
+1798809210	cmd	Astarti	53	40203	dungeon.are	fighting	66	0	fight	cast	'cause light'	Your spell scratches a Giant. [-2]	-	-
+1798809213	cmd	Astarti	53	40203	dungeon.are	fighting	66	0	fight	cast	'energy drain'		-	-
+1798809216	cmd	Astarti	53	40203	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'		-	-
+1798809216	moved	-	0	0	-	1228	component	88	a vial of green slime	86400	0	607	ofcol.are	8905	grove.are
+1798809216	moved	-	0	0	-	1227	herb	37	a sprig of catnip	86400	0	29025	korzath1.are	29545	lud.are
+1798809216	moved	-	0	0	-	1226	herb	41	a sprig of mistletoe	86400	0	29070	korzath1.are	9332	galaxy.are
+1798809219	cmd	Astarti	53	40203	dungeon.are	fighting	64	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain DISEMBOWELS a Giant! [-42]	-	-
