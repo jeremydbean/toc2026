@@ -39730,3 +39730,45 @@
 1798783738	cmd	Astarti	52	40201	dungeon.are	fighting	91	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the Great Red Dragon. [-9] // Your grasping hands DISEMBOWELS the Great Red Dragon! [-43]	-	+
 1798783741	cmd	Astarti	52	40201	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls the Great Red Dragon. [-23] // Your grasping hands decimates the Great Red Dragon! [-28]	-	+
 1798783743	cmd	Astarti	52	40201	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the Great Red Dragon. [-1] // Your grasping hands DISMEMBERS the Great Red Dragon! [-46]	-	+
+1798783746	cmd	Astarti	52	40201	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
+1798783749	cmd	Astarti	52	40201	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind devastates the Great Red Dragon! [-31]	-	-
+1798783752	cmd	Astarti	52	40201	dungeon.are	fighting	87	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the Great Red Dragon. [-17] // Your grasping hands scratches the Great Red Dragon. [-3]	-	+
+1798783755	cmd	Astarti	52	40201	dungeon.are	fighting	87	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the Great Red Dragon. [-19] // Your grasping hands scratches the Great Red Dragon. [-3]	-	+
+1798783758	cmd	Astarti	52	40201	dungeon.are	fighting	85	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the Great Red Dragon. [-19] // Your grasping hands DISMEMBERS the Great Red Dragon! [-48]	-	+
+1798783761	cmd	Astarti	52	40201	dungeon.are	fighting	85	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the Great Red Dragon. [-3] // Your grasping hands injures the Great Red Dragon. [-16]	-	+
+1798783764	cmd	Astarti	52	40201	dungeon.are	fighting	84	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the Great Red Dragon. [-10] // Your grasping hands hits the Great Red Dragon. [-12]	-	+
+1798783767	skill	Astarti	52	40201	dungeon.are	skeletal hands	91	92	success	cast
+1798783767	cmd	Astarti	52	40201	dungeon.are	fighting	84	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the Great Red Dragon! [-26] // Your grasping hands hits the Great Red Dragon. [-9]	-	+
+1798783770	cmd	Astarti	52	40201	dungeon.are	fighting	84	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the Great Red Dragon. [-8] // Your grasping hands grazes the Great Red Dragon. [-8]	-	+
+1798783773	coin	Astarti	52	40201	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	3481629219
+1798783773	coin	Astarti	52	40201	dungeon.are	+98	loot	cast	corpse of the Great Red Dragon	3481629317
+1798783773	cmd	Astarti	52	40201	dungeon.are	fighting	84	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures the Great Red Dragon. [-15] // Your grasping hands decimates the Great Red Dragon! [-28]	-	+
+1798783776	cmd	Astarti	52	40201	dungeon.are	standing	84	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 52 (7/16 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3330 experience, 16 quest points.	-	+
+1798783776	cmd	Astarti	52	40201	dungeon.are	standing	84	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798783776	cmd	Astarti	52	40200	dungeon.are	standing	84	0	-	north		A smoking corridor //   The stink of sulphur hangs heavy here.  The stone underfoot is warm, and // in places hot to the touch.  Vents in the floor hiss with scalding steam;	-	+
+1798783778	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798783781	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	compare	'rusted signet'	A) a Rusted signet -- Junk, item level 52 // B) a Stout band of Branani -- Magic, item level 43 (worn) //                        A            B	-	+
+1798783782	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	compare	'arcane belt'	A) an Arcane belt -- Magic, item level 52 // B) Oakcinch, a sash -- Rare, item level 51 (worn) //                        A            B	-	+
+1798783784	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	compare	'girdle elestair'	A) a girdle of Elestair -- Magic, item level 52 // B) Oakcinch, a sash -- Rare, item level 51 (worn) //                        A            B	-	+
+1798783785	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	compare	'moth-eaten shield'	A) a Moth-eaten shield -- Junk, item level 52 // B) a Sturdy kite shield -- Common, item level 45 (worn) //                        A            B	-	+
+1798783787	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	compare	'sound gloves'	A) Sound gloves -- Common, item level 52 // B) gloves of the Oak -- Magic, item level 49 (worn) //                        A            B	-	+
+1798783788	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	compare	'plain greaves'	A) Plain greaves -- Common, item level 52 // B) legguards of Elestair -- Magic, item level 44 (worn) //                        A            B	-	+
+1798783790	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	compare	'sturdy hauberk'	A) a Sturdy hauberk -- Common, item level 52 // B) a Sturdy robe -- Common, item level 46 (worn) //                        A            B	-	+
+1798783791	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798783792	item	Astarti	52	39800	dungeon.are	39833	a Rusted signet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	item	Astarti	52	39800	dungeon.are	39831	an Arcane belt	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	item	Astarti	52	39800	dungeon.are	39831	a girdle of Elestair	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	item	Astarti	52	39800	dungeon.are	39829	a Moth-eaten shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	item	Astarti	52	39800	dungeon.are	39825	Plain leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	item	Astarti	52	39800	dungeon.are	39827	Sound gloves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	item	Astarti	52	39800	dungeon.are	39825	Plain greaves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	item	Astarti	52	39800	dungeon.are	39823	a Sturdy hauberk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798783792	coin	Astarti	52	39800	dungeon.are	+6887700	other	salvage	-	3488517017
+1798783792	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 6p 88g 77s.	-	-
+1798783792	cmd	Astarti	52	39800	dungeon.are	standing	83	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798783792	area	Astarti	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1277	walkto
+1798783799	coin	Astarti	52	4208	dresden_xmas.are	-750000	spent	heal	-	3487767017
+1798783799	cmd	Astarti	52	4208	dresden_xmas.are	standing	83	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798783803	cmd	Astarti	52	4207	dresden_xmas.are	standing	83	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798783804	cmd	Astarti	52	4202	dresden_xmas.are	standing	83	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798783805	cmd	Astarti	52	4201	dresden_xmas.are	standing	83	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
