@@ -37298,3 +37298,60 @@
 1798774636	cmd	Astarti	51	40032	dungeon.are	fighting	35	0	fight	time		It is 3 o'clock pm, Day of Thunder, 17th the Month of Nature. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Fri Jan  1 03:37:16 2027	-	+
 1798774636	cmd	Astarti	51	40032	dungeon.are	fighting	35	0	fight	cast	'dust devil'	Your shrieking wind scratches Quillon the Hungering. [-1]	-	-
 1798774639	cmd	Astarti	51	40032	dungeon.are	fighting	35	0	fight	cast	'vampiric touch'	You touch Quillon the Hungering and devour his life force. // Your touch devastates Quillon the Hungering! [-32]	-	-
+1798774642	cmd	Astarti	51	40032	dungeon.are	fighting	37	0	fight	cast	'vampiric touch'		-	-
+1798774645	cmd	Astarti	51	40033	dungeon.are	fighting	33	0	fight	flee		A slime-slick passage //   The floor is soft and gives underfoot, like walking on a wet sponge. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798774645	cmd	Astarti	51	40033	dungeon.are	standing	33	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 51 (4/28 cleared), 165 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798774646	cmd	Astarti	51	39800	dungeon.are	standing	33	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798774650	cmd	Astarti	51	39800	dungeon.are	standing	33	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798774650	area	Astarti	51	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	128	walkto
+1798774651	rare-seen	Astarti	51	2401	dresden_xmas.are	hermie	98	1902	arrive
+1798774651	rare-seen	Astarti	51	2401	dresden_xmas.are	holiday-boss	29911	1903	arrive
+1798774653	cmd	Astarti	51	2401	dresden_xmas.are	standing	33	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You feel righteous.	-	+
+1798774655	rare-passed	Astarti	51	4649	dresden_xmas.are	hermie	98	1902	4	left
+1798774655	rare-passed	Astarti	51	4649	dresden_xmas.are	holiday-boss	29911	1903	4	left
+1798774655	cmd	Astarti	51	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798774656	area	Astarti	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	6	east
+1798774656	cmd	Astarti	51	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798774658	cmd	Astarti	51	40033	dungeon.are	standing	100	0	-	dungeon	return	You step back through your portal. // A slime-slick passage //   The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1798774661	cmd	Astarti	51	40034	dungeon.are	standing	100	0	-	east		A hall of shelf fungus //   The air is warm and wet, thick with a sweet, rotten smell.  Pale threads // of fungus web the walls and creak softly when touched.	-	+
+1798774662	cmd	Astarti	51	40035	dungeon.are	standing	100	0	-	east		A hall of shelf fungus //   Something has been dragged through here, leaving a trail of crushed caps. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1798774663	got	Astarti	51	40035	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39824	Rimecrown, a coif	armor	42	2571408	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	3138	a buffalo water skin	drink container	0	48	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39833	a Stout band of Branani	armor	43	1316316	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39837	a draught of second wind	potion	43	329079	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39834	a Lucky pendant of the Oak	armor	43	1316316	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39826	Stout sabatons of the Sage	armor	43	1316316	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39825	legguards of Elestair	armor	44	1346928	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39828	Sound sleeves	armor	45	688770	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39829	a Sturdy kite shield	armor	45	688770	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39834	a Lucky torc of Breas	armor	45	1377540	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39823	a Sturdy robe	armor	46	704076	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39934	a flawless topaz	treasure	24	1224960	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39830	a Superior cloak of the Sage	armor	46	1408152	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39831	a girdle of the Ox	armor	47	1438764	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39824	the Cinderweave hood	armor	47	4316292	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39824	a Stout coif of Devota	armor	47	1438764	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39832	a Rusted bracer	armor	49	749994	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39837	a draught of second wind	potion	49	374997	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39827	gloves of the Oak	armor	49	1499988	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39828	Arcane sleeves of Devota	armor	51	27581004	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39837	a draught of deep mana	potion	51	6895251	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39832	a Sound bracer	armor	51	13790502	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39834	a Fine torc	armor	51	13790502	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39825	Frayed greaves	armor	51	13790502	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39800	a tarnished vault key	key	1	0	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39831	Oakcinch, a sash	armor	51	55162008	own-corpse	corpse of Astarti
+1798774663	got	Astarti	51	40035	dungeon.are	39837	a draught of deep mana	potion	51	6895251	own-corpse	corpse of Astarti
+1798774663	cmd	Astarti	51	40035	dungeon.are	standing	100	0	-	get	all corpse	You get a loaf of hearth bread from corpse of Astarti. // You get a loaf of hearth bread from corpse of Astarti. // You get a loaf of hearth bread from corpse of Astarti.	-	+
+1798774663	cmd	Astarti	51	40035	dungeon.are	standing	100	0	-	wear	all	You wear Oakcinch, a sash about your waist. // You wear Frayed greaves on your legs. // You wear a Fine torc around your neck.	-	+
+1798774664	cmd	Astarti	51	40035	dungeon.are	standing	89	0	-	wear	upgrade	You stop using a Fine torc. // You wear a Lucky pendant of the Oak around your neck. // You stop using Frayed greaves.	-	+
+1798774665	cmd	Astarti	51	40035	dungeon.are	standing	87	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0]	-	-
+1798774668	cmd	Astarti	51	40035	dungeon.are	fighting	85	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798774668	cmd	Astarti	51	40035	dungeon.are	fighting	85	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-101]	-	-
