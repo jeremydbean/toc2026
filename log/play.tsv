@@ -43857,3 +43857,16 @@
 1798805075	moved	-	0	0	-	1065	herb	45	a sarsaparilla vine	86483	3	2429	dresden_xmas.are	5824	mid_ruin.are
 1798805135	moved	-	0	0	-	1071	component	64	a manticore's spine	86439	0	1589	gnome.are	10030	glitter.are
 1798805135	moved	-	0	0	-	1070	herb	38	a foxglove flower	86439	0	29108	korzath1.are	9996	valhalla.are
+1798805142	cmd	Astarti	53	40101	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798805143	cmd	Astarti	53	40101	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798805145	cmd	Astarti	53	40100	dungeon.are	standing	100	0	-	west		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.  Old	-	+
+1798805147	cmd	Astarti	53	40099	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  Roots	-	+
+1798805148	cmd	Astarti	53	40098	dungeon.are	standing	100	0	-	south		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798805149	cmd	Astarti	53	40097	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1798805151	cmd	Astarti	53	40097	dungeon.are	fighting	96	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ansel the Gravewalker. // Your tentacle *** DEVASTATES *** Ansel the Gravewalker! [-71]	-	+
+1798805154	cmd	Astarti	53	40097	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798805157	cmd	Astarti	53	40097	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ansel the Gravewalker. // Your tentacle devastates Ansel the Gravewalker! [-32]	-	+
+1798805160	coin	Astarti	53	40097	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	3684996738
+1798805160	coin	Astarti	53	40097	dungeon.are	+100	loot	cast	corpse of The Demi-Lich	3684996838
+1798805160	cmd	Astarti	53	40097	dungeon.are	fighting	87	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ansel the Gravewalker. // Your tentacle hits Ansel the Gravewalker. [-9]	-	+
+1798805163	cmd	Astarti	53	40097	dungeon.are	fighting	85	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ansel the Gravewalker. // Your tentacle grazes Ansel the Gravewalker. [-6]	-	+
