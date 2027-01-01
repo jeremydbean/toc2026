@@ -46243,3 +46243,9 @@
 1798834262	cmd	Astarti	53	40004	dungeon.are	sleeping	46	0	-	restore	self		-	-
 1798834264	cmd	Astarti	53	40004	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798834265	cmd	Astarti	53	40004	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798834267	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	west		The foot of the root stair //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798834268	cmd	Astarti	53	40002	dungeon.are	standing	100	0	-	south		A hall of shelf fungus //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798834270	cmd	Astarti	53	40002	dungeon.are	standing	100	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack.	-	-
+1798834272	cmd	Astarti	53	40002	dungeon.are	fighting	96	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798834273	cmd	Astarti	53	40002	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-163]	-	-
+1798834276	cmd	Astarti	53	40002	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere === OBLITERATES === A Dwarven Miner! [-138]	-	-
