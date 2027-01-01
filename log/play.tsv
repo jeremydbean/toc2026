@@ -44285,3 +44285,49 @@
 1798806112	cmd	Astarti	53	40160	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798806112	cmd	Astarti	53	40160	dungeon.are	standing	100	0	-	look		The foot of the scree //   The walls are scored with claw marks, some of them fresh.  Veins of pale // quartz catch what little light there is.  The way you came in is a slope	-	+
 1798806114	cmd	Astarti	53	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798806116	cmd	Astarti	53	40161	dungeon.are	standing	100	0	-	east		A Healing Room //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.  This is a healing room.	-	+
+1798806117	cmd	Astarti	53	40161	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798806118	cmd	Astarti	53	40162	dungeon.are	standing	100	0	-	south		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1798806119	cmd	Astarti	53	40162	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle hits An iron golem. [-12]	-	+
+1798806122	cmd	Astarti	53	40162	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle decimates An iron golem! [-26]	-	+
+1798806125	cmd	Astarti	53	40162	dungeon.are	fighting	95	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798806125	cmd	Astarti	53	40162	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits An iron golem. [-9] // Your grasping hands scratches An iron golem. [-3]	-	+
+1798806128	cmd	Astarti	53	40162	dungeon.are	fighting	93	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798806128	cmd	Astarti	53	40162	dungeon.are	fighting	93	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798806128	cmd	Astarti	53	40162	dungeon.are	fighting	93	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798806129	cmd	Astarti	53	40162	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** An iron golem! [-61]	-	-
+1798806132	got	Astarti	53	40162	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of An iron golem
+1798806132	coin	Astarti	53	40162	dungeon.are	+2	loot	autoloot	corpse of An iron golem	3740151828
+1798806132	coin	Astarti	53	40162	dungeon.are	+98	loot	cast	corpse of An iron golem	3740151926
+1798806132	cmd	Astarti	53	40162	dungeon.are	fighting	92	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle ^^^ DESTROYS ^^^ An iron golem! [-85]	-	+
+1798806135	cmd	Astarti	53	40162	dungeon.are	standing	92	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798806135	cmd	Astarti	53	40162	dungeon.are	standing	92	0	-	cast	'tentacles' foe	You call forth the power of the earth!	-	-
+1798806140	cmd	Astarti	53	40162	dungeon.are	standing	92	0	-	kill	foe	They aren't here.	-	-
+1798806142	cmd	Astarti	53	40163	dungeon.are	standing	92	0	-	east		A low winding tunnel //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1798806143	cmd	Astarti	53	40163	dungeon.are	standing	92	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle injures a goblin captain. [-13]	-	+
+1798806146	cmd	Astarti	53	40163	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle MASSACRES a goblin captain! [-52]	-	+
+1798806149	cmd	Astarti	53	40163	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a goblin captain. [-8] // Your grasping hands scratches a goblin captain. [-1]	-	+
+1798806152	cmd	Astarti	53	40163	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** a goblin captain! [-60]	-	-
+1798806154	got	Astarti	53	40163	dungeon.are	39832	a Fine armband	armor	53	14331306	autoloot	corpse of a goblin captain
+1798806154	coin	Astarti	53	40163	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	3740151928
+1798806154	coin	Astarti	53	40163	dungeon.are	+100	loot	cast	corpse of a goblin captain	3740152028
+1798806154	cmd	Astarti	53	40163	dungeon.are	fighting	92	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle wounds a goblin captain. [-19]	-	+
+1798806157	cmd	Astarti	53	40163	dungeon.are	standing	92	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798806158	cmd	Astarti	53	40164	dungeon.are	standing	92	0	-	south		A bat-haunted gallery //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798806158	cmd	Astarti	53	40164	dungeon.are	standing	92	0	-	south		Alas, you cannot go that way.	-	-
+1798806159	cmd	Astarti	53	40164	dungeon.are	standing	92	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle hits An iron golem. [-10]	-	+
+1798806162	cmd	Astarti	53	40164	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-78]	-	+
+1798806164	cmd	Astarti	53	40164	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle *** DEVASTATES *** An iron golem! [-79]	-	+
+1798806167	cmd	Astarti	53	40164	dungeon.are	fighting	85	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle scratches An iron golem. [-3]	-	+
+1798806170	got	Astarti	53	40164	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of An iron golem
+1798806170	coin	Astarti	53	40164	dungeon.are	+2	loot	autoloot	corpse of An iron golem	3740152030
+1798806170	coin	Astarti	53	40164	dungeon.are	+104	loot	cast	corpse of An iron golem	3740152134
+1798806170	cmd	Astarti	53	40164	dungeon.are	fighting	85	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle hits An iron golem. [-11]	-	+
+1798806173	cmd	Astarti	53	40164	dungeon.are	standing	85	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 53 (3/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 334 experience, 0 quest points.	-	+
+1798806173	cmd	Astarti	53	40165	dungeon.are	standing	85	0	-	east		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798806176	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=3 picked=0 passed=3 cleared=0 rare=1 mobs_seen=38 mobs_fought=5 secs=900
+1798806179	refused	Astarti	53	40165	dungeon.are	fighting	75	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798806179	cmd	Astarti	53	40165	dungeon.are	fighting	75	0	fight	kill	foe	You do the best you can!	-	-
+1798806180	cmd	Astarti	53	40165	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle mauls An iron golem. [-22]	-	+
+1798806182	cmd	Astarti	53	40165	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle maims An iron golem! [-36]	-	+
+1798806185	cmd	Astarti	53	40165	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An iron golem. // Your tentacle MANGLES An iron golem! [-53]	-	+
