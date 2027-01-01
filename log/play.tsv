@@ -41613,3 +41613,29 @@
 1798793279	cmd	Astarti	52	40004	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
 1798793285	cmd	Astarti	52	40004	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798793286	cmd	Astarti	52	40005	dungeon.are	standing	100	0	-	west		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  Faded paintings of // mourners walk in procession along the plaster.	-	+
+1798793287	cmd	Astarti	52	40006	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798793288	cmd	Astarti	52	40007	dungeon.are	standing	100	0	-	south		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.  A faint draught	-	+
+1798793290	cmd	Astarti	52	40008	dungeon.are	standing	100	0	-	south		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798793291	cmd	Astarti	52	40009	dungeon.are	standing	100	0	-	south		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798793292	cmd	Astarti	52	40009	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798793292	cmd	Astarti	52	40009	dungeon.are	fighting	98	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches The Demi-Lich. [-2] // Your grasping hands wounds The Demi-Lich. [-17]	-	+
+1798793295	skill	Astarti	52	40009	dungeon.are	skeletal hands	94	95	success	cast
+1798793295	cmd	Astarti	52	40009	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims The Demi-Lich! [-33] // Your grasping hands hits The Demi-Lich. [-12]	-	+
+1798793298	cmd	Astarti	52	40009	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches The Demi-Lich. [-4] // Your grasping hands grazes The Demi-Lich. [-8]	-	+
+1798793302	cmd	Astarti	52	40009	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches The Demi-Lich. [-2] // Your grasping hands injures The Demi-Lich. [-14]	-	+
+1798793305	cmd	Astarti	52	40009	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures The Demi-Lich. [-15] // Your grasping hands MASSACRES The Demi-Lich! [-52]	-	+
+1798793308	cmd	Astarti	52	40009	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISEMBOWELS The Demi-Lich! [-41] // Your grasping hands decimates The Demi-Lich! [-26]	-	+
+1798793311	cmd	Astarti	52	40009	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds The Demi-Lich. [-17] // Your grasping hands injures The Demi-Lich. [-14]	-	+
+1798793314	cmd	Astarti	52	40009	dungeon.are	fighting	87	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures The Demi-Lich. [-15] // Your grasping hands wounds The Demi-Lich. [-19]	-	+
+1798793317	cmd	Astarti	52	40009	dungeon.are	fighting	86	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches The Demi-Lich. [-2] // Your grasping hands DISEMBOWELS The Demi-Lich! [-44]	-	+
+1798793320	got	Astarti	52	40009	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of The Demi-Lich
+1798793320	got	Astarti	52	40009	dungeon.are	39829	a Plain kite shield	armor	52	14060904	autoloot	corpse of The Demi-Lich
+1798793320	got	Astarti	52	40009	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	autoloot	corpse of The Demi-Lich
+1798793320	got	Astarti	52	40009	dungeon.are	39838	a scroll of plain sight	scroll	52	7030452	autoloot	corpse of The Demi-Lich
+1798793320	coin	Astarti	52	40009	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	3544391294
+1798793320	coin	Astarti	52	40009	dungeon.are	+98	loot	cast	corpse of The Demi-Lich	3544391392
+1798793320	cmd	Astarti	52	40009	dungeon.are	fighting	84	2	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The Demi-Lich! [-58] // The Demi-Lich is DEAD!! // You receive 100 experience points.	-	+
+1798793323	cmd	Astarti	52	40009	dungeon.are	standing	84	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (7/20 cleared), 219 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 837 experience, 0 quest points.	-	+
+1798793323	got	Astarti	52	40009	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798793323	cmd	Astarti	52	40009	dungeon.are	standing	84	0	-	get	key	You get a tarnished vault key.	-	-
+1798793323	cmd	Astarti	52	40009	dungeon.are	standing	84	0	-	recite	sight 'gloomguard armguards'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: -2 save vs spell. // Gloomguard armguards	-	+
