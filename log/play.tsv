@@ -47524,3 +47524,31 @@
 1798841338	cmd	Astarti	53	40062	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
 1798841532	cmd	Astarti	53	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798841533	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798841538	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798841542	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798841543	cmd	Astarti	53	40063	dungeon.are	standing	100	0	-	south		A hall of shelf fungus //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798841544	cmd	Astarti	53	40064	dungeon.are	standing	100	0	-	south		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1798841545	cmd	Astarti	53	40065	dungeon.are	standing	100	0	-	west		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798841547	cmd	Astarti	53	40065	dungeon.are	standing	100	0	-	kill	foe	Your punch misses A Dwarven Miner. [-0] // Your punch misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack.	-	-
+1798841550	cmd	Astarti	53	40065	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-113]	-	-
+1798841552	cmd	Astarti	53	40065	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere === OBLITERATES === A Dwarven Miner! [-150]	-	-
+1798841555	cmd	Astarti	53	40065	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-101]	-	-
+1798841558	cmd	Astarti	53	40065	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Dwarven Miner! [-99]	-	-
+1798841561	cmd	Astarti	53	40065	dungeon.are	fighting	90	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere === OBLITERATES === A Dwarven Miner! [-131]	-	-
+1798841565	cmd	Astarti	53	40065	dungeon.are	fighting	87	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-163]	-	-
+1798841568	cmd	Astarti	53	40065	dungeon.are	fighting	87	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-154]	-	-
+1798841571	cmd	Astarti	53	40065	dungeon.are	fighting	87	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-186]	-	-
+1798841574	got	Astarti	53	40065	dungeon.are	39828	Plain sleeves	armor	53	14331306	autoloot	corpse of A Dwarven Miner
+1798841574	got	Astarti	53	40065	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1798841574	coin	Astarti	53	40065	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	3912098484
+1798841574	coin	Astarti	53	40065	dungeon.are	+106	loot	cast	corpse of A Dwarven Miner	3912098590
+1798841574	cmd	Astarti	53	40065	dungeon.are	fighting	87	2	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Dwarven Miner and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Dwarven Miner! [-166]	-	+
+1798841577	cmd	Astarti	53	40065	dungeon.are	standing	87	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (4/23 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4158 experience, 38 quest points.	-	+
+1798841578	cmd	Astarti	53	40065	dungeon.are	standing	87	0	-	wear	'plain sleeves'	You wear Plain sleeves on your arms.	-	-
+1798841578	cmd	Astarti	53	40065	dungeon.are	standing	87	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798841578	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	north		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798841580	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	cast	'moonbeam' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798841580	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	kill	foe	Your punch misses a giant spider. [-0] // Your punch misses a giant spider. [-0] // Your punch misses a giant spider. [-0]	-	-
+1798841583	cmd	Astarti	53	40066	dungeon.are	fighting	87	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798841583	cmd	Astarti	53	40066	dungeon.are	fighting	87	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798841583	cmd	Astarti	53	40066	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind maims a giant spider! [-35]	-	-
