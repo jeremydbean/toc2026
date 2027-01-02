@@ -51838,3 +51838,34 @@
 1798862201	cmd	Astarti	54	40192	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
 1798862514	cmd	Astarti	54	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798862515	cmd	Astarti	54	40192	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798862517	cmd	Astarti	54	40191	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.  A shrine of pale	-	+
+1798862518	cmd	Astarti	54	40191	dungeon.are	standing	100	0	-	kill	foe	Your crush misses the carnivorous whale. [-0] // The carnivorous whale dodges your attack.	-	-
+1798862521	cmd	Astarti	54	40191	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798862521	cmd	Astarti	54	40191	dungeon.are	fighting	97	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798862522	cmd	Astarti	54	40191	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the carnivorous whale! [-25] // Your grasping hands MUTILATES the carnivorous whale! [-39]	-	+
+1798862525	cmd	Astarti	54	40191	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the carnivorous whale. [-1] // Your grasping hands injures the carnivorous whale. [-13]	-	+
+1798862528	cmd	Astarti	54	40191	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims the carnivorous whale! [-34] // Your grasping hands mauls the carnivorous whale. [-21]	-	+
+1798862531	cmd	Astarti	54	40191	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the carnivorous whale! [-27] // Your grasping hands injures the carnivorous whale. [-13]	-	+
+1798862534	cmd	Astarti	54	40191	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the carnivorous whale. [-19] // Your grasping hands mauls the carnivorous whale. [-21]	-	+
+1798862538	cmd	Astarti	54	40191	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the carnivorous whale. [-12] // Your grasping hands decimates the carnivorous whale! [-25]	-	+
+1798862541	cmd	Astarti	54	40191	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the carnivorous whale. [-3] // Your grasping hands injures the carnivorous whale. [-14]	-	+
+1798862544	cmd	Astarti	54	40191	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the carnivorous whale. [-9] // Your grasping hands grazes the carnivorous whale. [-6]	-	+
+1798862547	cmd	Astarti	54	40191	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISMEMBERS the carnivorous whale! [-46] // Your grasping hands grazes the carnivorous whale. [-8]	-	+
+1798862550	got	Astarti	54	40191	dungeon.are	39829	a tower shield of the Owl	armor	54	29203416	autoloot	corpse of the carnivorous whale
+1798862550	got	Astarti	54	40191	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of the carnivorous whale
+1798862550	coin	Astarti	54	40191	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	4313409551
+1798862550	coin	Astarti	54	40191	dungeon.are	+100	loot	cast	corpse of the carnivorous whale	4313409651
+1798862550	cmd	Astarti	54	40191	dungeon.are	fighting	95	2	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the carnivorous whale. [-10] // Your grasping hands grazes the carnivorous whale. [-7]	-	+
+1798862553	cmd	Astarti	54	40191	dungeon.are	standing	95	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (7/20 cleared), 196 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1798862553	cmd	Astarti	54	40191	dungeon.are	standing	95	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798862554	cmd	Astarti	54	40192	dungeon.are	standing	95	0	-	east		A Healing Room //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  This is a healing room.	-	+
+1798862555	cmd	Astarti	54	40193	dungeon.are	standing	95	0	-	east		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798862556	cmd	Astarti	54	40194	dungeon.are	standing	95	0	-	east		A half-sunken colonnade //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798862558	cmd	Astarti	54	40195	dungeon.are	standing	95	0	-	east		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.	-	+
+1798862559	cmd	Astarti	54	40196	dungeon.are	standing	95	0	-	south		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798862560	cmd	Astarti	54	40197	dungeon.are	standing	95	0	-	east		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  Small things // dart away through the water at your feet.	-	+
+1798862561	cmd	Astarti	54	40198	dungeon.are	standing	95	0	-	south		A dripping grotto //   A broken statue lies on its side, half sunk in silt.  The walls are // crusted with barnacles and pale coral.	-	+
+1798862563	cmd	Astarti	54	40198	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the carnivorous whale! [-46]	-	-
+1798862566	cmd	Astarti	54	40198	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the carnivorous whale! [-54]	-	-
+1798862569	cmd	Astarti	54	40198	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind wounds the carnivorous whale. [-20]	-	-
+1798862572	cmd	Astarti	54	40198	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind grazes the carnivorous whale. [-6]	-	-
