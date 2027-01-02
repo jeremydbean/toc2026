@@ -59144,3 +59144,26 @@
 1798899087	cmd	Astarti	55	40004	dungeon.are	fighting	61	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere === OBLITERATES === a Giant! [-122]	-	+
 1798899090	cmd	Astarti	55	40004	dungeon.are	standing	61	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 55 (2/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
 1798899091	cmd	Astarti	55	40004	dungeon.are	standing	61	0	-	cast	'skeletal hands' foe	They aren't here.	-	-
+1798899092	cmd	Astarti	55	40005	dungeon.are	standing	61	0	-	south		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
+1798899094	cmd	Astarti	55	40005	dungeon.are	standing	61	0	-	cast	'skeletal hands' foe	They aren't here.	-	-
+1798899095	cmd	Astarti	55	40006	dungeon.are	standing	61	0	-	east		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798899097	cmd	Astarti	55	40006	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798899099	cmd	Astarti	55	40006	dungeon.are	standing	90	0	-	kill	foe	Your stab decimates A Blizzard Demon! [-25] // A Blizzard Demon dodges your attack. // A Blizzard Demon dodges your attack.	-	-
+1798899101	cmd	Astarti	55	40006	dungeon.are	fighting	87	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Blizzard Demon and they jiggle and shake. // Your shock sphere === OBLITERATES === A Blizzard Demon! [-144]	-	-
+1798899104	cmd	Astarti	55	40006	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Blizzard Demon and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< A Blizzard Demon! [-204]	-	-
+1798899104	area	Eclipse	70	9988	valhalla.are	-	valhalla.are	-1	login
+1798899107	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	who		[70 Night   IMP   ] Eclipse is waiting to hear back on issues from you // [55 Human   Mastr ] Astarti the Master of the Crypt // Players found: 2	-	-
+1798899107	cmd	Astarti	55	40006	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Blizzard Demon and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Blizzard Demon! [-182]	-	-
+1798899110	cmd	Astarti	55	40006	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Blizzard Demon and they jiggle and shake. // Your shock sphere === OBLITERATES === A Blizzard Demon! [-146]	-	-
+1798899113	cmd	Astarti	55	40006	dungeon.are	fighting	85	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Blizzard Demon and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< A Blizzard Demon! [-203]	-	-
+1798899116	got	Astarti	55	40006	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Blizzard Demon
+1798899116	coin	Astarti	55	40006	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	4813672969
+1798899116	coin	Astarti	55	40006	dungeon.are	+102	loot	cast	corpse of A Blizzard Demon	4813673071
+1798899116	cmd	Astarti	55	40006	dungeon.are	fighting	85	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Blizzard Demon and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Blizzard Demon! [-119]	-	+
+1798899119	cmd	Astarti	55	40006	dungeon.are	standing	85	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 55 (3/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798899120	item	Astarti	55	40006	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798899120	cmd	Astarti	55	40006	dungeon.are	standing	85	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1798899120	cmd	Astarti	55	40006	dungeon.are	standing	88	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798899120	cmd	Astarti	55	40007	dungeon.are	standing	88	0	-	east		A cracked ice corridor //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  The ice	-	+
+1798899121	cmd	Astarti	55	40007	dungeon.are	standing	87	0	-	kill	foe	A Blizzard Demon dodges your attack. // A Blizzard Demon dodges your attack. // Your stab mauls A Blizzard Demon. [-23]	-	-
+1798899124	cmd	Astarti	55	40007	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Blizzard Demon. // Your tentacle mauls A Blizzard Demon. [-23]	-	+
