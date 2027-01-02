@@ -51312,3 +51312,10 @@
 1798859864	cmd	Astarti	54	4652	dresden_xmas.are	standing	83	0	-	practice		soul exchange        1%  heroism             75%   // You have 20 practice sessions left.	-	-
 1798859866	cmd	Astarti	54	4652	dresden_xmas.are	standing	83	0	-	practice	soul exchange max	You are now learned at soul exchange.	-	-
 1798859868	cmd	Astarti	54	4652	dresden_xmas.are	standing	83	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798859880	area	Astarti	54	300	plains.are	dresden_xmas.are	plains.are	25	walkto
+1798859882	area	Astarti	54	61	connect.are	plains.are	connect.are	2	walkto
+1798859882	area	Astarti	54	7500	astral.are	connect.are	astral.are	0	walkto
+1798859885	spotted	Astarti	54	7504	astral.are	2439	herb	37	a sprig of catnip	57892	3	moved	arrive
+1798859886	passed	Astarti	54	7505	astral.are	2439	herb	37	a sprig of catnip	57893	1	3	moved	7504	left
+1798859889	area	Astarti	54	4207	dresden_xmas.are	astral.are	dresden_xmas.are	7	recall
+1798859889	cmd	Astarti	54	4207	dresden_xmas.are	standing	83	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
