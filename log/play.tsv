@@ -49324,3 +49324,38 @@
 1798850381	cmd	Astarti	53	40037	dungeon.are	standing	13	0	-	south		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
 1798850383	cmd	Astarti	53	40037	dungeon.are	standing	13	0	-	sleep		You go to sleep.	-	-
 1798850764	cmd	Astarti	53	40037	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798850765	cmd	Astarti	53	40037	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798850768	cmd	Astarti	53	40038	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1798850769	cmd	Astarti	53	40036	dungeon.are	standing	100	0	-	west		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798850770	cmd	Astarti	53	40036	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The pirate. // Your tentacle devastates The pirate! [-30]	-	+
+1798850774	cmd	Astarti	53	40036	dungeon.are	fighting	88	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798850774	cmd	Astarti	53	40036	dungeon.are	fighting	88	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798850774	cmd	Astarti	53	40036	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The pirate. // Your tentacle decimates The pirate! [-26]	-	+
+1798850778	coin	Astarti	53	40036	dungeon.are	+14330000	loot	autoloot	corpse of The pirate	4135318750
+1798850778	coin	Astarti	53	40036	dungeon.are	+2	loot	autoloot	corpse of The pirate	4135318752
+1798850778	coin	Astarti	53	40036	dungeon.are	+106	loot	cast	corpse of The pirate	4135318858
+1798850778	cmd	Astarti	53	40036	dungeon.are	fighting	85	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The pirate. // Your tentacle DISMEMBERS The pirate! [-45]	-	+
+1798850781	cmd	Astarti	53	40036	dungeon.are	standing	85	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (6/18 cleared), 200 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798850781	cmd	Astarti	53	40042	dungeon.are	standing	85	0	-	west		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798850781	cmd	Astarti	53	40042	dungeon.are	standing	85	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle mauls The Captain. [-23]	-	+
+1798850784	cmd	Astarti	53	40042	dungeon.are	fighting	80	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle maims The Captain! [-35]	-	+
+1798850787	cmd	Astarti	53	40042	dungeon.are	fighting	78	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle maims The Captain! [-35]	-	+
+1798850789	cmd	Astarti	53	40042	dungeon.are	fighting	78	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle mauls The Captain. [-24]	-	+
+1798850793	cmd	Astarti	53	40042	dungeon.are	fighting	77	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle DISMEMBERS The Captain! [-48]	-	+
+1798850796	coin	Astarti	53	40042	dungeon.are	+14330000	loot	autoloot	corpse of The Captain	4149648858
+1798850796	coin	Astarti	53	40042	dungeon.are	+2	loot	autoloot	corpse of The Captain	4149648860
+1798850796	coin	Astarti	53	40042	dungeon.are	+106	loot	cast	corpse of The Captain	4149648966
+1798850796	cmd	Astarti	53	40042	dungeon.are	fighting	74	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle injures The Captain. [-16]	-	+
+1798850799	cmd	Astarti	53	40042	dungeon.are	standing	74	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (7/18 cleared), 199 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798850799	cmd	Astarti	53	40042	dungeon.are	standing	74	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798850799	cmd	Astarti	53	40047	dungeon.are	standing	74	0	-	north		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1798850801	cmd	Astarti	53	40047	dungeon.are	standing	74	0	-	kill	foe	Your punch misses the warrior-woman. [-0] // Your punch misses the warrior-woman. [-0] // Your punch misses the warrior-woman. [-0]	-	-
+1798850803	cmd	Astarti	53	40047	dungeon.are	fighting	74	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798850804	cmd	Astarti	53	40047	dungeon.are	fighting	74	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798850804	cmd	Astarti	53	40047	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES the warrior-woman! [-40] // Your grasping hands decimates the warrior-woman! [-26]	-	+
+1798850807	cmd	Astarti	53	40047	dungeon.are	fighting	70	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISMEMBERS the warrior-woman! [-47] // Your grasping hands wounds the warrior-woman. [-19]	-	+
+1798850810	cmd	Astarti	53	40047	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands *** DEMOLISHES *** the warrior-woman! [-57] // Your grasping hands mauls the warrior-woman. [-22]	-	+
+1798850814	cmd	Astarti	53	40047	dungeon.are	fighting	60	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISEMBOWELS the warrior-woman! [-41] // Your grasping hands injures the warrior-woman. [-13]	-	+
+1798850817	cmd	Astarti	53	40047	dungeon.are	fighting	58	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the warrior-woman. [-1] // Your grasping hands hits the warrior-woman. [-11]	-	+
+1798850820	cmd	Astarti	53	40047	dungeon.are	fighting	56	0	fight	cast	'dust devil'	Your shrieking wind wounds the warrior-woman. [-20]	-	-
+1798850824	cmd	Astarti	53	40047	dungeon.are	fighting	56	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES the warrior-woman! [-38] // Your grasping hands injures the warrior-woman. [-14]	-	+
