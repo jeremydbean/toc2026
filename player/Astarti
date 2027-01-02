@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798859724
+LogO 1798859762
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 357423
+Plyd 357461
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,26 +100,26 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1705 1000 54
-MeleeRatio 1127 662
+SkillDamage 1708 1000 54
+MeleeRatio 1126 663
 Scro 22
 Room 39800
-Dungeon 271 1798849524 20820 85 455
-DRenown 1261 1261 0 20820 12 20819 13 0 0 20820 2974 13 1 3 3 9 4 3 3 3 3 2 150 150 -
+Dungeon 0 1798849524 20820 117 455
+DRenown 1286 1286 0 20820 37 20820 13 0 0 20820 2974 13 1 3 3 9 4 3 3 3 3 2 150 150 -
 DMastery ember 7
 DMastery void 9
 DMastery fungal 5
 DMastery cave 5
 DMastery jungle 3
-DMastery bandit 9
+DMastery bandit 10
 DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 5
-HMV  1121 1212 3735 4196 808 808
+HMV  995 1212 3000 4196 808 808
 NewGold 11542
 NewPlat 4155
-NewCopp 3030
+NewCopp 3137
 NewSilv 93
 BankCP 0
 IntTime 1798846174
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3930
+AchKills 3931
 AchQuests 0
 AchDeaths 18
 AchExplore 0
@@ -215,9 +215,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 67
-AchCount dungeon-runs 58
+AchCount dungeon-runs 59
 AchCount dungeon-floors 141
-AchCount dungeon-bosses 58
+AchCount dungeon-bosses 59
 AchCount dungeon-epics 19
 AchCount dungeon-legendaries 5
 AchCount gems-combined 41
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 902794149 1098047782 1103516333 1255184829 1424
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7509 7512 7514-7519 7521-7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 18009 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500-7502 7504-7505 7508 7510 7515 18007 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798859724
+LastOut  1798859762
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798828893
@@ -237,8 +237,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4379
-Exp  148971
+QuestPnts 4411
+Exp  149695
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -1051,6 +1051,34 @@ ExDe lucky cuff oak magic provenance~ a Lucky cuff of the Oak, item level 54.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 4 of Redhand Stockade (run 271), 2027-01-02; serial 1798858524000.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine ring common~
+ShD  a Fine ring~
+Desc A Fine ring lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe fine ring common provenance~ a Fine ring, item level 54.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 4 of Redhand Stockade (run 271), 2027-01-02; serial 1798859759000.
+~
+End
+
+#O
+Vnum 39943
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
