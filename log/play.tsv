@@ -55672,3 +55672,23 @@
 1798882558	cmd	Astarti	54	40096	dungeon.are	fighting	75	0	fight	cast	'dust devil'	Your shrieking wind wounds the kraken. [-17]	-	-
 1798882561	cmd	Astarti	54	40096	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the kraken! [-46]	-	-
 1798882564	cmd	Astarti	54	40096	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the kraken! [-64]	-	-
+1798882567	cmd	Astarti	54	40096	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind hits the kraken. [-12]	-	-
+1798882571	cmd	Astarti	54	40096	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind maims the kraken! [-34]	-	-
+1798882574	cmd	Astarti	54	40096	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the kraken! [-39]	-	-
+1798882577	cmd	Astarti	54	40096	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the kraken! [-63]	-	-
+1798882580	cmd	Astarti	54	40096	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind decimates the kraken! [-27]	-	-
+1798882583	cmd	Astarti	54	40096	dungeon.are	fighting	65	0	fight	time		It is 5 o'clock am, Day of the Bull, 22nd the Month of the Dragon. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Sat Jan  2 09:36:23 2027	-	+
+1798882583	cmd	Astarti	54	40096	dungeon.are	fighting	65	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the kraken! [-58]	-	-
+1798882586	cmd	Astarti	54	40096	dungeon.are	fighting	65	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the kraken! [-60]	-	-
+1798882589	coin	Astarti	54	40096	dungeon.are	+2	loot	autoloot	corpse of the kraken	4555740458
+1798882589	coin	Astarti	54	40096	dungeon.are	+106	loot	cast	corpse of the kraken	4555740564
+1798882589	cmd	Astarti	54	40096	dungeon.are	fighting	63	1	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the kraken! [-71] // The kraken is DEAD!! // You receive 134 experience points.	-	+
+1798882592	cmd	Astarti	54	40096	dungeon.are	standing	63	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (8/18 cleared), 70 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 7609 experience, 65 quest points.	-	+
+1798882593	skill	Astarti	54	40096	dungeon.are	shield	76	77	success	cast
+1798882593	cmd	Astarti	54	40096	dungeon.are	standing	63	0	-	cast	'shield'	You are surrounded by a force shield. // You have become better at shield!	-	-
+1798882597	cmd	Astarti	54	40096	dungeon.are	standing	63	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798882597	cmd	Astarti	54	40101	dungeon.are	standing	63	0	-	north		A pool-filled chamber //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1798882598	item	Astarti	54	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798882599	cmd	Astarti	54	40105	dungeon.are	standing	63	0	-	east		A collapsed sea cave //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
+1798882600	cmd	Astarti	54	40105	dungeon.are	standing	63	0	-	kill	foe	A lacedon parries your attack. // Your stab misses a lacedon. [-0] // Your stab misses a lacedon. [-0]	-	-
+1798882603	cmd	Astarti	54	40105	dungeon.are	fighting	63	0	fight	cast	'cause light'	Your spell hits a lacedon. [-9]	-	-
