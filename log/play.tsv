@@ -57631,3 +57631,28 @@
 1798892717	cmd	Astarti	55	40230	dungeon.are	fighting	74	0	fight	cast	'cause serious'	Your spell MUTILATES The Guardian! [-40]	-	-
 1798892720	cmd	Astarti	55	40230	dungeon.are	fighting	74	0	fight	time		It is 9 o'clock am, Day of the Bull, 29th the Month of the Dragon. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Sat Jan  2 12:25:20 2027	-	+
 1798892720	cmd	Astarti	55	40230	dungeon.are	fighting	74	0	fight	cast	'cause serious'	Your spell mauls The Guardian. [-24]	-	-
+1798892723	cmd	Astarti	55	40230	dungeon.are	fighting	74	0	fight	cast	'cause serious'	Your spell scratches The Guardian. [-2]	-	-
+1798892724	coin	Astarti	55	40230	dungeon.are	+2	loot	autoloot	corpse of The Guardian	4627663207
+1798892724	coin	Astarti	55	40230	dungeon.are	+106	loot	(violence)	corpse of The Guardian	4627663313
+1798892726	cmd	Astarti	55	40230	dungeon.are	standing	72	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 55 (4/19 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5048 experience, 38 quest points.	-	+
+1798892726	cmd	Astarti	55	40230	dungeon.are	standing	72	0	-	cast	'armor'	You lost your concentration.	-	-
+1798892730	cmd	Astarti	55	40230	dungeon.are	standing	72	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798892730	cmd	Astarti	55	40231	dungeon.are	standing	72	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798892731	cmd	Astarti	55	40231	dungeon.are	standing	72	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
+1798892735	cmd	Astarti	55	40231	dungeon.are	standing	72	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle MUTILATES the lost soul! [-37]	-	+
+1798892738	cmd	Astarti	55	40231	dungeon.are	fighting	70	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle DISMEMBERS the lost soul! [-45]	-	+
+1798892741	cmd	Astarti	55	40231	dungeon.are	fighting	70	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle MUTILATES the lost soul! [-37]	-	+
+1798892744	cmd	Astarti	55	40231	dungeon.are	fighting	68	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798892746	cmd	Astarti	55	40231	dungeon.are	fighting	68	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle *** DEVASTATES *** the lost soul! [-67]	-	+
+1798892749	cmd	Astarti	55	40231	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle *** DEVASTATES *** the lost soul! [-77]	-	+
+1798892752	got	Astarti	55	40231	dungeon.are	39837	a draught of second wind	potion	55	7436055	autoloot	corpse of the lost soul
+1798892752	coin	Astarti	55	40231	dungeon.are	+2	loot	autoloot	corpse of the lost soul	4627663315
+1798892752	coin	Astarti	55	40231	dungeon.are	+106	loot	cast	corpse of the lost soul	4627663421
+1798892752	cmd	Astarti	55	40231	dungeon.are	fighting	65	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle wounds the lost soul. [-17]	-	+
+1798892755	cmd	Astarti	55	40231	dungeon.are	standing	65	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 55 (5/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5153 experience, 38 quest points.	-	+
+1798892755	cmd	Astarti	55	40230	dungeon.are	standing	65	0	-	south		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798892756	cmd	Astarti	55	40230	dungeon.are	standing	65	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798892761	cmd	Astarti	55	40230	dungeon.are	standing	65	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798892761	cmd	Astarti	55	40223	dungeon.are	standing	65	0	-	south		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798892763	cmd	Astarti	55	40224	dungeon.are	standing	65	0	-	east		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1798892764	cmd	Astarti	55	40224	dungeon.are	standing	65	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands injures A Black Guardian. [-14] // Your grasping hands scratches A Black Guardian. [-4]	-	+
