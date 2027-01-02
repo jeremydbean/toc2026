@@ -55388,3 +55388,5 @@
 1798880142	cmd	Astarti	54	40063	dungeon.are	standing	41	0	-	east		A narrow water tunnel //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
 1798880144	cmd	Astarti	54	40062	dungeon.are	standing	41	0	-	east		A Healing Room //   The water here is very still and very black.  A tide line runs along the // wall well above your head.  This is a healing room.  Nothing is placed to	-	+
 1798880145	cmd	Astarti	54	40062	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
+1798880429	item	Astarti	54	40062	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798880433	cmd	Astarti	54	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
