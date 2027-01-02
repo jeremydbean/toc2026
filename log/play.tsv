@@ -56099,3 +56099,31 @@
 1798884476	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=3 secs=900
 1798884477	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 54 // B) a Champion's sash of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
 1798884479	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 54 // B) a Champion's sash of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1798884481	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 54 // B) a Plain amulet -- Common, item level 53 (worn) //                        A            B	-	+
+1798884482	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'ashband bracer'	A) Ashband, a bracer -- Rare, item level 54 (+1 hidden) // B) Stormband, a bracer -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798884484	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'moth-eaten sabatons'	A) Moth-eaten sabatons -- Junk, item level 54 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798884486	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'sturdy stiletto'	A) a Sturdy stiletto -- Common, item level 54 // B) Gravebite of the Wastes -- Epic, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798884488	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 54 // B) an Arcane band of Branani -- Magic, item level 54 (worn) //                        A            B	-	+
+1798884489	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	compare	'champions gloves oak'	A) Champion's gloves of the Oak -- Magic, item level 54 // B) Irongrip gloves -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798884491	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798884491	item	Astarti	54	39800	dungeon.are	39828	Warding vambraces	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39829	a Lucky tower shield of Branani	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39823	a Plain robe	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39824	a Fine coif	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39834	a Plain amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39832	a Frayed cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39831	a Rusted belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39831	a Plain belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39834	a Sound torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39826	Moth-eaten sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39833	a Rusted band	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39831	a Fine belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39820	a Sturdy stiletto	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39833	a Plain ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	item	Astarti	54	39800	dungeon.are	39827	Champion's gloves of the Oak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798884491	coin	Astarti	54	39800	dungeon.are	+13775400	other	salvage	-	4569517131
+1798884491	cmd	Astarti	54	39800	dungeon.are	standing	22	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 13p 77g 54s.	-	-
+1798884492	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	8993	west
+1798884492	cmd	Astarti	54	4649	dresden_xmas.are	standing	22	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
