@@ -59132,3 +59132,15 @@
 1798899060	cmd	Astarti	55	40004	dungeon.are	standing	68	0	-	east		A cave of packed snow //   Icicles as long as spears hang from the ceiling.  Frozen footprints, far // too large, lead off into the dark.	-	+
 1798899062	cmd	Astarti	55	40004	dungeon.are	standing	68	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands grazes a Giant. [-7] // Your grasping hands grazes a Giant. [-5]	-	+
 1798899064	cmd	Astarti	55	40004	dungeon.are	fighting	68	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a Giant. [-9] // Your grasping hands mauls a Giant. [-22]	-	+
+1798899067	cmd	Astarti	55	40004	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind wounds a Giant. [-20]	-	-
+1798899070	cmd	Astarti	55	40004	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch a Giant and devour his life force. // Your touch hits a Giant. [-11]	-	-
+1798899073	cmd	Astarti	55	40004	dungeon.are	fighting	69	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a Giant! [-189]	-	-
+1798899075	cmd	Astarti	55	40004	dungeon.are	fighting	66	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a Giant! [-180]	-	-
+1798899078	cmd	Astarti	55	40004	dungeon.are	fighting	64	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a Giant! [-193]	-	-
+1798899081	cmd	Astarti	55	40004	dungeon.are	fighting	63	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a Giant! [-112]	-	-
+1798899084	cmd	Astarti	55	40004	dungeon.are	fighting	60	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere === OBLITERATES === a Giant! [-147]	-	-
+1798899087	coin	Astarti	55	40004	dungeon.are	+2	loot	autoloot	corpse of a Giant	4813672865
+1798899087	coin	Astarti	55	40004	dungeon.are	+102	loot	cast	corpse of a Giant	4813672967
+1798899087	cmd	Astarti	55	40004	dungeon.are	fighting	61	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a Giant and they jiggle and shake. // Your shock sphere === OBLITERATES === a Giant! [-122]	-	+
+1798899090	cmd	Astarti	55	40004	dungeon.are	standing	61	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 55 (2/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798899091	cmd	Astarti	55	40004	dungeon.are	standing	61	0	-	cast	'skeletal hands' foe	They aren't here.	-	-
