@@ -49039,3 +49039,24 @@
 1798849023	cmd	Astarti	53	40005	dungeon.are	standing	96	0	-	east		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1798849024	cmd	Astarti	53	40006	dungeon.are	standing	96	0	-	east		A cellar of stolen crates //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
 1798849025	cmd	Astarti	53	40006	dungeon.are	standing	96	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hoard-runner. // Your tentacle ^^^ DESTROYS ^^^ a hoard-runner! [-85]	-	+
+1798849028	cmd	Astarti	53	40006	dungeon.are	standing	96	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 53 (5/17 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 692 experience, 0 quest points.	-	+
+1798849028	skill	Astarti	53	40006	dungeon.are	tentacles	95	96	success	cast
+1798849028	cmd	Astarti	53	40006	dungeon.are	standing	96	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a stealthy thief. // Your tentacle ^^^ DESTROYS ^^^ a stealthy thief! [-89]	-	+
+1798849031	coin	Astarti	53	40006	dungeon.are	+2	loot	autoloot	corpse of a stealthy thief	4049337816
+1798849031	coin	Astarti	53	40006	dungeon.are	+102	loot	cast	corpse of a stealthy thief	4049337918
+1798849031	cmd	Astarti	53	40006	dungeon.are	fighting	94	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a stealthy thief. // Your tentacle devastates a stealthy thief! [-29]	-	+
+1798849034	cmd	Astarti	53	40006	dungeon.are	standing	94	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 53 (6/17 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 810 experience, 0 quest points.	-	+
+1798849034	cmd	Astarti	53	40006	dungeon.are	standing	94	0	-	cast	'shield'	You lost your concentration.	-	-
+1798849039	cmd	Astarti	53	40006	dungeon.are	standing	94	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798849039	cmd	Astarti	53	40007	dungeon.are	standing	94	0	-	east		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798849040	cmd	Astarti	53	40007	dungeon.are	standing	94	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes the Captain and they jiggle and shake. // Your shock sphere === OBLITERATES === the Captain! [-124]	-	-
+1798849043	cmd	Astarti	53	40007	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the Captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the Captain! [-83]	-	-
+1798849046	cmd	Astarti	53	40007	dungeon.are	fighting	93	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the Captain. [-10] // Your grasping hands wounds the Captain. [-17]	-	+
+1798849049	cmd	Astarti	53	40007	dungeon.are	fighting	93	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798849049	cmd	Astarti	53	40007	dungeon.are	fighting	93	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798849049	cmd	Astarti	53	40007	dungeon.are	fighting	93	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798849050	cmd	Astarti	53	40007	dungeon.are	fighting	93	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures the Captain. [-15] // Your grasping hands grazes the Captain. [-8]	-	+
+1798849053	cmd	Astarti	53	40007	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the Captain. [-1] // Your grasping hands grazes the Captain. [-5]	-	+
+1798849056	cmd	Astarti	53	40007	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the Captain. [-1] // Your grasping hands mauls the Captain. [-21]	-	+
+1798849059	cmd	Astarti	53	40007	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the Captain. [-1] // Your grasping hands wounds the Captain. [-18]	-	+
+1798849062	cmd	Astarti	53	40007	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the Captain. [-1] // Your grasping hands injures the Captain. [-15]	-	+
