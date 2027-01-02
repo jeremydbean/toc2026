@@ -56598,3 +56598,34 @@
 1798887421	moved	-	0	0	-	2407	component	86	an inert gelatinous cube	86431	0	10138	glitter.are	25206	mushroom.are
 1798887494	cmd	Astarti	54	40164	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798887495	cmd	Astarti	54	40164	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798887500	cmd	Astarti	54	40164	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798887500	cmd	Astarti	54	40165	dungeon.are	standing	100	0	-	west		A hall of upside-down pillars //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1798887501	cmd	Astarti	54	40170	dungeon.are	standing	100	0	-	south		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1798887503	cmd	Astarti	54	40171	dungeon.are	standing	100	0	-	south		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.  A faint draught	-	+
+1798887504	cmd	Astarti	54	40172	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798887506	cmd	Astarti	54	40173	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1798887507	cmd	Astarti	54	40174	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1798887509	cmd	Astarti	54	40175	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1798887510	cmd	Astarti	54	40176	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   Shards of rock hang in the air, turning slowly, never falling.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1798887512	cmd	Astarti	54	40177	dungeon.are	standing	100	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798887513	cmd	Astarti	54	40177	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the guardian demon. // Your tentacle MANGLES the guardian demon! [-56]	-	+
+1798887516	cmd	Astarti	54	40177	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the guardian demon. // Your tentacle DISMEMBERS the guardian demon! [-46]	-	+
+1798887519	coin	Astarti	54	40177	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	4569518837
+1798887519	coin	Astarti	54	40177	dungeon.are	+106	loot	cast	corpse of the guardian demon	4569518943
+1798887519	cmd	Astarti	54	40177	dungeon.are	fighting	93	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the guardian demon. // Your tentacle *** DEMOLISHES *** the guardian demon! [-59]	-	+
+1798887522	cmd	Astarti	54	40177	dungeon.are	standing	93	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (17/19 cleared), 190 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2043 experience, 0 quest points.	-	+
+1798887523	cmd	Astarti	54	40178	dungeon.are	standing	93	0	-	east		A hall of upside-down pillars //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.  A faint draught	-	+
+1798887523	cmd	Astarti	54	40178	dungeon.are	standing	93	0	-	kill	foe	Your stab misses A Black Guardian. [-0] // A Black Guardian parries your attack. // A Black Guardian parries your attack.	-	-
+1798887526	cmd	Astarti	54	40178	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Black Guardian and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Black Guardian! [-199]	-	-
+1798887528	cmd	Astarti	54	40178	dungeon.are	fighting	92	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798887529	cmd	Astarti	54	40178	dungeon.are	fighting	92	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798887529	cmd	Astarti	54	40178	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle MUTILATES A Black Guardian! [-38]	-	+
+1798887532	cmd	Astarti	54	40178	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle ^^^ DESTROYS ^^^ A Black Guardian! [-82]	-	+
+1798887535	coin	Astarti	54	40178	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	4569518945
+1798887535	coin	Astarti	54	40178	dungeon.are	+108	loot	cast	corpse of A Black Guardian	4569519053
+1798887535	cmd	Astarti	54	40178	dungeon.are	fighting	89	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle ^^^ DESTROYS ^^^ A Black Guardian! [-90]	-	+
+1798887538	cmd	Astarti	54	40178	dungeon.are	standing	89	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (18/19 cleared), 190 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2190 experience, 0 quest points.	-	+
+1798887539	cmd	Astarti	54	40178	dungeon.are	standing	89	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798887539	cmd	Astarti	54	40179	dungeon.are	standing	89	0	-	south		A stair of floating stones //   Your shadow stretches the wrong way, toward nothing.  Light bends around // the corners of the room and pools on the ceiling.  Stepping stones hang	-	+
+1798887540	cmd	Astarti	54	40179	dungeon.are	standing	89	0	-	kill	foe	Tamsin the Deep Warden parries your attack. // Your stab grazes Tamsin the Deep Warden. [-5] // Your stab misses Tamsin the Deep Warden. [-0]	-	-
+1798887543	cmd	Astarti	54	40179	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Tamsin the Deep Warden and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> Tamsin the Deep Warden! [-164]	-	-
