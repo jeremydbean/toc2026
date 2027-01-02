@@ -49140,3 +49140,37 @@
 1798849243	cmd	Astarti	53	40002	dungeon.are	standing	42	0	-	west		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  This is a	-	+
 1798849245	cmd	Astarti	53	40002	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
 1798849376	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=8 secs=900
+1798849631	cmd	Astarti	53	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798849633	cmd	Astarti	53	40002	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798849635	cmd	Astarti	53	40003	dungeon.are	standing	100	0	-	east		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798849637	cmd	Astarti	53	40004	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798849638	cmd	Astarti	53	40005	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798849639	cmd	Astarti	53	40006	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798849640	cmd	Astarti	53	40007	dungeon.are	standing	100	0	-	east		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798849642	cmd	Astarti	53	40014	dungeon.are	standing	100	0	-	north		A smugglers' stair going down //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798849643	cmd	Astarti	53	40030	dungeon.are	standing	100	0	-	down		Found for you: Sound sabatons. // About the same as Keen boots. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798849645	cmd	Astarti	53	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798849646	cmd	Astarti	53	40037	dungeon.are	standing	100	0	-	south		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
+1798849648	cmd	Astarti	53	40037	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798849649	cmd	Astarti	53	40038	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1798849650	cmd	Astarti	53	40038	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the warrior-woman. // Your tentacle MUTILATES the warrior-woman! [-38]	-	+
+1798849653	cmd	Astarti	53	40038	dungeon.are	fighting	98	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798849653	cmd	Astarti	53	40038	dungeon.are	fighting	98	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures the warrior-woman. [-14] // Your grasping hands grazes the warrior-woman. [-7]	-	+
+1798849656	cmd	Astarti	53	40038	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798849657	cmd	Astarti	53	40038	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle injures The bucaneer. [-14]	-	+
+1798849660	cmd	Astarti	53	40038	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle grazes The bucaneer. [-8]	-	+
+1798849663	cmd	Astarti	53	40038	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle grazes The bucaneer. [-5]	-	+
+1798849667	got	Astarti	53	40038	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The bucaneer
+1798849667	coin	Astarti	53	40038	dungeon.are	+2	loot	autoloot	corpse of The bucaneer	4049338230
+1798849667	coin	Astarti	53	40038	dungeon.are	+102	loot	cast	corpse of The bucaneer	4049338332
+1798849667	got	Astarti	53	40038	dungeon.are	39824	a Stout coif of Branani	armor	53	28662612	autoloot	corpse of the warrior-woman
+1798849667	coin	Astarti	53	40038	dungeon.are	+2	loot	autoloot	corpse of the warrior-woman	4049338334
+1798849667	coin	Astarti	53	40038	dungeon.are	+106	loot	cast	corpse of the warrior-woman	4049338440
+1798849667	cmd	Astarti	53	40038	dungeon.are	fighting	85	3	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle MANGLES The bucaneer! [-54]	-	+
+1798849670	cmd	Astarti	53	40038	dungeon.are	standing	85	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (2/18 cleared), 218 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798849670	cmd	Astarti	53	40038	dungeon.are	standing	85	0	-	wear	'stout coif branani'	You stop using a Lucky hood of the Ox. // You wear a Stout coif of Branani on your head.	-	-
+1798849670	cmd	Astarti	53	40038	dungeon.are	standing	82	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798849670	cmd	Astarti	53	40043	dungeon.are	standing	82	0	-	south		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798849672	cmd	Astarti	53	40045	dungeon.are	standing	82	0	-	east		A storeroom of plunder //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798849673	cmd	Astarti	53	40045	dungeon.are	standing	83	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands grazes a stealthy thief. [-5] // Your grasping hands injures a stealthy thief. [-15]	-	+
+1798849676	cmd	Astarti	53	40045	dungeon.are	fighting	81	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a stealthy thief. [-5] // Your grasping hands scratches a stealthy thief. [-3]	-	+
