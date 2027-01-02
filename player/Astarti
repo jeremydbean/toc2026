@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798872305
+LogO 1798872309
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 370004
+Plyd 370008
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -104,7 +104,7 @@ SkillDamage 1221 1000 54
 MeleeRatio 1051 734
 Scro 22
 Room 39800
-Dungeon 272 1798861103 20820 224 455
+Dungeon 0 1798861103 20820 224 455
 DRenown 1338 1338 0 20820 59 20820 14 0 0 20820 2974 15 1 3 3 9 4 4 3 3 3 2 150 150 -
 DMastery ember 7
 DMastery void 9
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 8
 DMastery forge 1
 DMastery crypt 5
-HMV  370 1247 80 4239 808 808
+HMV  370 1247 80 4252 808 808
 NewGold 13145
 NewPlat 4325
-NewCopp 3229
+NewCopp 3338
 NewSilv 99
 BankCP 0
 IntTime 1798846174
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4001
+AchKills 4002
 AchQuests 0
 AchDeaths 18
 AchExplore 0
@@ -218,7 +218,7 @@ AchCount repairs 67
 AchCount dungeon-runs 60
 AchCount dungeon-floors 144
 AchCount dungeon-bosses 60
-AchCount dungeon-epics 19
+AchCount dungeon-epics 20
 AchCount dungeon-legendaries 5
 AchCount gems-combined 41
 AchCount dungeon-bounties 14
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 902794149 1098047782 1103516333 1255184829 1424
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7509 7512 7514-7519 7521-7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 18009 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500-7502 7504-7505 7508 7510 7515 18007 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798872305
+LastOut  1798872309
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798828893
@@ -273,13 +273,13 @@ Trai 16
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -16
+Save  -26
 Alig  -1000
 Hit   3
 Dam   7
 ACs -152 -152 -152 -152
 Attr 13 13 13 13 13 9
-AMod 4 0 3 6 2 0
+AMod 4 0 6 6 2 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Knight of the Crypt~
 Pnts 5080
@@ -639,7 +639,7 @@ Name flail elestair magic~
 ShD  a flail of Elestair~
 Desc A flail of Elestair lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  53
 Cost 28662612
 Cond 100
@@ -1091,6 +1091,41 @@ Nest 0
 Wear -1
 Lev  36
 Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name gravebite wastes stiletto epic~
+ShD  Gravebite of the Wastes~
+Desc Gravebite of the Wastes lies here.~
+ExtF 192
+Wear 16
+Lev  54
+Cost 87610248
+Cond 100
+Repd 0
+Val  2 5 11 2 0
+AffD 'socket' 324 -1 -4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 46 12 0 0
+Affect -1 54 -1 3 4 0 0
+Affect -1 54 -1 -5 24 0 0
+Affect -1 54 -1 -5 24 0 0
+ExDe gravebite wastes stiletto epic provenance~ Gravebite of the Wastes, item level 54.
+Quality: epic; made for a necromancer.
+Found by Astarti on floor 4 of Halls beneath the Tide (run 272), 2027-01-02; serial 1798872305000.
+~
+End
+
+#O
+Vnum 39944
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
 Cond 100
 Repd 0
 End

@@ -53952,3 +53952,14 @@
 1798872305	coin	Astarti	54	40270	dungeon.are	+1	loot	autoloot	corpse of Nereth the Drowned Prophet	4456463130
 1798872305	coin	Astarti	54	40270	dungeon.are	+108	loot	cast	corpse of Nereth the Drowned Prophet	4456463238
 1798872305	cmd	Astarti	54	40270	dungeon.are	fighting	29	13	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Nereth the Drowned Prophet. // Your tentacle wounds Nereth the Drowned Prophet. [-17]	-	+
+1798872308	cmd	Astarti	54	40270	dungeon.are	standing	29	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 54 (18/18 cleared), 34 min left. // This run: +0.4 levels (cap 0), 9474 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798872308	cmd	Astarti	54	40270	dungeon.are	standing	29	0	-	wear	'gravebite wastes'	You stop using a flail of Elestair. // You wield Gravebite of the Wastes. // Gravebite of the Wastes feels like a part of you!	-	-
+1798872308	cmd	Astarti	54	40270	dungeon.are	standing	29	0	-	wear	'gravebite wastes'	You do not have that item.	-	-
+1798872309	item	Astarti	54	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798872309	item	Astarti	54	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798872309	cmd	Astarti	54	39800	dungeon.are	standing	29	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798872309	cmd	Astarti	54	39800	dungeon.are	standing	29	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798872313	cmd	Astarti	54	39800	dungeon.are	standing	29	0	-	compare	'sturdy circlet'	A) a Sturdy circlet -- Common, item level 54 // B) a Stout coif of Branani -- Magic, item level 53 (worn) //                        A            B	-	+
+1798872315	cmd	Astarti	54	39800	dungeon.are	standing	29	0	-	compare	'signet breas'	A) a signet of Breas -- Magic, item level 54 // B) an Arcane band of Branani -- Magic, item level 54 (worn) //                        A            B	-	+
+1798872317	cmd	Astarti	54	39800	dungeon.are	standing	29	0	-	compare	'sound ring'	A) a Sound ring -- Common, item level 54 // B) an Arcane band of Branani -- Magic, item level 54 (worn) //                        A            B	-	+
+1798872318	cmd	Astarti	54	39800	dungeon.are	standing	29	0	-	compare	'sound amulet'	A) a Sound amulet -- Common, item level 54 // B) a Plain amulet -- Common, item level 53 (worn) //                        A            B	-	+
