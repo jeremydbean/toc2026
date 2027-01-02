@@ -57731,3 +57731,20 @@
 1798893164	moved	-	0	0	-	2634	component	71	a goblin's finger	86439	0	10011	glitter.are	635	ofcol.are
 1798893167	cmd	Astarti	55	40225	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A towering, black scaled demon. // Your tentacle *** DEMOLISHES *** A towering, black scaled demon! [-58]	-	+
 1798893169	cmd	Astarti	55	40225	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A towering, black scaled demon. // Your tentacle ^^^ DESTROYS ^^^ A towering, black scaled demon! [-82]	-	+
+1798893173	cmd	Astarti	55	40225	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A towering, black scaled demon. // Your tentacle DISEMBOWELS A towering, black scaled demon! [-42]	-	+
+1798893176	got	Astarti	55	40225	dungeon.are	39824	a Fine coif	armor	55	14872110	autoloot	corpse of A towering, black scaled demon
+1798893176	coin	Astarti	55	40225	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	4627663753
+1798893176	coin	Astarti	55	40225	dungeon.are	+110	loot	cast	corpse of A towering, black scaled demon	4627663863
+1798893176	cmd	Astarti	55	40225	dungeon.are	fighting	81	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A towering, black scaled demon. // Your tentacle *** DEVASTATES *** A towering, black scaled demon! [-76]	-	+
+1798893179	cmd	Astarti	55	40225	dungeon.are	standing	81	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 55 (9/19 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5694 experience, 38 quest points.	-	+
+1798893179	cmd	Astarti	55	40226	dungeon.are	standing	81	0	-	east		A pocket of whispering dark //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798893179	cmd	Astarti	55	40227	dungeon.are	standing	81	0	-	east		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.  The	-	+
+1798893180	cmd	Astarti	55	40227	dungeon.are	standing	80	0	-	unlock	north	*Click*	-	-
+1798893180	cmd	Astarti	55	40227	dungeon.are	standing	80	0	-	open	north	Ok.	-	-
+1798893181	cmd	Astarti	55	40242	dungeon.are	standing	80	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A sealed starvault	-	+
+1798893182	cmd	Astarti	55	40242	dungeon.are	standing	80	0	-	unlock	chest	*Click*	-	-
+1798893182	cmd	Astarti	55	40242	dungeon.are	standing	80	0	-	open	chest	Ok.	-	-
+1798893182	got	Astarti	55	40242	dungeon.are	39830	a cloak of the Ox	armor	55	29744220	get	an iron-bound chest
+1798893182	coin	Astarti	55	40242	dungeon.are	+44610000	loot	get	an iron-bound chest	4672273863
+1798893182	cmd	Astarti	55	40242	dungeon.are	standing	80	0	-	get	all chest	You get a cloak of the Ox from an iron-bound chest. // Not an upgrade: -2% toughness over a Champion's mantle of the Oak. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798893183	cmd	Astarti	55	40242	dungeon.are	standing	80	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
