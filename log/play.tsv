@@ -58542,3 +58542,6 @@
 1798897454	cmd	Astarti	55	40253	dungeon.are	standing	39	0	-	wear	'rusted shield'	You do not have that item.	-	-
 1798897454	cmd	Astarti	55	40252	dungeon.are	standing	39	0	-	north		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
 1798897455	cmd	Astarti	55	40252	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
+1798897599	moved	-	0	0	-	2785	component	55	a unicorn horn	86411	0	5609	tarin.are	13489	hell.are
+1798897601	cmd	Astarti	55	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798897603	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
