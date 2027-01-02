@@ -49374,3 +49374,29 @@
 1798850855	cmd	Astarti	53	40032	dungeon.are	standing	32	0	-	east		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
 1798850856	cmd	Astarti	53	40037	dungeon.are	standing	32	0	-	east		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
 1798850857	cmd	Astarti	53	40037	dungeon.are	standing	32	0	-	sleep		You go to sleep.	-	-
+1798851138	cmd	Astarti	53	40037	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798851139	cmd	Astarti	53	40037	dungeon.are	standing	99	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798851141	cmd	Astarti	53	40030	dungeon.are	standing	99	0	-	north		The foot of the hidden stair //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  The trapdoor you	-	+
+1798851142	cmd	Astarti	53	40031	dungeon.are	standing	99	0	-	west		A forgotten shrine //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.  A shrine of	-	+
+1798851143	cmd	Astarti	53	40034	dungeon.are	standing	99	0	-	west		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798851145	cmd	Astarti	53	40034	dungeon.are	standing	99	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Master Assassin. // Your tentacle *** DEVASTATES *** a champion Master Assassin! [-69]	-	+
+1798851147	cmd	Astarti	53	40034	dungeon.are	fighting	99	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Master Assassin. // Your tentacle DISMEMBERS a champion Master Assassin! [-47]	-	+
+1798851150	cmd	Astarti	53	40034	dungeon.are	fighting	99	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion Master Assassin and they jiggle and shake. // Your shock sphere === OBLITERATES === a champion Master Assassin! [-144]	-	-
+1798851153	cmd	Astarti	53	40034	dungeon.are	fighting	99	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798851153	cmd	Astarti	53	40034	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798851154	cmd	Astarti	53	40034	dungeon.are	fighting	99	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798851154	cmd	Astarti	53	40034	dungeon.are	fighting	99	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798851154	cmd	Astarti	53	40034	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Master Assassin. // Your tentacle hits a champion Master Assassin. [-10]	-	+
+1798851158	got	Astarti	53	40034	dungeon.are	39827	Sturdy gauntlets	armor	53	14331306	autoloot	corpse of The Lookout
+1798851158	coin	Astarti	53	40034	dungeon.are	+2	loot	autoloot	corpse of The Lookout	4149649072
+1798851158	coin	Astarti	53	40034	dungeon.are	+104	loot	cast	corpse of The Lookout	4149649176
+1798851158	cmd	Astarti	53	40034	dungeon.are	fighting	98	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Master Assassin. // Your tentacle *** DEVASTATES *** a champion Master Assassin! [-73]	-	+
+1798851161	cmd	Astarti	53	40034	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Master Assassin. // Your tentacle maims a champion Master Assassin! [-33]	-	+
+1798851164	coin	Astarti	53	40034	dungeon.are	+2	loot	autoloot	corpse of a champion Master Assassin	4149649178
+1798851164	coin	Astarti	53	40034	dungeon.are	+102	loot	cast	corpse of a champion Master Assassin	4149649280
+1798851164	cmd	Astarti	53	40034	dungeon.are	fighting	93	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion Master Assassin. // Your tentacle MUTILATES a champion Master Assassin! [-40]	-	+
+1798851167	cmd	Astarti	53	40034	dungeon.are	standing	93	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (10/18 cleared), 193 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798851168	cmd	Astarti	53	40050	dungeon.are	standing	93	0	-	north		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798851168	cmd	Astarti	53	40050	dungeon.are	standing	93	0	-	kill	foe	The Master Assassin dodges your attack. // Your punch misses The Master Assassin. [-0] // The Master Assassin dodges your attack.	-	-
+1798851171	cmd	Astarti	53	40050	dungeon.are	fighting	91	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Master Assassin. // Your tentacle decimates The Master Assassin! [-25]	-	+
+1798851173	cmd	Astarti	53	40050	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You lost your concentration.	-	-
