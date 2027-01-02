@@ -52821,3 +52821,46 @@
 1798866432	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
 1798866436	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'superior mantle'	A) a Superior mantle -- Magic, item level 54 // B) a Champion's mantle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
 1798866437	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'sound armband'	A) a Sound armband -- Common, item level 54 // B) Stormband, a bracer -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798866439	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'rusted shield'	A) a Rusted shield -- Junk, item level 54 // B) a Stout buckler of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798866441	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'runegrip gloves'	A) Runegrip gloves -- Rare, item level 54 (+1 hidden) // B) Champion's gloves of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798866442	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'keen gloves draga'	A) Keen gloves of Draga -- Magic, item level 54 // B) Champion's gloves of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798866444	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'plain band'	A) a Plain band -- Common, item level 54 // B) an Arcane band of Branani -- Magic, item level 54 (worn) //                        A            B	-	+
+1798866446	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'fine robe'	A) a Fine robe -- Common, item level 54 // B) an Arcane hauberk -- Magic, item level 53 (worn) //                        A            B	-	+
+1798866448	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'tower shield owl'	A) a tower shield of the Owl -- Magic, item level 54 // B) a Stout buckler of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798866449	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'battleworn signet'	A) a Battleworn signet -- Junk, item level 54 // B) an Arcane band of Branani -- Magic, item level 54 (worn) //                        A            B	-	+
+1798866451	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'sturdy tower shield'	A) a Sturdy tower shield -- Common, item level 54 // B) a Stout buckler of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798866453	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'stout bracer devota'	A) a Stout bracer of Devota -- Magic, item level 54 // B) Stormband, a bracer -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798866454	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'frayed shield'	A) a Frayed shield -- Junk, item level 54 // B) a Stout buckler of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798866456	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'sound signet'	A) a Sound signet -- Common, item level 53 // B) an Arcane band of Branani -- Magic, item level 54 (worn) //                        A            B	-	+
+1798866458	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 53 // B) Champion's gloves of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798866460	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798866460	item	Astarti	54	39800	dungeon.are	39830	a Superior mantle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39832	a Sound armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39829	a Rusted shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39827	Keen gloves of Draga	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39833	a Plain band	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39823	a Fine robe	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39829	a tower shield of the Owl	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39832	a Sound armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39833	a Battleworn signet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39829	a Sturdy tower shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39832	a Stout bracer of Devota	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39829	a Frayed shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39833	a Sound signet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	item	Astarti	54	39800	dungeon.are	39827	Sound gauntlets	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798866460	coin	Astarti	54	39800	dungeon.are	+12397860	other	salvage	-	4325809957
+1798866460	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 14 pieces: 12p 39g 78s 60c.	-	-
+1798866461	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798866461	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	6560	walkto
+1798866467	coin	Astarti	54	4208	dresden_xmas.are	-750000	spent	heal	-	4325059957
+1798866467	cmd	Astarti	54	4208	dresden_xmas.are	standing	30	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798866471	cmd	Astarti	54	4207	dresden_xmas.are	standing	30	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798866472	cmd	Astarti	54	4202	dresden_xmas.are	standing	30	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798866473	cmd	Astarti	54	4201	dresden_xmas.are	standing	30	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798866474	cmd	Astarti	54	2427	dresden_xmas.are	standing	30	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798866476	cmd	Astarti	54	2404	dresden_xmas.are	standing	30	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798866476	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
+1798866477	cmd	Astarti	54	2401	dresden_xmas.are	standing	30	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798866478	cmd	Astarti	54	4649	dresden_xmas.are	standing	30	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798866479	area	Astarti	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	18	east
+1798866479	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
