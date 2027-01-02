@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798899086
+LogO 1798899146
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 396785
+Plyd 396845
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,8 +100,8 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1264 1000 55
-MeleeRatio 923 868
+SkillDamage 1351 1000 55
+MeleeRatio 1170 871
 Scro 22
 Room 39800
 Dungeon 275 1798900209 20820 386 455
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 9
 DMastery forge 1
 DMastery crypt 5
-HMV  711 1159 3350 4344 392 816
+HMV  965 1159 2856 4344 469 816
 NewGold 67
 NewPlat 4813
-NewCopp 163
+NewCopp 475
 NewSilv 27
 BankCP 0
 IntTime 1798846174
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4150
+AchKills 4153
 AchQuests 0
 AchDeaths 20
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 902794149 1098047782 1103516333 1255184829 1424
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7509 7512 7514-7519 7521-7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 18009 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500-7502 7504-7505 7508 7510 7515 18007 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798899086
+LastOut  1798899146
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798828893
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4680
-Exp  168868
+Exp  169168
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -273,9 +273,9 @@ Trai 17
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -30
+Save  -36
 Alig  -1000
-Hit   3
+Hit   9
 Dam   10
 ACs -131 -131 -131 -131
 Attr 13 13 13 13 13 9
@@ -371,25 +371,12 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'haste'  55  58   4   2    2097152          0
-AffD 'armor'  53  11 -20  17          0          0
-AffD 'sanctuary'  49  58   0   0        128          0
-AffD 'shield'  54  49 -20  17          0          0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 77 -1 -1 1
-Spell 1 'heal'
+AffD 'bless'  55  60  -6  24          0          0
+AffD 'bless'  55  60   6  18          0          0
+AffD 'haste'  55  57   4   2    2097152          0
+AffD 'armor'  53  10 -20  17          0          0
+AffD 'sanctuary'  49  57   0   0        128          0
+AffD 'shield'  54  48 -20  17          0          0
 End
 
 #O
@@ -1080,6 +1067,21 @@ Cost 10000
 Cond 100
 Repd 0
 Spell 1 'word of recall'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
