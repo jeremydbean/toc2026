@@ -57584,3 +57584,20 @@
 1798892576	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1798892601	moved	-	0	0	-	2600	component	85	a vial of crushed tarrasque scale	86409	0	24594	abyss.are	4316	dresden_xmas.are
 1798892601	moved	-	0	0	-	2601	herb	34	an amaranth plant	86409	0	8717	kerofk.are	10169	glitter.are
+1798892609	cmd	Astarti	55	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798892610	cmd	Astarti	55	40222	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798892612	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	north		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1798892614	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798892615	cmd	Astarti	55	40230	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798892616	cmd	Astarti	55	40230	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Guardian. // Your tentacle *** DEVASTATES *** The Guardian! [-62]	-	+
+1798892619	cmd	Astarti	55	40230	dungeon.are	fighting	100	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798892620	cmd	Astarti	55	40230	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798892620	cmd	Astarti	55	40230	dungeon.are	fighting	100	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798892620	cmd	Astarti	55	40230	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch decimates The Guardian! [-27]	-	-
+1798892623	cmd	Astarti	55	40230	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch mauls The Guardian. [-21]	-	-
+1798892626	cmd	Astarti	55	40230	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell injures The Guardian. [-16]	-	-
+1798892630	cmd	Astarti	55	40230	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch hits The Guardian. [-11]	-	-
+1798892633	cmd	Astarti	55	40230	dungeon.are	fighting	97	0	fight	cast	'cause serious'	Your spell injures The Guardian. [-13]	-	-
+1798892636	cmd	Astarti	55	40230	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798892639	cmd	Astarti	55	40230	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The Guardian and devour his life force. // Your touch scratches The Guardian. [-1]	-	-
+1798892642	cmd	Astarti	55	40230	dungeon.are	fighting	95	0	fight	cast	'cause serious'	Your spell MUTILATES The Guardian! [-39]	-	-
