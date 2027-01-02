@@ -58058,3 +58058,29 @@
 1798894620	cmd	Astarti	55	40237	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798894622	skill	Astarti	55	40237	dungeon.are	shield	77	78	success	cast
 1798894622	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield. // You have become better at shield!	-	-
+1798894628	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798894628	cmd	Astarti	55	40230	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798894630	cmd	Astarti	55	40223	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798894631	cmd	Astarti	55	40224	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1798894632	cmd	Astarti	55	40225	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798894634	cmd	Astarti	55	40226	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798894635	cmd	Astarti	55	40228	dungeon.are	standing	100	0	-	south		A narrow bridge over nothing //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798894636	cmd	Astarti	55	40229	dungeon.are	standing	100	0	-	south		A stair of floating stones //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.  Stepping stones	-	+
+1798894638	cmd	Astarti	55	40229	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Galdur the Grey Ward. // Your tentacle MASSACRES Galdur the Grey Ward! [-52]	-	+
+1798894641	cmd	Astarti	55	40229	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Galdur the Grey Ward. // Your tentacle MANGLES Galdur the Grey Ward! [-55]	-	+
+1798894643	cmd	Astarti	55	40229	dungeon.are	fighting	100	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures Galdur the Grey Ward. [-13] // Your grasping hands mauls Galdur the Grey Ward. [-23]	-	+
+1798894646	cmd	Astarti	55	40229	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Galdur the Grey Ward and they jiggle and shake. // Your shock sphere === OBLITERATES === Galdur the Grey Ward! [-122]	-	-
+1798894649	cmd	Astarti	55	40229	dungeon.are	fighting	96	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798894649	cmd	Astarti	55	40229	dungeon.are	fighting	96	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798894650	cmd	Astarti	55	40229	dungeon.are	fighting	96	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798894650	cmd	Astarti	55	40229	dungeon.are	fighting	96	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798894651	cmd	Astarti	55	40229	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind maims Galdur the Grey Ward! [-36]	-	-
+1798894654	cmd	Astarti	55	40229	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'		-	-
+1798894657	cmd	Astarti	55	40229	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind scratches Galdur the Grey Ward. [-4]	-	-
+1798894660	cmd	Astarti	55	40229	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch scratches Galdur the Grey Ward. [-3]	-	-
+1798894663	cmd	Astarti	55	40229	dungeon.are	fighting	91	0	fight	cast	'energy drain'		-	-
+1798894667	cmd	Astarti	55	40229	dungeon.are	fighting	87	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain mauls Galdur the Grey Ward. [-22]	-	-
+1798894670	cmd	Astarti	55	40229	dungeon.are	fighting	86	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain hits Galdur the Grey Ward. [-11]	-	-
+1798894673	cmd	Astarti	55	40229	dungeon.are	fighting	87	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798894676	cmd	Astarti	55	40229	dungeon.are	fighting	87	0	fight	cast	'cause light'	Your spell grazes Galdur the Grey Ward. [-7]	-	-
+1798894679	cmd	Astarti	55	40229	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Galdur the Grey Ward! [-64]	-	-
