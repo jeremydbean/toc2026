@@ -54178,3 +54178,16 @@
 1798875473	cmd	Astarti	54	40013	dungeon.are	standing	61	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (5/17 cleared), 188 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 662 experience, 0 quest points.	-	+
 1798875473	cmd	Astarti	54	39800	dungeon.are	standing	61	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798875474	cmd	Astarti	54	39800	dungeon.are	standing	61	0	-	compare	'fine kite shield'	A) a Fine kite shield -- Common, item level 54 // B) a Stout buckler of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798875476	cmd	Astarti	54	39800	dungeon.are	standing	61	0	-	compare	'sturdy gloves'	A) Sturdy gloves -- Common, item level 54 // B) Champion's gloves of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798875476	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1798875478	cmd	Astarti	54	39800	dungeon.are	standing	61	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798875478	item	Astarti	54	39800	dungeon.are	39829	a Fine kite shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798875478	item	Astarti	54	39800	dungeon.are	39827	Sturdy gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798875478	got	Astarti	54	39800	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	salvage	-
+1798875478	item	Astarti	54	39800	dungeon.are	39831	a Superior girdle of the Oak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798875478	coin	Astarti	54	39800	dungeon.are	+2755080	other	salvage	-	4468861634
+1798875478	cmd	Astarti	54	39800	dungeon.are	standing	61	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect gloomstone. // 3 pieces: 2p 75g 50s 80c.	-	-
+1798875479	cmd	Astarti	54	39800	dungeon.are	standing	61	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798875479	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	9000	walkto
+1798875484	coin	Astarti	54	4208	dresden_xmas.are	-750000	spent	heal	-	4468111634
+1798875484	cmd	Astarti	54	4208	dresden_xmas.are	standing	61	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
