@@ -58159,3 +58159,11 @@
 1798894868	cmd	Astarti	55	40237	dungeon.are	standing	16	0	-	west		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
 1798894870	cmd	Astarti	55	40237	dungeon.are	standing	16	0	-	sleep		You go to sleep.	-	-
 1798894943	moved	-	0	0	-	2701	component	76	a vial of dragons blood	86455	0	23	connect.are	29231	korzath2.are
+1798895006	moved	-	0	0	-	2702	component	79	a glass container of cobwebs	86458	0	7281	sewer.are	29484	world.are
+1798895006	moved	-	0	0	-	2703	herb	36	a belladonna plant	86458	0	9650	newthalo.are	18083	icekeep.are
+1798895006	moved	-	0	0	-	2704	herb	42	a marjoram plant	86458	0	29361	voyage.are	8829	kerofk.are
+1798895006	moved	-	0	0	-	2705	component	78	a vial of demons blood	86458	0	779	camelot.are	1608	wyvern.are
+1798895006	moved	-	0	0	-	2706	herb	40	a clove	86458	0	4034	moria.are	20574	emerald.are
+1798895006	moved	-	0	0	-	2707	herb	35	a sprig of angelica	86458	0	16042	pirate.are	20583	emerald.are
+1798895008	cmd	Astarti	55	40237	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1798895009	cmd	Astarti	55	40237	dungeon.are	standing	97	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
