@@ -57248,3 +57248,47 @@
 1798890659	moved	-	0	0	-	2508	herb	37	a sprig of catnip	86442	0	13537	hell.are	2803	trollden.are
 1798890662	cmd	Astarti	55	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798890663	cmd	Astarti	55	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798890665	cmd	Astarti	55	40192	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1798890667	cmd	Astarti	55	40193	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
+1798890668	cmd	Astarti	55	40194	dungeon.are	standing	100	0	-	north		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798890669	cmd	Astarti	55	40195	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798890671	cmd	Astarti	55	40196	dungeon.are	standing	100	0	-	north		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.  The stones here	-	+
+1798890672	cmd	Astarti	55	40196	dungeon.are	standing	100	0	-	kill	foe	The guardian demon parries your attack. // Your stab misses the guardian demon. [-0] // The guardian demon dodges your attack.	-	-
+1798890675	cmd	Astarti	55	40196	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the guardian demon. // Your tentacle ^^^ DESTROYS ^^^ the guardian demon! [-87]	-	+
+1798890678	cmd	Astarti	55	40196	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the guardian demon. // Your tentacle devastates the guardian demon! [-31]	-	+
+1798890681	cmd	Astarti	55	40196	dungeon.are	fighting	91	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the guardian demon. // Your tentacle *** DEVASTATES *** the guardian demon! [-67]	-	+
+1798890684	got	Astarti	55	40196	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the guardian demon
+1798890684	coin	Astarti	55	40196	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	4624279631
+1798890684	coin	Astarti	55	40196	dungeon.are	+106	loot	cast	corpse of the guardian demon	4624279737
+1798890684	cmd	Astarti	55	40196	dungeon.are	fighting	87	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the guardian demon. // Your tentacle ^^^ DESTROYS ^^^ the guardian demon! [-93]	-	+
+1798890687	cmd	Astarti	55	40196	dungeon.are	standing	87	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (14/20 cleared), 138 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798890687	cmd	Astarti	55	40197	dungeon.are	standing	87	0	-	east		You choke and gag on noxious fumes that fill the air. // A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Gravity	-	+
+1798890687	cmd	Astarti	55	40197	dungeon.are	standing	87	0	-	east		A champion lost soul lunges into your path before you can get away! // You dodge a champion lost soul's attack.	-	-
+1798890688	cmd	Astarti	55	40197	dungeon.are	fighting	85	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion lost soul. // Your tentacle DISEMBOWELS a champion lost soul! [-43]	-	+
+1798890692	cmd	Astarti	55	40197	dungeon.are	fighting	83	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a champion lost soul. [-16] // Your grasping hands mauls a champion lost soul. [-24]	-	+
+1798890695	cmd	Astarti	55	40197	dungeon.are	fighting	81	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a champion lost soul! [-192]	-	-
+1798890698	cmd	Astarti	55	40197	dungeon.are	fighting	79	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion lost soul. // Your tentacle scratches a champion lost soul. [-1]	-	+
+1798890701	cmd	Astarti	55	40197	dungeon.are	fighting	80	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion lost soul. // Your tentacle ^^^ DESTROYS ^^^ a champion lost soul! [-82]	-	+
+1798890704	got	Astarti	55	40197	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Guardian
+1798890704	coin	Astarti	55	40197	dungeon.are	+2	loot	autoloot	corpse of The Guardian	4624279739
+1798890704	coin	Astarti	55	40197	dungeon.are	+100	loot	cast	corpse of The Guardian	4624279839
+1798890704	cmd	Astarti	55	40197	dungeon.are	fighting	80	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion lost soul. // Your tentacle *** DEVASTATES *** a champion lost soul! [-69]	-	+
+1798890707	got	Astarti	55	40197	dungeon.are	39834	Grimcharm, a torc	armor	55	59488440	autoloot	corpse of a champion lost soul
+1798890707	got	Astarti	55	40197	dungeon.are	39824	a Plain circlet	armor	55	14872110	autoloot	corpse of a champion lost soul
+1798890707	coin	Astarti	55	40197	dungeon.are	+2	loot	autoloot	corpse of a champion lost soul	4624279841
+1798890707	coin	Astarti	55	40197	dungeon.are	+108	loot	cast	corpse of a champion lost soul	4624279949
+1798890707	cmd	Astarti	55	40197	dungeon.are	fighting	80	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion lost soul. // Your tentacle scratches a champion lost soul. [-2]	-	+
+1798890710	cmd	Astarti	55	40197	dungeon.are	standing	80	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (16/20 cleared), 137 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798890711	cmd	Astarti	55	40197	dungeon.are	standing	80	0	-	wear	'grimcharm torc'	You stop using a Plain amulet. // You wear Grimcharm, a torc around your neck.	-	-
+1798890711	got	Astarti	55	40197	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798890711	cmd	Astarti	55	40197	dungeon.are	standing	80	0	-	get	key	You get a tarnished vault key.	-	-
+1798890711	got	Astarti	55	40197	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798890711	cmd	Astarti	55	40197	dungeon.are	standing	80	0	-	get	all	You get a tattered dungeon map.	-	-
+1798890711	cmd	Astarti	55	40197	dungeon.are	standing	80	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798890713	cmd	Astarti	55	40198	dungeon.are	standing	80	0	-	east		A pocket of whispering dark //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798890714	cmd	Astarti	55	40198	dungeon.are	standing	80	0	-	kill	foe	The guardian demon parries your attack. // Your stab decimates the guardian demon! [-26] // The guardian demon parries your attack.	-	-
+1798890717	cmd	Astarti	55	40198	dungeon.are	fighting	80	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798890717	cmd	Astarti	55	40198	dungeon.are	fighting	80	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798890718	cmd	Astarti	55	40198	dungeon.are	fighting	80	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the guardian demon and they jiggle and shake. // Your shock sphere === OBLITERATES === the guardian demon! [-123]	-	-
+1798890721	cmd	Astarti	55	40198	dungeon.are	fighting	80	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the guardian demon and they jiggle and shake. // Your shock sphere === OBLITERATES === the guardian demon! [-150]	-	-
+1798890724	cmd	Astarti	55	40198	dungeon.are	fighting	78	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the guardian demon and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the guardian demon! [-99]	-	-
