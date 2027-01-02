@@ -55081,3 +55081,26 @@
 1798879265	cmd	Astarti	54	40062	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
 1798879527	cmd	Astarti	54	40062	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
 1798879528	cmd	Astarti	54	40062	dungeon.are	standing	96	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798879530	cmd	Astarti	54	40063	dungeon.are	standing	96	0	-	west		A narrow water tunnel //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798879532	cmd	Astarti	54	40064	dungeon.are	standing	96	0	-	west		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1798879533	cmd	Astarti	54	40065	dungeon.are	standing	96	0	-	west		A flooded corridor //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.  The water here hides sudden	-	+
+1798879535	cmd	Astarti	54	40066	dungeon.are	standing	96	0	-	north		You choke and gag on noxious fumes that fill the air. // A drowned chapel //   The walls are crusted with barnacles and pale coral.  Carvings of	-	+
+1798879536	cmd	Astarti	54	40067	dungeon.are	standing	96	0	-	north		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
+1798879537	cmd	Astarti	54	40067	dungeon.are	fighting	96	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hopoacinth. // Your tentacle *** DEVASTATES *** a hopoacinth! [-68]	-	+
+1798879541	coin	Astarti	54	40067	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	4468138114
+1798879541	coin	Astarti	54	40067	dungeon.are	+104	loot	cast	corpse of a hopoacinth	4468138218
+1798879541	cmd	Astarti	54	40067	dungeon.are	fighting	94	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hopoacinth. // Your tentacle hits a hopoacinth. [-12]	-	+
+1798879544	cmd	Astarti	54	40067	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hopoacinth. // Your tentacle *** DEVASTATES *** a hopoacinth! [-80]	-	+
+1798879547	cmd	Astarti	54	40067	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hopoacinth. // Your tentacle grazes a hopoacinth. [-6]	-	+
+1798879550	got	Astarti	54	40067	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a hopoacinth
+1798879550	coin	Astarti	54	40067	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	4468138220
+1798879550	coin	Astarti	54	40067	dungeon.are	+104	loot	cast	corpse of a hopoacinth	4468138324
+1798879550	cmd	Astarti	54	40067	dungeon.are	fighting	90	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a hopoacinth. // Your tentacle *** DEVASTATES *** a hopoacinth! [-68]	-	+
+1798879553	cmd	Astarti	54	40067	dungeon.are	standing	90	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 54 (8/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4947 experience, 38 quest points.	-	+
+1798879553	cmd	Astarti	54	40068	dungeon.are	standing	90	0	-	north		A temple hall knee-deep in water //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798879553	cmd	Astarti	54	40069	dungeon.are	standing	90	0	-	north		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1798879555	cmd	Astarti	54	40070	dungeon.are	standing	90	0	-	north		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
+1798879556	cmd	Astarti	54	40070	dungeon.are	standing	90	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle DISMEMBERS a morkoth! [-47]	-	+
+1798879559	cmd	Astarti	54	40070	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle *** DEVASTATES *** a morkoth! [-78]	-	+
+1798879562	cmd	Astarti	54	40070	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle MANGLES a morkoth! [-56]	-	+
+1798879564	cmd	Astarti	54	40070	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle *** DEVASTATES *** a morkoth! [-65]	-	+
