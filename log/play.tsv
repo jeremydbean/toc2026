@@ -51203,3 +51203,15 @@
 1798859276	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=1 secs=900
 1798859686	cmd	Astarti	54	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798859687	cmd	Astarti	54	40092	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798859692	cmd	Astarti	54	40092	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798859692	cmd	Astarti	54	40093	dungeon.are	standing	100	0	-	east		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798859693	cmd	Astarti	54	40094	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798859695	cmd	Astarti	54	40095	dungeon.are	standing	100	0	-	east		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798859696	cmd	Astarti	54	40096	dungeon.are	standing	100	0	-	east		A rigged corridor //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.  Tripwires are	-	+
+1798859697	cmd	Astarti	54	40097	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You hit yourself. [-11] // A hall of dice tables	-	+
+1798859698	cmd	Astarti	54	40098	dungeon.are	standing	98	0	-	east		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798859700	cmd	Astarti	54	40100	dungeon.are	standing	98	0	-	north		A storeroom of plunder //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.	-	+
+1798859701	cmd	Astarti	54	40101	dungeon.are	standing	98	0	-	north		A fortified gate //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798859702	cmd	Astarti	54	40102	dungeon.are	standing	98	0	-	west		The bandit lord's hall //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798859703	cmd	Astarti	54	40102	dungeon.are	fighting	98	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798859704	cmd	Astarti	54	40102	dungeon.are	fighting	98	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches Ironjaw Brask the Ransom-Taker. [-1] // Your grasping hands scratches Ironjaw Brask the Ransom-Taker. [-2]	-	+
