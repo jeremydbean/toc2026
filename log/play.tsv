@@ -58482,3 +58482,13 @@
 1798897162	cmd	Astarti	55	4216	dresden_xmas.are	standing	1	0	-	stand		You are already standing.	-	-
 1798897162	area	Astarti	55	40250	dungeon.are	dresden_xmas.are	dungeon.are	17	dungeon
 1798897162	cmd	Astarti	55	40250	dungeon.are	standing	1	0	-	dungeon	return	You make your way back down to your party. // The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint,	-	+
+1798897167	cmd	Astarti	55	40251	dungeon.are	standing	1	0	-	east		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798897168	cmd	Astarti	55	40252	dungeon.are	standing	1	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
+1798897170	got	Astarti	55	40252	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798897170	cmd	Astarti	55	40252	dungeon.are	standing	1	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798897170	got	Astarti	55	40252	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798897170	cmd	Astarti	55	40252	dungeon.are	standing	1	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798897171	cmd	Astarti	55	40252	dungeon.are	standing	1	0	-	sleep		You go to sleep.	-	-
+1798897214	moved	-	0	0	-	2782	component	84	a vial of froghemoth saliva	86412	0	125	smurf.are	1104	shire.are
+1798897214	moved	-	0	0	-	2781	component	61	a mummy's wrapping	86487	0	9904	valhalla.are	933	olympus.are
+1798897214	laid	-	0	0	-	4095	herb	41	a sprig of mistletoe	10105	glitter.are	scatter
