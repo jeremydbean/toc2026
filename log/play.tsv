@@ -58892,3 +58892,94 @@
 1798898642	cmd	Astarti	55	40251	dungeon.are	standing	26	0	-	east		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1798898643	cmd	Astarti	55	40252	dungeon.are	standing	26	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
 1798898644	cmd	Astarti	55	40252	dungeon.are	standing	26	0	-	sleep		You go to sleep.	-	-
+1798898770	cmd	Astarti	55	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798898771	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798898774	cmd	Astarti	55	40251	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798898775	cmd	Astarti	55	40250	dungeon.are	standing	100	0	-	west		The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The way you came is	-	+
+1798898776	cmd	Astarti	55	40265	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1798898778	cmd	Astarti	55	40264	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1798898779	cmd	Astarti	55	40263	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1798898780	cmd	Astarti	55	40262	dungeon.are	standing	100	0	-	south		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1798898781	cmd	Astarti	55	40261	dungeon.are	standing	100	0	-	south		A shard of drifting rock //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1798898783	cmd	Astarti	55	40261	dungeon.are	fighting	96	0	fight	cast	'energy drain'		-	-
+1798898786	cmd	Astarti	55	40261	dungeon.are	fighting	93	0	fight	cast	'cause light'	Your spell scratches the lost soul. [-4]	-	-
+1798898789	cmd	Astarti	55	40261	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch the lost soul and devour his life force. // Your touch wounds the lost soul. [-17]	-	-
+1798898792	cmd	Astarti	55	40261	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'	You touch the lost soul and devour his life force. // Your touch mauls the lost soul. [-21]	-	-
+1798898795	cmd	Astarti	55	40261	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'		-	-
+1798898799	cmd	Astarti	55	40261	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the lost soul! [-41]	-	-
+1798898802	cmd	Astarti	55	40261	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the lost soul! [-45]	-	-
+1798898805	cmd	Astarti	55	40261	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the lost soul! [-63]	-	-
+1798898809	cmd	Astarti	55	40261	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle decimates the lost soul! [-26]	-	+
+1798898812	cmd	Astarti	55	40261	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle scratches the lost soul. [-1]	-	+
+1798898815	cmd	Astarti	55	40261	dungeon.are	fighting	85	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle decimates the lost soul! [-26]	-	+
+1798898818	got	Astarti	55	40261	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the lost soul
+1798898818	coin	Astarti	55	40261	dungeon.are	+2	loot	autoloot	corpse of the lost soul	4806106681
+1798898818	coin	Astarti	55	40261	dungeon.are	+106	loot	cast	corpse of the lost soul	4806106787
+1798898818	cmd	Astarti	55	40261	dungeon.are	fighting	81	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle *** DEVASTATES *** the lost soul! [-65]	-	+
+1798898821	cmd	Astarti	55	40261	dungeon.are	standing	81	0	-	dungeon		The Unlit Expanse, floor 4 of 4 at level 55 (14/23 cleared), 2 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Xoth Hunger at the Edge: Fire Enchanted.	-	+
+1798898822	cmd	Astarti	55	40261	dungeon.are	standing	81	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798898822	cmd	Astarti	55	40260	dungeon.are	standing	81	0	-	south		A gallery of frozen light //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798898823	got	Astarti	55	40260	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39827	Plain gauntlets	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39823	a Rusted hauberk	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39829	a Rusted shield	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39829	a Sturdy tower shield	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	3138	a buffalo water skin	drink container	0	48	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39808	a loaf of hearth bread	food	1	0	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39823	an Arcane hauberk	armor	53	28662612	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39826	Keen boots	armor	53	28662612	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39832	Stormband, a bracer	armor	53	57325224	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39824	a Stout coif of Branani	armor	53	28662612	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39825	Champion's greaves of Devota	armor	53	28662612	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39953	a clear gloomstone	treasure	18	367488	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39828	vambraces of the Oak	armor	53	28662612	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39829	a Stout buckler of the Owl	armor	53	28662612	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39943	a clear sapphire	treasure	18	367488	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39954	a flawless gloomstone	treasure	24	1224960	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39830	a Champion's mantle of the Oak	armor	53	28662612	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39833	an Arcane band of Branani	armor	54	29203416	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39832	a Lucky cuff of the Oak	armor	54	29203416	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39943	a clear sapphire	treasure	18	367488	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39953	a clear gloomstone	treasure	18	367488	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	29933	a cup of hot spiced cider	food	0	250000	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39833	Grimloop, a ring	armor	54	58406832	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39827	Runegrip gloves	armor	54	58406832	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39834	a torc of Elestair	armor	54	29203416	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39936	a radiant topaz	treasure	36	3857112	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39820	Gravebite of the Wastes	weapon	54	87610248	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39944	a flawless sapphire	treasure	24	1224960	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39831	a Champion's sash of Draga	armor	54	29203416	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39827	Irongrip gloves	armor	54	58406832	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39832	Ashband, a bracer	armor	54	58406832	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39936	a radiant topaz	treasure	36	3857112	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39956	a radiant gloomstone	treasure	36	3857112	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39837	a draught of second wind	potion	55	7436055	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39834	Grimcharm, a torc	armor	55	59488440	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39837	a draught of second wind	potion	55	7436055	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39834	a Rusted amulet	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39829	Nightward, a shield	armor	55	59488440	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39837	a draught of second wind	potion	55	7436055	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39824	a Fine coif	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39830	a cloak of the Ox	armor	55	29744220	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39825	Sturdy leggings	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39829	a Lucky shield	armor	55	29744220	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39837	a draught of deep mana	potion	55	7436055	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39826	Stout boots of the Sage	armor	55	29744220	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39800	a tarnished vault key	key	1	0	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39826	Sound sabatons	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39833	a Plain band	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39834	a Sturdy amulet	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39827	Sturdy gauntlets	armor	55	14872110	own-corpse	corpse of Astarti
+1798898823	got	Astarti	55	40260	dungeon.are	39837	a draught of deep mana	potion	55	7436055	own-corpse	corpse of Astarti
+1798898823	cmd	Astarti	55	40260	dungeon.are	standing	81	1	-	get	all corpse	You get a loaf of hearth bread from corpse of Astarti. // You get a loaf of hearth bread from corpse of Astarti. // You get Plain gauntlets from corpse of Astarti.	-	+
+1798898824	cmd	Astarti	55	40260	dungeon.are	standing	81	0	-	wear	all	You wear Sturdy gauntlets on your hands. // You wear a Sturdy amulet around your neck. // You wear a Plain band on your left finger.	-	+
+1798898824	cmd	Astarti	55	40260	dungeon.are	standing	81	2	-	wear	upgrade	You stop using Sound sabatons. // You wear Keen boots on your feet. // You stop using a Lucky shield.	-	+
