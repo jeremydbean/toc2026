@@ -58054,3 +58054,7 @@
 1798894426	cmd	Astarti	55	40237	dungeon.are	standing	51	0	-	west		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
 1798894427	cmd	Astarti	55	40237	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
 1798894496	moved	-	0	0	-	2681	component	56	a dragons claw	86426	0	13452	hell.are	10281	tritia.are
+1798894617	moved	-	0	0	-	2682	component	72	a minotaur's ear	86473	0	7713	ultima.are	5733	mid_ruin.are
+1798894620	cmd	Astarti	55	40237	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798894622	skill	Astarti	55	40237	dungeon.are	shield	77	78	success	cast
+1798894622	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield. // You have become better at shield!	-	-
