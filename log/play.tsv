@@ -50561,3 +50561,5 @@
 1798855806	cmd	Astarti	53	40063	dungeon.are	standing	17	0	-	north		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1798855808	cmd	Astarti	53	40062	dungeon.are	standing	17	0	-	east		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
 1798855809	cmd	Astarti	53	40062	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798856129	cmd	Astarti	53	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798856130	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'sanctuary'	You lost your concentration.	-	-
