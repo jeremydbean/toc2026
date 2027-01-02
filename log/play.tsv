@@ -58654,3 +58654,26 @@
 1798897710	cmd	Astarti	55	40252	dungeon.are	standing	50	0	-	sleep		You go to sleep.	-	-
 1798897711	moved	-	0	0	-	2791	component	83	a vial of thessalhydra venom	86410	0	7430	sewer.are	4027	moria.are
 1798897761	cmd	Astarti	55	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798897762	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798897765	cmd	Astarti	55	40269	dungeon.are	standing	100	0	-	west		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
+1798897766	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	east		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
+1798897767	cmd	Astarti	55	40251	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798897768	cmd	Astarti	55	40250	dungeon.are	standing	100	0	-	west		The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The way you came is	-	+
+1798897770	cmd	Astarti	55	40265	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1798897771	cmd	Astarti	55	40265	dungeon.are	standing	90	0	-	cast	'moonbeam' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798897771	cmd	Astarti	55	40265	dungeon.are	standing	90	0	-	kill	foe	Your stab misses The Demi-Lich. [-0] // Your stab misses The Demi-Lich. [-0]	-	-
+1798897774	cmd	Astarti	55	40265	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch wounds The Demi-Lich. [-20]	-	-
+1798897777	cmd	Astarti	55	40265	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS The Demi-Lich! [-48]	-	-
+1798897780	cmd	Astarti	55	40265	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind mauls The Demi-Lich. [-21]	-	-
+1798897783	cmd	Astarti	55	40265	dungeon.are	fighting	81	0	fight	cast	'cause serious'	Your spell mauls The Demi-Lich. [-24]	-	-
+1798897786	cmd	Astarti	55	40265	dungeon.are	fighting	78	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS The Demi-Lich! [-45]	-	-
+1798897789	cmd	Astarti	55	40265	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind injures The Demi-Lich. [-16]	-	-
+1798897792	cmd	Astarti	55	40265	dungeon.are	fighting	72	0	fight	cast	'chill touch'	The Demi-Lich turns blue and shivers. // Your chilling touch devastates The Demi-Lich! [-29]	-	-
+1798897796	cmd	Astarti	55	40265	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind mauls The Demi-Lich. [-22]	-	-
+1798897799	cmd	Astarti	55	40265	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch grazes The Demi-Lich. [-5]	-	-
+1798897802	cmd	Astarti	55	40265	dungeon.are	fighting	63	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain wounds The Demi-Lich. [-17]	-	-
+1798897805	cmd	Astarti	55	40265	dungeon.are	fighting	63	0	fight	cast	'dust devil'	Your shrieking wind hits The Demi-Lich. [-12]	-	-
+1798897808	cmd	Astarti	55	40265	dungeon.are	fighting	59	0	fight	cast	'cause serious'	Your spell mauls The Demi-Lich. [-21]	-	-
+1798897811	cmd	Astarti	55	40265	dungeon.are	fighting	56	0	fight	cast	'cause light'	Your spell wounds The Demi-Lich. [-18]	-	-
+1798897811	moved	-	0	0	-	2792	component	72	a minotaur's ear	86440	0	1815	haven.are	4110	moria.are
+1798897814	cmd	Astarti	55	40265	dungeon.are	fighting	54	0	fight	cast	'cause serious'	Your spell MUTILATES The Demi-Lich! [-39]	-	-
