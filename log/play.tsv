@@ -55922,3 +55922,27 @@
 1798883576	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=7 secs=900
 1798883896	cmd	Astarti	54	40091	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798883897	cmd	Astarti	54	40091	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798883900	cmd	Astarti	54	40096	dungeon.are	standing	100	0	-	north		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The walls are // crusted with barnacles and pale coral.	-	+
+1798883901	cmd	Astarti	54	40095	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  The water here is // very still and very black.	-	+
+1798883902	cmd	Astarti	54	40097	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.	-	+
+1798883904	cmd	Astarti	54	40097	dungeon.are	standing	100	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a morkoth! [-200]	-	-
+1798883907	cmd	Astarti	54	40097	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a morkoth! [-98]	-	-
+1798883909	cmd	Astarti	54	40097	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798883910	cmd	Astarti	54	40097	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a morkoth! [-222]	-	-
+1798883913	cmd	Astarti	54	40097	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a morkoth! [-117]	-	-
+1798883916	coin	Astarti	54	40097	dungeon.are	+2	loot	autoloot	corpse of a morkoth	4555741412
+1798883916	coin	Astarti	54	40097	dungeon.are	+100	loot	cast	corpse of a morkoth	4555741512
+1798883916	cmd	Astarti	54	40097	dungeon.are	fighting	97	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a morkoth! [-182]	-	+
+1798883919	cmd	Astarti	54	40097	dungeon.are	standing	97	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (17/18 cleared), 47 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 8621 experience, 65 quest points.	-	+
+1798883919	cmd	Astarti	54	40104	dungeon.are	standing	97	0	-	north		A flooded antechamber //   Cold water swirls about your knees, smelling of salt and rot.  The walls // are crusted with barnacles and pale coral.  A great carved arch opens on	-	+
+1798883921	cmd	Astarti	54	40104	dungeon.are	standing	97	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes Drogo the Bloodsworn and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ Drogo the Bloodsworn! [-100]	-	-
+1798883924	cmd	Astarti	54	40104	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Drogo the Bloodsworn and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< Drogo the Bloodsworn! [-202]	-	-
+1798883926	cmd	Astarti	54	40104	dungeon.are	fighting	94	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798883927	cmd	Astarti	54	40104	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures Drogo the Bloodsworn. [-15] // Your grasping hands wounds Drogo the Bloodsworn. [-20]	-	+
+1798883930	cmd	Astarti	54	40104	dungeon.are	fighting	88	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798883930	cmd	Astarti	54	40104	dungeon.are	fighting	88	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798883931	cmd	Astarti	54	40104	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind wounds Drogo the Bloodsworn. [-18]	-	-
+1798883934	cmd	Astarti	54	40104	dungeon.are	fighting	86	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes Drogo the Bloodsworn. [-5] // Your grasping hands scratches Drogo the Bloodsworn. [-4]	-	+
+1798883937	cmd	Astarti	54	40104	dungeon.are	fighting	83	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates Drogo the Bloodsworn! [-30] // Your grasping hands scratches Drogo the Bloodsworn. [-3]	-	+
+1798883940	cmd	Astarti	54	40104	dungeon.are	fighting	81	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches Drogo the Bloodsworn. [-4] // Your grasping hands injures Drogo the Bloodsworn. [-15]	-	+
+1798883943	cmd	Astarti	54	40104	dungeon.are	fighting	78	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates Drogo the Bloodsworn! [-25] // Your grasping hands hits Drogo the Bloodsworn. [-12]	-	+
