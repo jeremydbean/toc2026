@@ -57748,3 +57748,34 @@
 1798893182	coin	Astarti	55	40242	dungeon.are	+44610000	loot	get	an iron-bound chest	4672273863
 1798893182	cmd	Astarti	55	40242	dungeon.are	standing	80	0	-	get	all chest	You get a cloak of the Ox from an iron-bound chest. // Not an upgrade: -2% toughness over a Champion's mantle of the Oak. // You get 4461 gold coins from an iron-bound chest.	-	-
 1798893183	cmd	Astarti	55	40242	dungeon.are	standing	80	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798893186	cmd	Astarti	55	40227	dungeon.are	standing	80	0	-	south		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.  The	-	+
+1798893187	cmd	Astarti	55	40226	dungeon.are	standing	79	0	-	west		You sweat profusely, and your skin burns. // You injure yourself. [-16] // A pocket of whispering dark	-	+
+1798893188	cmd	Astarti	55	40226	dungeon.are	standing	78	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands maims A Night Gaunt! [-36] // Your grasping hands grazes A Night Gaunt. [-7]	-	+
+1798893191	cmd	Astarti	55	40226	dungeon.are	fighting	76	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates A Night Gaunt! [-28] // Your grasping hands injures A Night Gaunt. [-15]	-	+
+1798893194	cmd	Astarti	55	40226	dungeon.are	fighting	73	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates A Night Gaunt! [-28] // Your grasping hands injures A Night Gaunt. [-13]	-	+
+1798893197	cmd	Astarti	55	40226	dungeon.are	fighting	73	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits A Night Gaunt. [-10] // Your grasping hands injures A Night Gaunt. [-15]	-	+
+1798893200	cmd	Astarti	55	40226	dungeon.are	fighting	73	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims A Night Gaunt! [-35] // Your grasping hands wounds A Night Gaunt. [-17]	-	+
+1798893203	cmd	Astarti	55	40226	dungeon.are	fighting	71	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes A Night Gaunt. [-7] // Your grasping hands wounds A Night Gaunt. [-19]	-	+
+1798893206	cmd	Astarti	55	40226	dungeon.are	fighting	68	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES A Night Gaunt! [-37] // Your grasping hands scratches A Night Gaunt. [-1]	-	+
+1798893209	cmd	Astarti	55	40226	dungeon.are	fighting	65	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes A Night Gaunt. [-7] // Your grasping hands wounds A Night Gaunt. [-17]	-	+
+1798893212	cmd	Astarti	55	40226	dungeon.are	fighting	62	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls A Night Gaunt. [-24] // Your grasping hands DISMEMBERS A Night Gaunt! [-48]	-	+
+1798893215	cmd	Astarti	55	40226	dungeon.are	fighting	58	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits A Night Gaunt. [-9] // Your grasping hands injures A Night Gaunt. [-14]	-	+
+1798893219	coin	Astarti	55	40226	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	4672273865
+1798893219	coin	Astarti	55	40226	dungeon.are	+108	loot	cast	corpse of A Night Gaunt	4672273973
+1798893219	cmd	Astarti	55	40226	dungeon.are	fighting	56	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds A Night Gaunt. [-19] // A Night Gaunt is DEAD!!	-	+
+1798893222	cmd	Astarti	55	40226	dungeon.are	standing	56	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 55 (10/19 cleared), 95 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5820 experience, 38 quest points.	-	+
+1798893222	cmd	Astarti	55	40226	dungeon.are	standing	56	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798893222	cmd	Astarti	55	40226	dungeon.are	standing	56	0	-	unlock	north	*Click*	-	-
+1798893223	cmd	Astarti	55	40226	dungeon.are	standing	56	0	-	open	north	Ok.	-	-
+1798893223	cmd	Astarti	55	40239	dungeon.are	standing	56	0	-	north		A sealed starvault //   Sound comes a moment late, as if the air must think about carrying it. // Gravity leans a little to one side, then rights itself.  An iron-bound	-	+
+1798893224	cmd	Astarti	55	40239	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1798893224	cmd	Astarti	55	40239	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1798893225	got	Astarti	55	40239	dungeon.are	39825	Sturdy leggings	armor	55	14872110	get	an iron-bound chest
+1798893225	coin	Astarti	55	40239	dungeon.are	+44610000	loot	get	an iron-bound chest	4716883973
+1798893225	cmd	Astarti	55	40239	dungeon.are	standing	56	0	-	get	all chest	You get Sturdy leggings from an iron-bound chest. // Not an upgrade: -0% toughness over Champion's greaves of Devota. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798893225	moved	-	0	0	-	2635	component	79	a glass container of cobwebs	86430	0	10284	tritia.are	25027	mountain.are
+1798893225	moved	-	0	0	-	2636	herb	40	a clove	86430	0	10081	glitter.are	2902	firenewt.are
+1798893225	moved	-	0	0	-	2637	herb	48	an alfalfa sprout	86430	0	14012	whouse.are	24321	chess.are
+1798893226	cmd	Astarti	55	40226	dungeon.are	standing	57	0	-	south		A pocket of whispering dark //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798893227	cmd	Astarti	55	40228	dungeon.are	standing	57	0	-	south		A narrow bridge over nothing //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798893229	cmd	Astarti	55	40228	dungeon.are	standing	57	0	-	kill	foe	The Guardian parries your attack. // The Guardian parries your attack. // The Guardian parries your attack.	-	-
