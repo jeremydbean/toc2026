@@ -48874,3 +48874,34 @@
 1798848302	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	cast	'chill touch'	Cast the spell on whom?	-	-
 1798848303	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'fine cuff'	A) a Fine cuff -- Common, item level 53 // B) a Lucky bracer of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
 1798848304	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'warding belt'	A) a Warding belt -- Magic, item level 53 // B) a Superior girdle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798848306	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'girdle ox'	A) a girdle of the Ox -- Magic, item level 53 // B) a Superior girdle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798848308	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'sound bracer'	A) a Sound bracer -- Common, item level 53 // B) a Lucky bracer of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798848310	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'rusted band'	A) a Rusted band -- Junk, item level 53 // B) a Sound signet -- Common, item level 53 (worn) //                        A            B	-	+
+1798848311	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'cracked belt'	A) a Cracked belt -- Junk, item level 53 // B) a Superior girdle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798848313	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'plain torc'	A) a Plain torc -- Common, item level 53 // B) a Plain amulet -- Common, item level 53 (worn) //                        A            B	-	+
+1798848315	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'sound sash'	A) a Sound sash -- Common, item level 53 // B) a Superior girdle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798848317	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	compare	'hood sage'	A) a hood of the Sage -- Magic, item level 53 // B) a Lucky hood of the Ox -- Magic, item level 53 (worn) //                        A            B	-	+
+1798848318	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798848319	item	Astarti	53	39800	dungeon.are	39832	a Fine cuff	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39831	a Warding belt	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39831	a girdle of the Ox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39832	a Sound bracer	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39833	a Rusted band	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39831	a Cracked belt	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39834	a Plain torc	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39831	a Sound sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	item	Astarti	53	39800	dungeon.are	39824	a hood of the Sage	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798848319	coin	Astarti	53	39800	dungeon.are	+8265240	other	salvage	-	4049337286
+1798848319	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 8p 26g 52s 40c.	-	-
+1798848319	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	remove	'superior girdle oak'	You stop using a Superior girdle of the Oak.	-	-
+1798848319	item	Astarti	53	39800	dungeon.are	39955	a perfect gloomstone	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798848319	cmd	Astarti	53	39800	dungeon.are	standing	89	0	-	socket	'perfect gloomstone' 'superior girdle oak'	Mirabel sets a perfect gloomstone with a few quick turns of her pliers. // A Superior girdle of the Oak has 1 socket: //   1) a perfect gloomstone	-	-
+1798848319	cmd	Astarti	53	39800	dungeon.are	standing	89	0	-	wear	'superior girdle oak'	You wear a Superior girdle of the Oak about your waist.	-	-
+1798848320	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	remove	'lucky bracer owl'	You stop using a Lucky bracer of the Owl.	-	-
+1798848321	item	Astarti	53	39800	dungeon.are	39953	a clear gloomstone	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798848321	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	socket	'clear gloomstone' 'lucky bracer owl'	Mirabel sets a clear gloomstone with a few quick turns of her pliers. // A Lucky bracer of the Owl has 1 socket: //   1) a clear gloomstone	-	-
+1798848321	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	wear	'lucky bracer owl'	You wear a Lucky bracer of the Owl around your left wrist.	-	-
+1798848322	cmd	Astarti	53	39800	dungeon.are	standing	86	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1189 (0 of the 300 a day allows earned today).  Bounti	-	+
+1798848324	cmd	Astarti	53	40000	dungeon.are	standing	86	11	-	dungeon	start	Found for you: a Plain breastplate. // About the same as an Arcane hauberk. // Hollis Vane unlocks the grille.  "Redhand Stockade," he says.	-	+
+1798848327	cmd	Astarti	53	40000	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798848329	cmd	Astarti	53	40000	dungeon.are	standing	86	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
