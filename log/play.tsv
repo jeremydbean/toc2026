@@ -58469,3 +58469,16 @@
 1798897145	item	Astarti	55	40255	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	violence_update
 1798897145	death	Astarti	55	40255	dungeon.are	mob 39810 The Guardian	killer_lvl=54 last=34 acidic bite hp_before=-7 from=39810 age=0s big=36 smash from=39810 age=15s max_hp=1157 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=67 burst_secs=3 cause=(violence)
 1798897145	area	Astarti	55	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	5660	death
+1798897147	cleared	-	0	0	-	3937	herb	35	a sprig of angelica	4223	0	moved	mob 4613	(mobile_update)	0	-
+1798897148	cmd	Astarti	55	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798897149	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897150	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897152	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897153	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897156	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897156	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897159	cmd	Astarti	55	4216	dresden_xmas.are	standing	1	0	-	stand		You are already standing.	-	-
+1798897159	cmd	Astarti	55	4216	dresden_xmas.are	standing	1	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897162	cmd	Astarti	55	4216	dresden_xmas.are	standing	1	0	-	stand		You are already standing.	-	-
+1798897162	area	Astarti	55	40250	dungeon.are	dresden_xmas.are	dungeon.are	17	dungeon
+1798897162	cmd	Astarti	55	40250	dungeon.are	standing	1	0	-	dungeon	return	You make your way back down to your party. // The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint,	-	+
