@@ -57954,3 +57954,25 @@
 1798894207	moved	-	0	0	-	2675	herb	47	a sprig of saffron	86445	0	9161	dylan.are	2146	hood.are
 1798894210	cmd	Astarti	55	40237	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798894211	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798894216	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	cast	'shield'	You lost your concentration.	-	-
+1798894221	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798894221	cmd	Astarti	55	40230	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798894222	cmd	Astarti	55	40223	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798894224	cmd	Astarti	55	40224	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1798894225	cmd	Astarti	55	40240	dungeon.are	standing	100	0	-	south		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.  A faint draught	-	+
+1798894226	cmd	Astarti	55	40241	dungeon.are	standing	100	0	-	south		A narrow bridge over nothing //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798894228	cmd	Astarti	55	40241	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle *** DEVASTATES *** The Demi-Lich! [-66]	-	+
+1798894231	cmd	Astarti	55	40241	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798894231	cmd	Astarti	55	40241	dungeon.are	fighting	100	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798894231	cmd	Astarti	55	40241	dungeon.are	fighting	100	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798894232	cmd	Astarti	55	40241	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< The Demi-Lich! [-225]	-	-
+1798894235	cmd	Astarti	55	40241	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> The Demi-Lich! [-171]	-	-
+1798894238	cmd	Astarti	55	40241	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere === OBLITERATES === The Demi-Lich! [-125]	-	-
+1798894241	cmd	Astarti	55	40241	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ The Demi-Lich! [-118]	-	-
+1798894245	cmd	Astarti	55	40241	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ The Demi-Lich! [-93]	-	-
+1798894248	cmd	Astarti	55	40241	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> The Demi-Lich! [-153]	-	-
+1798894248	moved	-	0	0	-	2676	component	65	a dragon's scale	86427	0	18214	gelidia.are	1318	htower.are
+1798894248	moved	-	0	0	-	2677	herb	42	a marjoram plant	86427	0	2370	mahntor.are	9161	dylan.are
+1798894251	coin	Astarti	55	40241	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	4716884509
+1798894251	coin	Astarti	55	40241	dungeon.are	+104	loot	cast	corpse of The Demi-Lich	4716884613
+1798894251	cmd	Astarti	55	40241	dungeon.are	fighting	95	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> The Demi-Lich! [-194]	-	+
