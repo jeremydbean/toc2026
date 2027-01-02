@@ -52564,3 +52564,60 @@
 1798865293	cmd	Astarti	54	40225	dungeon.are	standing	91	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (4/22 cleared), 151 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4258 experience, 38 quest points.	-	+
 1798865293	cmd	Astarti	54	40226	dungeon.are	standing	91	0	-	north		A flooded corridor //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  The water	-	+
 1798865293	cmd	Astarti	54	40226	dungeon.are	standing	91	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798865295	cmd	Astarti	54	40226	dungeon.are	standing	91	0	-	kill	foe	Your crush misses a koalinth. [-0] // Your crush misses a koalinth. [-0] // A koalinth parries your attack.	-	-
+1798865298	cmd	Astarti	54	40226	dungeon.are	fighting	89	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims a koalinth! [-36] // Your grasping hands devastates a koalinth! [-29]	-	+
+1798865301	cmd	Astarti	54	40226	dungeon.are	fighting	89	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates a koalinth! [-32] // Your grasping hands decimates a koalinth! [-28]	-	+
+1798865303	cmd	Astarti	54	40226	dungeon.are	fighting	89	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls a koalinth. [-22] // Your grasping hands wounds a koalinth. [-19]	-	+
+1798865306	cmd	Astarti	54	40226	dungeon.are	fighting	88	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims a koalinth! [-35] // Your grasping hands decimates a koalinth! [-25]	-	+
+1798865309	cmd	Astarti	54	40226	dungeon.are	fighting	86	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a koalinth. [-20] // Your grasping hands devastates a koalinth! [-30]	-	+
+1798865309	skill	Astarti	54	40226	dungeon.are	flail	14	15	success	(violence)
+1798865312	cmd	Astarti	54	40226	dungeon.are	fighting	85	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates a koalinth! [-26] // Your grasping hands devastates a koalinth! [-30]	-	+
+1798865315	cmd	Astarti	54	40226	dungeon.are	fighting	85	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates a koalinth! [-25] // Your grasping hands wounds a koalinth. [-20]	-	+
+1798865318	cmd	Astarti	54	40226	dungeon.are	fighting	83	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a koalinth. [-14] // Your grasping hands grazes a koalinth. [-8]	-	+
+1798865321	cmd	Astarti	54	40226	dungeon.are	fighting	82	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates a koalinth! [-32] // Your grasping hands DISEMBOWELS a koalinth! [-42]	-	+
+1798865325	cmd	Astarti	54	40226	dungeon.are	fighting	80	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES a koalinth! [-39] // Your grasping hands hits a koalinth. [-11]	-	+
+1798865328	cmd	Astarti	54	40226	dungeon.are	fighting	79	0	fight	time		It is 7 o'clock am, Day of Thunder, 10th the Month of the Dragon. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Sat Jan  2 04:48:48 2027	-	+
+1798865328	got	Astarti	54	40226	dungeon.are	39832	a Sound armband	armor	54	14601708	autoloot	corpse of a koalinth
+1798865328	got	Astarti	54	40226	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a koalinth
+1798865328	coin	Astarti	54	40226	dungeon.are	+2	loot	autoloot	corpse of a koalinth	4313411469
+1798865328	coin	Astarti	54	40226	dungeon.are	+100	loot	cast	corpse of a koalinth	4313411569
+1798865328	cmd	Astarti	54	40226	dungeon.are	fighting	79	2	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a koalinth. [-17] // A koalinth is DEAD!!	-	+
+1798865331	cmd	Astarti	54	40226	dungeon.are	standing	79	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (5/22 cleared), 150 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4358 experience, 38 quest points.	-	+
+1798865331	cmd	Astarti	54	40226	dungeon.are	standing	79	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798865332	cmd	Astarti	54	40227	dungeon.are	standing	79	0	-	west		You choke and gag on noxious fumes that fill the air. // A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  A broken	-	+
+1798865333	cmd	Astarti	54	40227	dungeon.are	standing	79	5	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle ^^^ DESTROYS ^^^ a morkoth! [-87]	-	+
+1798865336	cmd	Astarti	54	40227	dungeon.are	fighting	79	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle DISMEMBERS a morkoth! [-48]	-	+
+1798865338	cmd	Astarti	54	40227	dungeon.are	fighting	79	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle DISEMBOWELS a morkoth! [-43]	-	+
+1798865341	cmd	Astarti	54	40227	dungeon.are	fighting	77	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle decimates a morkoth! [-27]	-	+
+1798865344	cmd	Astarti	54	40227	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle *** DEVASTATES *** a morkoth! [-63]	-	+
+1798865347	got	Astarti	54	40227	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a morkoth
+1798865347	coin	Astarti	54	40227	dungeon.are	+2	loot	autoloot	corpse of a morkoth	4313411571
+1798865347	coin	Astarti	54	40227	dungeon.are	+106	loot	cast	corpse of a morkoth	4313411677
+1798865347	cmd	Astarti	54	40227	dungeon.are	fighting	75	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle hits a morkoth. [-10]	-	+
+1798865350	cmd	Astarti	54	40227	dungeon.are	standing	75	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (6/22 cleared), 150 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4466 experience, 38 quest points.	-	+
+1798865350	cmd	Astarti	54	40228	dungeon.are	standing	75	0	-	south		A collapsed sea cave //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1798865351	cmd	Astarti	54	40228	dungeon.are	standing	75	0	-	south		Alas, you cannot go that way.	-	-
+1798865352	cmd	Astarti	54	40229	dungeon.are	standing	75	0	-	west		A drowned chapel //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
+1798865353	cmd	Astarti	54	40229	dungeon.are	standing	75	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
+1798865357	cmd	Astarti	54	40229	dungeon.are	fighting	75	0	fight	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-72]	-	+
+1798865360	cmd	Astarti	54	40229	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-62]	-	+
+1798865363	cmd	Astarti	54	40229	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle devastates a giant crab! [-29]	-	+
+1798865366	cmd	Astarti	54	40229	dungeon.are	fighting	75	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle mauls a giant crab. [-21]	-	+
+1798865368	cmd	Astarti	54	40229	dungeon.are	fighting	74	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-80]	-	+
+1798865371	got	Astarti	54	40229	dungeon.are	39830	a Superior mantle	armor	54	29203416	autoloot	corpse of a giant crab
+1798865371	coin	Astarti	54	40229	dungeon.are	+2	loot	autoloot	corpse of a giant crab	4313411679
+1798865371	coin	Astarti	54	40229	dungeon.are	+106	loot	cast	corpse of a giant crab	4313411785
+1798865371	cmd	Astarti	54	40229	dungeon.are	fighting	72	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle wounds a giant crab. [-18]	-	+
+1798865374	cmd	Astarti	54	40229	dungeon.are	standing	72	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (7/22 cleared), 149 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4574 experience, 38 quest points.	-	+
+1798865374	cmd	Astarti	54	40229	dungeon.are	standing	72	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798865375	cmd	Astarti	54	40230	dungeon.are	standing	72	0	-	north		A half-sunken colonnade //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798865376	cmd	Astarti	54	40230	dungeon.are	standing	72	0	-	kill	foe	Your crush misses a koalinth. [-0] // A koalinth dodges your attack. // A koalinth parries your attack.	-	-
+1798865379	cmd	Astarti	54	40230	dungeon.are	fighting	72	0	fight	cast	'cause light'	Your spell wounds a koalinth. [-20]	-	-
+1798865381	cmd	Astarti	54	40230	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch a koalinth and devour his life force. // Your touch scratches a koalinth. [-2]	-	-
+1798865384	cmd	Astarti	54	40230	dungeon.are	fighting	72	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798865387	cmd	Astarti	54	40230	dungeon.are	fighting	71	0	fight	cast	'cause light'	Your spell scratches a koalinth. [-1]	-	-
+1798865390	cmd	Astarti	54	40230	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'		-	-
+1798865393	cmd	Astarti	54	40230	dungeon.are	fighting	71	2	fight	cast	'chill touch'	A koalinth turns blue and shivers. // Your chilling touch injures a koalinth. [-16]	-	-
+1798865396	cmd	Astarti	54	40230	dungeon.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch hits a koalinth. [-10]	-	-
+1798865399	cmd	Astarti	54	40230	dungeon.are	fighting	69	0	fight	cast	'chill touch'	A koalinth turns blue and shivers. // Your chilling touch injures a koalinth. [-16]	-	-
+1798865402	cmd	Astarti	54	40230	dungeon.are	fighting	69	0	fight	cast	'chill touch'	A koalinth turns blue and shivers. // Your chilling touch scratches a koalinth. [-4]	-	-
