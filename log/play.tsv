@@ -55624,3 +55624,26 @@
 1798882474	cmd	Astarti	54	40106	dungeon.are	fighting	91	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims a koalinth! [-33] // Your grasping hands scratches a koalinth. [-3]	-	+
 1798882477	cmd	Astarti	54	40106	dungeon.are	standing	92	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (6/18 cleared), 71 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 7364 experience, 65 quest points.	-	+
 1798882477	cmd	Astarti	54	40106	dungeon.are	standing	92	0	-	cast	'armor'	You lost your concentration.	-	-
+1798882480	cmd	Astarti	54	40106	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798882481	cmd	Astarti	54	40106	dungeon.are	standing	92	0	-	unlock	south	*Click*	-	-
+1798882481	cmd	Astarti	54	40106	dungeon.are	standing	92	0	-	open	south	Ok.	-	-
+1798882481	cmd	Astarti	54	40113	dungeon.are	standing	92	0	-	south		A sealed tide vault //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.  An iron-bound chest	-	+
+1798882482	cmd	Astarti	54	40113	dungeon.are	standing	92	0	-	unlock	chest	*Click*	-	-
+1798882483	cmd	Astarti	54	40113	dungeon.are	standing	92	0	-	open	chest	Ok.	-	-
+1798882483	got	Astarti	54	40113	dungeon.are	39831	a Moth-eaten belt	armor	54	14601708	get	an iron-bound chest
+1798882483	coin	Astarti	54	40113	dungeon.are	+43800000	loot	get	an iron-bound chest	4555740350
+1798882483	cmd	Astarti	54	40113	dungeon.are	standing	92	0	-	get	all chest	You get a Moth-eaten belt from an iron-bound chest. // Not an upgrade: -1% damage per round over a Champion's sash of Draga. // You get 4380 gold coins from an iron-bound chest.	-	-
+1798882484	cmd	Astarti	54	40106	dungeon.are	standing	92	0	-	north		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
+1798882486	cmd	Astarti	54	40092	dungeon.are	standing	92	0	-	north		A collapsed sea cave //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
+1798882487	cmd	Astarti	54	40107	dungeon.are	standing	92	0	-	east		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.	-	+
+1798882488	cmd	Astarti	54	40107	dungeon.are	standing	92	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle DISEMBOWELS a giant eel! [-41]	-	+
+1798882491	cmd	Astarti	54	40107	dungeon.are	fighting	89	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798882491	cmd	Astarti	54	40107	dungeon.are	fighting	89	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798882492	cmd	Astarti	54	40107	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle maims a giant eel! [-34]	-	+
+1798882495	cmd	Astarti	54	40107	dungeon.are	fighting	86	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle scratches a giant eel. [-1]	-	+
+1798882498	cmd	Astarti	54	40107	dungeon.are	fighting	86	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle DISEMBOWELS a giant eel! [-42]	-	+
+1798882502	coin	Astarti	54	40107	dungeon.are	+2	loot	autoloot	corpse of a giant eel	4555740352
+1798882502	coin	Astarti	54	40107	dungeon.are	+104	loot	cast	corpse of a giant eel	4555740456
+1798882502	cmd	Astarti	54	40107	dungeon.are	fighting	83	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle MUTILATES a giant eel! [-37]	-	+
+1798882505	cmd	Astarti	54	40107	dungeon.are	standing	83	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (7/18 cleared), 71 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 7475 experience, 65 quest points.	-	+
+1798882505	cmd	Astarti	54	40092	dungeon.are	standing	83	0	-	west		A collapsed sea cave //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
