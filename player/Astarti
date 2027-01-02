@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798853577
+LogO 1798853644
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 351276
+Plyd 351343
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,10 +100,10 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1396 1000 53
-MeleeRatio 1206 634
+SkillDamage 1624 1000 53
+MeleeRatio 1111 635
 Scro 22
-Room 39800
+Room 2401
 Dungeon 271 1798849524 20820 38 455
 DRenown 1193 1193 0 20820 4 20819 11 0 0 20820 2974 8 1 3 1 9 4 2 3 3 2 2 150 150 -
 DMastery ember 7
@@ -116,11 +116,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 5
-HMV  1124 1137 4144 4144 800 800
-NewGold 10064
-NewPlat 4049
-NewCopp 4390
-NewSilv 72
+HMV  1105 1137 3866 4144 800 800
+NewGold 78
+NewPlat 4155
+NewCopp 94
+NewSilv 93
 BankCP 0
 IntTime 1798846174
 IntTotal 0
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3901
+AchKills 3902
 AchQuests 0
 AchDeaths 18
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 902794149 1098047782 1103516333 1255184829 1424
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7509 7512 7514-7519 7521-7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 18009 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500-7502 7504-7505 7508 7510 7515 18007 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798853577
+LastOut  1798853644
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798828893
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4332
-Exp  145433
+Exp  145533
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -267,7 +267,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 17
 Trai 15
 Tutorial 1 1828799
@@ -276,7 +276,7 @@ HeraldPamphlet 1
 Save  -12
 Alig  -1000
 Hit   3
-ACs -118 -118 -118 -118
+ACs -138 -138 -138 -138
 Attr 13 13 13 13 13 9
 AMod 0 0 5 4 0 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -370,9 +370,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'shield'  50  47 -20  17          0          0
-AffD 'haste'  28  39   4   2    2097152          0
-AffD 'sanctuary'  21  39   0   0        128          0
+AffD 'armor'  53  23 -20  17          0          0
+AffD 'shield'  50  46 -20  17          0          0
+AffD 'haste'  28  38   4   2    2097152          0
+AffD 'sanctuary'  20  38   0   0        128          0
 End
 
 #O
@@ -443,28 +444,6 @@ ExDe sound gauntlets common provenance~ Sound gauntlets, item level 53.
 End
 
 #O
-Vnum 39824
-Nest 0
-Name lucky hood ox magic~
-ShD  a Lucky hood of the Ox~
-Desc A Lucky hood of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 2 5 0 0
-Affect -1 53 -1 -3 24 0 0
-ExDe lucky hood ox magic provenance~ a Lucky hood of the Ox, item level 53.
-Quality: magic; made for a mage.
-Found by Astarti on floor 2 of Caverns of the Pale Bloom (run 270), 2027-01-01; serial 1798835386000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name arcane hauberk magic~
@@ -501,24 +480,6 @@ Affect -1 53 -1 3 18 0 0
 ExDe keen boots magic provenance~ Keen boots, item level 53.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of Caverns of the Pale Bloom (run 270), 2027-01-01; serial 1798841008000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain sleeves common~
-ShD  Plain sleeves~
-Desc Plain sleeves lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain sleeves common provenance~ Plain sleeves, item level 53.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Caverns of the Pale Bloom (run 270), 2027-01-01; serial 1798841574000.
 ~
 End
 
@@ -628,24 +589,6 @@ ExDe stormband bracer rare provenance~ Stormband, a bracer, item level 53.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name moth-eaten sleeves junk~
-ShD  Moth-eaten sleeves~
-Desc Moth-eaten sleeves lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 53.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Redhand Stockade (run 271), 2027-01-02; serial 1798849020000.
-~
-End
-
-#O
 Vnum 39830
 Nest 0
 Name cracked cape junk~
@@ -695,24 +638,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 53.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Redhand Stockade (run 271), 2027-01-02; serial 1798849643000.
-~
-End
-
-#O
 Vnum 39825
 Nest 0
 Name champions greaves devota magic~
@@ -741,25 +666,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of Redhand Stockade (run 271), 2027-01-02; serial 1798851158000.
-~
 End
 
 #O
@@ -824,42 +730,6 @@ ExDe flail elestair magic provenance~ a flail of Elestair, item level 53.
 End
 
 #O
-Vnum 39832
-Nest 0
-Name cracked cuff junk~
-ShD  a Cracked cuff~
-Desc A Cracked cuff lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe cracked cuff junk provenance~ a Cracked cuff, item level 53.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of Redhand Stockade (run 271), 2027-01-02; serial 1798852538000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine bracer common~
-ShD  a Fine bracer~
-Desc A Fine bracer lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe fine bracer common provenance~ a Fine bracer, item level 53.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Redhand Stockade (run 271), 2027-01-02; serial 1798852817000.
-~
-End
-
-#O
 Vnum 39943
 Nest 0
 Wear -1
@@ -867,43 +737,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 53.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Redhand Stockade (run 271), 2027-01-02; serial 1798853100000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name plain girdle common~
-ShD  a Plain girdle~
-Desc A Plain girdle lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain girdle common provenance~ a Plain girdle, item level 53.
-Quality: common; made for a monk.
-Found by Astarti on floor 3 of Redhand Stockade (run 271), 2027-01-02; serial 1798853248000.
-~
 End
 
 #STASH
