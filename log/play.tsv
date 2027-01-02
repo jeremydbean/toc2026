@@ -51665,3 +51665,8 @@
 1798861630	cmd	Astarti	54	40192	dungeon.are	standing	18	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (0/20 cleared), 212 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
 1798861631	cmd	Astarti	54	40192	dungeon.are	standing	18	0	-	fill	skin spring	Your container is full.	-	-
 1798861633	cmd	Astarti	54	40192	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
+1798861856	cmd	Astarti	54	40192	dungeon.are	sleeping	54	0	-	restore	self		-	-
+1798861857	cmd	Astarti	54	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798861858	cmd	Astarti	54	40192	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798861860	cmd	Astarti	54	40193	dungeon.are	standing	100	0	-	east		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798861861	cmd	Astarti	54	40193	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a morkoth. // Your tentacle *** DEVASTATES *** a morkoth! [-70]	-	+
