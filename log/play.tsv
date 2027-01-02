@@ -49908,3 +49908,24 @@
 1798853116	cmd	Astarti	53	40073	dungeon.are	standing	72	0	-	west		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1798853116	cmd	Astarti	53	40073	dungeon.are	standing	72	0	-	west		The door is closed.	-	-
 1798853117	cmd	Astarti	53	40073	dungeon.are	standing	72	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle MANGLES a goblin captain! [-55]	-	+
+1798853120	cmd	Astarti	53	40073	dungeon.are	fighting	69	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle DISEMBOWELS a goblin captain! [-43]	-	+
+1798853123	cmd	Astarti	53	40073	dungeon.are	fighting	69	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle hits a goblin captain. [-11]	-	+
+1798853126	cmd	Astarti	53	40073	dungeon.are	fighting	69	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-115]	-	-
+1798853129	cmd	Astarti	53	40073	dungeon.are	fighting	68	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a goblin captain and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a goblin captain! [-113]	-	-
+1798853132	cmd	Astarti	53	40073	dungeon.are	fighting	68	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle mauls a goblin captain. [-21]	-	+
+1798853135	coin	Astarti	53	40073	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	4149651274
+1798853135	coin	Astarti	53	40073	dungeon.are	+104	loot	cast	corpse of a goblin captain	4149651378
+1798853135	cmd	Astarti	53	40073	dungeon.are	fighting	65	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a goblin captain. // Your tentacle maims a goblin captain! [-36]	-	+
+1798853138	cmd	Astarti	53	40073	dungeon.are	standing	65	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 53 (12/24 cleared), 160 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5071 experience, 38 quest points.	-	+
+1798853139	cmd	Astarti	53	40074	dungeon.are	standing	65	0	-	north		A rough-cut stair landing //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798853139	cmd	Astarti	53	40074	dungeon.are	standing	65	0	-	north		Alas, you cannot go that way.	-	-
+1798853140	cmd	Astarti	53	40074	dungeon.are	standing	65	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ishkar the Unbowed. // Your tentacle hits Ishkar the Unbowed. [-11]	-	+
+1798853143	cmd	Astarti	53	40074	dungeon.are	fighting	65	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Ishkar the Unbowed. // Your tentacle maims Ishkar the Unbowed! [-36]	-	+
+1798853146	cmd	Astarti	53	40074	dungeon.are	fighting	62	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Ishkar the Unbowed and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> Ishkar the Unbowed! [-166]	-	-
+1798853148	cmd	Astarti	53	40074	dungeon.are	fighting	62	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798853149	cmd	Astarti	53	40074	dungeon.are	fighting	59	0	fight	cast	'dust devil'	Your shrieking wind hits Ishkar the Unbowed. [-10]	-	-
+1798853152	cmd	Astarti	53	40074	dungeon.are	fighting	59	0	fight	cast	'vampiric touch'		-	-
+1798853155	cmd	Astarti	53	40074	dungeon.are	fighting	56	0	fight	cast	'cause serious'	Your spell wounds Ishkar the Unbowed. [-19]	-	-
+1798853158	cmd	Astarti	53	40074	dungeon.are	fighting	52	0	fight	cast	'chill touch'	Ishkar the Unbowed turns blue and shivers. // Your chilling touch hits Ishkar the Unbowed. [-12]	-	-
+1798853161	cmd	Astarti	53	40074	dungeon.are	fighting	52	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain hits Ishkar the Unbowed. [-12]	-	-
+1798853164	cmd	Astarti	53	40074	dungeon.are	fighting	54	0	fight	cast	'cause light'	Your spell hits Ishkar the Unbowed. [-12]	-	-
