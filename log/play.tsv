@@ -57001,3 +57001,43 @@
 1798889944	cmd	Astarti	55	40193	dungeon.are	standing	94	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (8/20 cleared), 150 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1798889944	cmd	Astarti	55	40193	dungeon.are	standing	94	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798889944	cmd	Astarti	55	40194	dungeon.are	standing	94	0	-	north		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798889946	cmd	Astarti	55	40194	dungeon.are	standing	94	0	-	kill	foe	The lost soul parries your attack. // The lost soul dodges your attack. // Your stab misses the lost soul. [-0]	-	-
+1798889948	cmd	Astarti	55	40194	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle maims the lost soul! [-36]	-	+
+1798889951	cmd	Astarti	55	40194	dungeon.are	fighting	91	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the lost soul. [-8] // Your grasping hands injures the lost soul. [-16]	-	+
+1798889954	cmd	Astarti	55	40194	dungeon.are	fighting	91	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798889954	cmd	Astarti	55	40194	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle ^^^ DESTROYS ^^^ the lost soul! [-84]	-	+
+1798889957	cmd	Astarti	55	40194	dungeon.are	fighting	90	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle MASSACRES the lost soul! [-51]	-	+
+1798889961	cmd	Astarti	55	40194	dungeon.are	fighting	90	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle *** DEVASTATES *** the lost soul! [-76]	-	+
+1798889964	got	Astarti	55	40194	dungeon.are	39837	a draught of second wind	potion	55	7436055	autoloot	corpse of the lost soul
+1798889964	coin	Astarti	55	40194	dungeon.are	+2	loot	autoloot	corpse of the lost soul	4569520015
+1798889964	coin	Astarti	55	40194	dungeon.are	+102	loot	cast	corpse of the lost soul	4569520117
+1798889964	cmd	Astarti	55	40194	dungeon.are	fighting	90	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle maims the lost soul! [-34]	-	+
+1798889967	cmd	Astarti	55	40194	dungeon.are	standing	90	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (9/20 cleared), 150 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798889967	cmd	Astarti	55	40211	dungeon.are	standing	90	0	-	east		A pocket of whispering dark //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798889967	cmd	Astarti	55	40211	dungeon.are	standing	90	0	-	kill	foe	Your stab misses A Black Guardian. [-0] // Your stab scratches A Black Guardian. [-2] // A Black Guardian parries your attack.	-	-
+1798889970	cmd	Astarti	55	40211	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle *** DEVASTATES *** A Black Guardian! [-63]	-	+
+1798889973	cmd	Astarti	55	40211	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle MASSACRES A Black Guardian! [-52]	-	+
+1798889976	cmd	Astarti	55	40211	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle DISEMBOWELS A Black Guardian! [-43]	-	+
+1798889979	cmd	Astarti	55	40211	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle grazes A Black Guardian. [-6]	-	+
+1798889981	moved	-	0	0	-	2484	component	73	a roper's tentacle	86422	0	17027	ag.are	6401	sea.are
+1798889982	coin	Astarti	55	40211	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	4569520119
+1798889982	coin	Astarti	55	40211	dungeon.are	+106	loot	cast	corpse of A Black Guardian	4569520225
+1798889982	cmd	Astarti	55	40211	dungeon.are	fighting	79	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Black Guardian. // Your tentacle *** DEVASTATES *** A Black Guardian! [-61]	-	+
+1798889985	cmd	Astarti	55	40211	dungeon.are	standing	79	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (10/20 cleared), 149 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798889985	cmd	Astarti	55	40211	dungeon.are	standing	79	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798889986	cmd	Astarti	55	40211	dungeon.are	standing	79	0	-	unlock	east	*Click*	-	-
+1798889986	cmd	Astarti	55	40211	dungeon.are	standing	79	0	-	open	east	Ok.	-	-
+1798889986	cmd	Astarti	55	40212	dungeon.are	standing	79	0	-	east		A sealed starvault //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.  An iron-bound	-	+
+1798889987	cmd	Astarti	55	40212	dungeon.are	standing	79	0	-	unlock	chest	*Click*	-	-
+1798889988	cmd	Astarti	55	40212	dungeon.are	standing	79	0	-	open	chest	Ok.	-	-
+1798889988	got	Astarti	55	40212	dungeon.are	39824	a Plain circlet	armor	54	14601708	get	an iron-bound chest
+1798889988	coin	Astarti	55	40212	dungeon.are	+43800000	loot	get	an iron-bound chest	4613320225
+1798889988	cmd	Astarti	55	40212	dungeon.are	standing	79	0	-	get	all chest	You get a Plain circlet from an iron-bound chest. // Not an upgrade: -3% toughness over a Stout coif of Branani. // You get 4380 gold coins from an iron-bound chest.	-	-
+1798889989	cmd	Astarti	55	40211	dungeon.are	standing	79	0	-	west		A pocket of whispering dark //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798889991	cmd	Astarti	55	40194	dungeon.are	standing	79	0	-	west		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798889992	cmd	Astarti	55	40195	dungeon.are	standing	79	0	-	north		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798889994	cmd	Astarti	55	40195	dungeon.are	standing	79	0	-	kill	foe	Your stab devastates the lost soul! [-30] // The lost soul dodges your attack. // The lost soul dodges your attack.	-	-
+1798889996	cmd	Astarti	55	40195	dungeon.are	fighting	80	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the lost soul. [-9] // Your grasping hands injures the lost soul. [-13]	-	+
+1798889999	cmd	Astarti	55	40195	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'	You touch the lost soul and devour his life force. // Your touch MANGLES the lost soul! [-55]	-	-
+1798890002	cmd	Astarti	55	40195	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'		-	-
+1798890005	cmd	Astarti	55	40195	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch the lost soul and devour his life force. // Your touch hits the lost soul. [-10]	-	-
