@@ -49400,3 +49400,35 @@
 1798851168	cmd	Astarti	53	40050	dungeon.are	standing	93	0	-	kill	foe	The Master Assassin dodges your attack. // Your punch misses The Master Assassin. [-0] // The Master Assassin dodges your attack.	-	-
 1798851171	cmd	Astarti	53	40050	dungeon.are	fighting	91	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Master Assassin. // Your tentacle decimates The Master Assassin! [-25]	-	+
 1798851173	cmd	Astarti	53	40050	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798851176	cmd	Astarti	53	40050	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Master Assassin. // Your tentacle *** DEVASTATES *** The Master Assassin! [-69]	-	+
+1798851176	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=6 secs=900
+1798851179	coin	Astarti	53	40050	dungeon.are	+2	loot	autoloot	corpse of The Master Assassin	4149649282
+1798851179	coin	Astarti	53	40050	dungeon.are	+106	loot	cast	corpse of The Master Assassin	4149649388
+1798851179	cmd	Astarti	53	40050	dungeon.are	fighting	84	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Master Assassin. // Your tentacle *** DEVASTATES *** The Master Assassin! [-61]	-	+
+1798851182	cmd	Astarti	53	40050	dungeon.are	standing	84	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (11/18 cleared), 193 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798851183	cmd	Astarti	53	40050	dungeon.are	standing	84	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798851183	cmd	Astarti	53	40039	dungeon.are	standing	84	0	-	west		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798851184	cmd	Astarti	53	40039	dungeon.are	fighting	84	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes an insane lieutenant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ an insane lieutenant! [-96]	-	-
+1798851187	cmd	Astarti	53	40039	dungeon.are	fighting	84	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes an insane lieutenant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ an insane lieutenant! [-114]	-	-
+1798851190	cmd	Astarti	53	40039	dungeon.are	fighting	81	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes an insane lieutenant and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> an insane lieutenant! [-190]	-	-
+1798851194	cmd	Astarti	53	40039	dungeon.are	fighting	78	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes an insane lieutenant and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< an insane lieutenant! [-216]	-	-
+1798851197	cmd	Astarti	53	40039	dungeon.are	fighting	78	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes an insane lieutenant and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ an insane lieutenant! [-86]	-	-
+1798851200	coin	Astarti	53	40039	dungeon.are	+2	loot	autoloot	corpse of an insane lieutenant	4149649390
+1798851200	coin	Astarti	53	40039	dungeon.are	+100	loot	cast	corpse of an insane lieutenant	4149649490
+1798851200	cmd	Astarti	53	40039	dungeon.are	fighting	76	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes an insane lieutenant and they jiggle and shake. // Your shock sphere === OBLITERATES === an insane lieutenant! [-140]	-	+
+1798851203	cmd	Astarti	53	40039	dungeon.are	standing	76	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (12/18 cleared), 193 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798851203	cmd	Astarti	53	40041	dungeon.are	standing	76	0	-	north		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.  Tripwires	-	+
+1798851203	cmd	Astarti	53	40041	dungeon.are	standing	76	0	-	kill	foe	Your punch misses a stealthy thief. [-0] // A stealthy thief parries your attack. // Your punch misses a stealthy thief. [-0]	-	-
+1798851206	cmd	Astarti	53	40041	dungeon.are	fighting	71	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a stealthy thief and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a stealthy thief! [-228]	-	-
+1798851209	cmd	Astarti	53	40041	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a stealthy thief! [-65]	-	-
+1798851212	cmd	Astarti	53	40041	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind devastates a stealthy thief! [-31]	-	-
+1798851214	cmd	Astarti	53	40041	dungeon.are	fighting	67	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798851218	cmd	Astarti	53	40041	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your spell devastates a stealthy thief! [-30]	-	-
+1798851221	cmd	Astarti	53	40041	dungeon.are	fighting	66	0	fight	cast	'cause serious'	Your spell hits a stealthy thief. [-12]	-	-
+1798851224	cmd	Astarti	53	40041	dungeon.are	fighting	66	0	fight	cast	'cause light'	Your spell injures a stealthy thief. [-13]	-	-
+1798851227	cmd	Astarti	53	40041	dungeon.are	fighting	64	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a stealthy thief! [-66]	-	-
+1798851231	cmd	Astarti	53	40041	dungeon.are	fighting	62	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a stealthy thief! [-70]	-	-
+1798851234	cmd	Astarti	53	40041	dungeon.are	fighting	62	0	fight	cast	'dust devil'	Your shrieking wind maims a stealthy thief! [-36]	-	-
+1798851237	cmd	Astarti	53	40041	dungeon.are	fighting	61	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a stealthy thief! [-51]	-	-
+1798851240	cmd	Astarti	53	40041	dungeon.are	fighting	61	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a stealthy thief! [-61]	-	-
+1798851244	cmd	Astarti	53	40041	dungeon.are	fighting	59	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** a stealthy thief! [-68]	-	-
