@@ -59038,3 +59038,8 @@
 1798898876	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=1 secs=900
 1798898878	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798898878	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	938	walkto
+1798898884	area	Astarti	55	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798898885	area	Astarti	55	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798898888	cmd	Astarti	55	4702	dresden_xmas.are	standing	73	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 17 training sessions and 13 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798898890	cmd	Astarti	55	4702	dresden_xmas.are	standing	75	0	-	practice		dodge              100%  meditation          91%  staves              75%   // You have 13 practice sessions left.	-	-
+1798898892	cmd	Astarti	55	4702	dresden_xmas.are	standing	75	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
