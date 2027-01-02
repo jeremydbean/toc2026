@@ -53465,3 +53465,24 @@
 1798869231	cmd	Astarti	54	40261	dungeon.are	standing	32	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1798869232	cmd	Astarti	54	40261	dungeon.are	standing	32	0	-	sleep		You go to sleep.	-	-
 1798869328	stall	-	0	0	-	12756ms	slowest char_update 12754ms	command - 0ms	1 players	1 more since
+1798870040	cmd	Astarti	54	40261	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1798870041	cmd	Astarti	54	40261	dungeon.are	standing	95	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798870046	cmd	Astarti	54	40261	dungeon.are	standing	95	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798870046	cmd	Astarti	54	40268	dungeon.are	standing	95	0	-	east		A flooded passage //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.	-	+
+1798870047	cmd	Astarti	54	40268	dungeon.are	standing	95	0	-	kill	foe	Your crush misses a champion hopoacinth. [-0] // Your crush misses a champion hopoacinth. [-0] // Your crush misses a champion hopoacinth. [-0]	-	-
+1798870050	cmd	Astarti	54	40268	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a champion hopoacinth. // Your tentacle *** DEVASTATES *** a champion hopoacinth! [-76]	-	+
+1798870053	cmd	Astarti	54	40268	dungeon.are	fighting	91	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere *** DEVASTATES *** a champion hopoacinth! [-73]	-	-
+1798870056	cmd	Astarti	54	40268	dungeon.are	fighting	88	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798870056	cmd	Astarti	54	40268	dungeon.are	fighting	88	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798870056	cmd	Astarti	54	40268	dungeon.are	fighting	88	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798870057	cmd	Astarti	54	40268	dungeon.are	fighting	88	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798870057	cmd	Astarti	54	40268	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere === OBLITERATES === a champion hopoacinth! [-148]	-	-
+1798870060	cmd	Astarti	54	40268	dungeon.are	fighting	85	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a champion hopoacinth! [-102]	-	-
+1798870063	cmd	Astarti	54	40268	dungeon.are	fighting	83	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a champion hopoacinth! [-92]	-	-
+1798870067	cmd	Astarti	54	40268	dungeon.are	fighting	77	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere === OBLITERATES === a champion hopoacinth! [-147]	-	-
+1798870070	cmd	Astarti	54	40268	dungeon.are	fighting	70	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a champion hopoacinth! [-173]	-	-
+1798870073	cmd	Astarti	54	40268	dungeon.are	fighting	70	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a champion hopoacinth! [-120]	-	-
+1798870076	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=2 secs=900
+1798870076	skill	Astarti	54	40268	dungeon.are	shock sphere	99	100	success	cast
+1798870076	cmd	Astarti	54	40268	dungeon.are	fighting	66	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a champion hopoacinth! [-89]	-	+
+1798870080	cmd	Astarti	54	40268	dungeon.are	fighting	65	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a champion hopoacinth and they jiggle and shake. // Your shock sphere === OBLITERATES === a champion hopoacinth! [-139]	-	-
