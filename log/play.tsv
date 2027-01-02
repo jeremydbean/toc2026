@@ -51305,3 +51305,10 @@
 1798859842	cmd	Astarti	54	4717	dresden_xmas.are	standing	83	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 16 training sessions and 20 practices (GAIN CONVERT: 10 practices for one 	-	+
 1798859844	cmd	Astarti	54	4717	dresden_xmas.are	standing	83	0	-	practice		animate parts       75%  armor               82%  blindness           75%   // cancellation        75%  cause light         94%  cause serious       99%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
 1798859846	cmd	Astarti	54	4717	dresden_xmas.are	standing	83	0	-	practice	moonbeam max	But there is no one here to teach you!	-	-
+1798859848	cmd	Astarti	54	4717	dresden_xmas.are	standing	83	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798859854	area	Astarti	54	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	47	walkto
+1798859855	area	Astarti	54	2431	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798859863	cmd	Astarti	54	4652	dresden_xmas.are	standing	83	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 16 training sessions and 20 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798859864	cmd	Astarti	54	4652	dresden_xmas.are	standing	83	0	-	practice		soul exchange        1%  heroism             75%   // You have 20 practice sessions left.	-	-
+1798859866	cmd	Astarti	54	4652	dresden_xmas.are	standing	83	0	-	practice	soul exchange max	You are now learned at soul exchange.	-	-
+1798859868	cmd	Astarti	54	4652	dresden_xmas.are	standing	83	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
