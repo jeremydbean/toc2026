@@ -50855,3 +50855,6 @@
 1798857005	cmd	Astarti	54	40093	dungeon.are	standing	17	0	-	west		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798857006	cmd	Astarti	54	40092	dungeon.are	standing	17	0	-	west		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1798857007	cmd	Astarti	54	40092	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798857398	cmd	Astarti	54	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798857399	skill	Astarti	54	40092	dungeon.are	armor	81	82	success	cast
+1798857399	cmd	Astarti	54	40092	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor. // You have become better at armor!	-	-
