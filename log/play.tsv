@@ -57091,3 +57091,31 @@
 1798890121	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'cracked gauntlets'	A) Cracked gauntlets -- Junk, item level 54 // B) Irongrip gloves -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
 1798890123	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'frayed greaves'	A) Frayed greaves -- Junk, item level 54 // B) Champion's greaves of Devota -- Magic, item level 53 (worn) //                        A            B	-	+
 1798890124	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'cuff devota'	A) a cuff of Devota -- Magic, item level 54 // B) Stormband, a bracer -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798890126	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'cracked gloves'	A) Cracked gloves -- Junk, item level 54 // B) Irongrip gloves -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798890128	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 54 // B) Irongrip gloves -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798890129	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'sturdy belt'	A) a Sturdy belt -- Common, item level 54 // B) a Champion's sash of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1798890131	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'battleworn armguards'	A) Battleworn armguards -- Junk, item level 54 // B) vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798890132	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'cracked amulet'	A) a Cracked amulet -- Junk, item level 54 // B) a Plain amulet -- Common, item level 53 (worn) //                        A            B	-	+
+1798890134	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'cracked sandals'	A) Cracked sandals -- Junk, item level 54 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798890136	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	compare	'battleworn sash'	A) a Battleworn sash -- Junk, item level 54 // B) a Champion's sash of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1798890138	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798890138	item	Astarti	55	39800	dungeon.are	39824	a Plain circlet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39830	a Sound cape	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39830	a Sturdy cape	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39824	a Moth-eaten helm	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39825	Frayed greaves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39832	a cuff of Devota	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39827	Cracked gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39827	Fine gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39831	a Sturdy belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39828	Battleworn armguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39834	a Cracked amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39826	Sound sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39826	Cracked sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	item	Astarti	55	39800	dungeon.are	39831	a Battleworn sash	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798890138	coin	Astarti	55	39800	dungeon.are	+11709090	other	salvage	-	4625029419
+1798890138	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 11p 70g 90s 90c.	-	-
+1798890139	cmd	Astarti	55	39800	dungeon.are	standing	15	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798890139	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	5629	walkto
