@@ -58364,3 +58364,24 @@
 1798896475	moved	-	0	0	-	2768	herb	46	a juniper berry	86412	0	1813	haven.are	10285	tritia.are
 1798896646	moved	-	0	0	-	2769	herb	37	a sprig of catnip	86444	0	4028	moria.are	13208	solace.are
 1798896986	moved	-	0	0	-	2777	component	55	a unicorn horn	86469	0	20184	prison.are	9627	newthalo.are
+1798896993	cmd	Astarti	55	40251	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798896994	cmd	Astarti	55	40251	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798896996	cmd	Astarti	55	40268	dungeon.are	standing	100	0	-	north		A forgotten shrine //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.  A shrine of pale	-	+
+1798896998	cmd	Astarti	55	40268	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1798896999	cmd	Astarti	55	40268	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle MASSACRES The Demi-Lich! [-49]	-	+
+1798897002	cmd	Astarti	55	40268	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle grazes The Demi-Lich. [-8]	-	+
+1798897005	cmd	Astarti	55	40268	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> The Demi-Lich! [-158]	-	-
+1798897008	cmd	Astarti	55	40268	dungeon.are	fighting	98	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798897008	cmd	Astarti	55	40268	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798897008	cmd	Astarti	55	40268	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798897009	cmd	Astarti	55	40268	dungeon.are	fighting	98	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798897009	cmd	Astarti	55	40268	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS The Demi-Lich! [-41]	-	-
+1798897012	cmd	Astarti	55	40268	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle MASSACRES The Demi-Lich! [-51]	-	+
+1798897015	cmd	Astarti	55	40268	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle *** DEVASTATES *** The Demi-Lich! [-69]	-	+
+1798897018	coin	Astarti	55	40268	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	4776365163
+1798897018	coin	Astarti	55	40268	dungeon.are	+104	loot	cast	corpse of The Demi-Lich	4776365267
+1798897018	cmd	Astarti	55	40268	dungeon.are	fighting	91	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle MASSACRES The Demi-Lich! [-51]	-	+
+1798897021	cmd	Astarti	55	40268	dungeon.are	standing	91	0	-	dungeon		The Unlit Expanse, floor 4 of 4 at level 55 (3/23 cleared), 32 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Xoth Hunger at the Edge: Fire Enchanted.	-	+
+1798897021	cmd	Astarti	55	40251	dungeon.are	standing	91	0	-	south		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798897023	cmd	Astarti	55	40252	dungeon.are	standing	91	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
+1798897024	cmd	Astarti	55	40252	dungeon.are	standing	91	0	-	fill	skin spring	Your container is full.	-	-
