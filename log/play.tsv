@@ -55908,3 +55908,15 @@
 1798883541	cmd	Astarti	54	40103	dungeon.are	fighting	48	0	fight	cast	'vampiric touch'		-	-
 1798883544	cmd	Astarti	54	40103	dungeon.are	fighting	48	0	fight	cast	'vampiric touch'	You touch the undead captain and devour his life force. // Your touch scratches the undead captain. [-3]	-	-
 1798883548	cmd	Astarti	54	40103	dungeon.are	fighting	48	0	fight	cast	'vampiric touch'	You touch the undead captain and devour his life force. // Your touch devastates the undead captain! [-30]	-	-
+1798883551	cmd	Astarti	54	40103	dungeon.are	fighting	48	0	fight	cast	'vampiric touch'	You touch the undead captain and devour his life force. // Your touch DISEMBOWELS the undead captain! [-43]	-	-
+1798883554	cmd	Astarti	54	40103	dungeon.are	fighting	48	0	fight	cast	'vampiric touch'	You touch the undead captain and devour his life force. // Your touch injures the undead captain. [-15]	-	-
+1798883557	cmd	Astarti	54	40103	dungeon.are	fighting	49	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle wounds the undead captain. [-19]	-	+
+1798883561	coin	Astarti	54	40103	dungeon.are	+2	loot	autoloot	corpse of the undead captain	4555741306
+1798883561	coin	Astarti	54	40103	dungeon.are	+104	loot	cast	corpse of the undead captain	4555741410
+1798883561	cmd	Astarti	54	40103	dungeon.are	fighting	49	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle mauls the undead captain. [-21]	-	+
+1798883564	cmd	Astarti	54	40103	dungeon.are	standing	49	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (16/18 cleared), 53 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 8521 experience, 65 quest points.	-	+
+1798883564	cmd	Astarti	54	40094	dungeon.are	standing	49	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A collapsed sea cave	-	+
+1798883565	cmd	Astarti	54	40093	dungeon.are	standing	49	0	-	north		A pool-filled chamber //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.	-	+
+1798883567	cmd	Astarti	54	40091	dungeon.are	standing	49	0	-	east		A Healing Room //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.  This is a healing room.  Nothing is placed to	-	+
+1798883568	cmd	Astarti	54	40091	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1798883576	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=7 secs=900
