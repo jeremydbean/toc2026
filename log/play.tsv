@@ -49458,3 +49458,23 @@
 1798851284	cmd	Astarti	53	40030	dungeon.are	standing	46	0	-	east		The foot of the hidden stair //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  The trapdoor you	-	+
 1798851285	cmd	Astarti	53	40037	dungeon.are	standing	46	0	-	south		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
 1798851287	cmd	Astarti	53	40037	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
+1798851575	cmd	Astarti	53	40037	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798851576	cmd	Astarti	53	40037	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798851581	cmd	Astarti	53	40037	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798851581	cmd	Astarti	53	40030	dungeon.are	standing	100	0	-	north		The foot of the hidden stair //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  The trapdoor you	-	+
+1798851583	cmd	Astarti	53	40031	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.  A shrine of	-	+
+1798851584	cmd	Astarti	53	40034	dungeon.are	standing	100	0	-	west		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798851585	cmd	Astarti	53	40035	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798851587	cmd	Astarti	53	40035	dungeon.are	standing	100	0	-	kill	foe	The Captain parries your attack. // Your punch misses The Captain. [-0] // The Captain dodges your attack.	-	-
+1798851589	cmd	Astarti	53	40035	dungeon.are	fighting	98	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798851590	cmd	Astarti	53	40035	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle ^^^ DESTROYS ^^^ The Captain! [-100]	-	+
+1798851593	cmd	Astarti	53	40035	dungeon.are	fighting	91	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle devastates The Captain! [-32]	-	+
+1798851596	cmd	Astarti	53	40035	dungeon.are	fighting	87	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle maims The Captain! [-33]	-	+
+1798851599	got	Astarti	53	40035	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The Captain
+1798851599	coin	Astarti	53	40035	dungeon.are	+2	loot	autoloot	corpse of The Captain	4149649694
+1798851599	coin	Astarti	53	40035	dungeon.are	+104	loot	cast	corpse of The Captain	4149649798
+1798851599	cmd	Astarti	53	40035	dungeon.are	fighting	84	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle MASSACRES The Captain! [-50]	-	+
+1798851602	cmd	Astarti	53	40035	dungeon.are	standing	84	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (15/18 cleared), 186 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798851602	cmd	Astarti	53	40044	dungeon.are	standing	84	0	-	west		A barracks of filthy cots //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798851603	cmd	Astarti	53	40044	dungeon.are	standing	84	0	-	kill	foe	Your punch misses an insane lieutenant. [-0] // Your punch misses an insane lieutenant. [-0] // Your punch misses an insane lieutenant. [-0]	-	-
+1798851605	cmd	Astarti	53	40044	dungeon.are	fighting	84	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
