@@ -55390,3 +55390,26 @@
 1798880145	cmd	Astarti	54	40062	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
 1798880429	item	Astarti	54	40062	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798880433	cmd	Astarti	54	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798880435	cmd	Astarti	54	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798880437	cmd	Astarti	54	40063	dungeon.are	standing	100	0	-	west		A narrow water tunnel //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798880438	cmd	Astarti	54	40064	dungeon.are	standing	100	0	-	west		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1798880439	cmd	Astarti	54	40065	dungeon.are	standing	100	0	-	west		A flooded corridor //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.  The water here hides sudden	-	+
+1798880441	cmd	Astarti	54	40066	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A drowned chapel //   The walls are crusted with barnacles and pale coral.  Carvings of	-	+
+1798880442	cmd	Astarti	54	40067	dungeon.are	standing	100	0	-	north		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
+1798880443	cmd	Astarti	54	40068	dungeon.are	standing	100	0	-	north		A temple hall knee-deep in water //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798880444	cmd	Astarti	54	40069	dungeon.are	standing	100	0	-	north		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1798880446	cmd	Astarti	54	40070	dungeon.are	standing	100	0	-	north		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
+1798880447	cmd	Astarti	54	40071	dungeon.are	standing	100	0	-	west		A weed-choked corridor //   A broken statue lies on its side, half sunk in silt.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1798880448	cmd	Astarti	54	40072	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1798880450	cmd	Astarti	54	40073	dungeon.are	standing	100	0	-	south		A collapsed sea cave //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.	-	+
+1798880451	cmd	Astarti	54	40074	dungeon.are	standing	100	0	-	south		A dripping grotto //   The walls are crusted with barnacles and pale coral.  A tide line runs // along the wall well above your head.	-	+
+1798880452	cmd	Astarti	54	40075	dungeon.are	standing	100	0	-	south		A pool-filled chamber //   A broken statue lies on its side, half sunk in silt.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798880453	cmd	Astarti	54	40076	dungeon.are	standing	100	0	-	south		A flooded corridor //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.  The water here hides sudden	-	+
+1798880455	cmd	Astarti	54	40077	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-12] // A narrow water tunnel	-	+
+1798880456	cmd	Astarti	54	40078	dungeon.are	standing	98	0	-	east		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798880457	cmd	Astarti	54	40079	dungeon.are	standing	98	0	-	north		A flooded passage //   Small things dart away through the water at your feet.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798880458	cmd	Astarti	54	40080	dungeon.are	standing	98	0	-	north		A flooded passage //   A tide line runs along the wall well above your head.  The water here is // very still and very black.	-	+
+1798880460	cmd	Astarti	54	40081	dungeon.are	standing	98	0	-	north		A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1798880461	cmd	Astarti	54	40082	dungeon.are	standing	98	0	-	north		A stair going down //   Cold water swirls about your knees, smelling of salt and rot.  The water // here is very still and very black.  Worn steps lead down into deeper,	-	+
+1798880462	cmd	Astarti	54	40082	dungeon.are	standing	98	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes Wilhelmina the Grim and they jiggle and shake. // Your shock sphere === OBLITERATES === Wilhelmina the Grim! [-144]	-	-
+1798880465	cmd	Astarti	54	40082	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Wilhelmina the Grim and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> Wilhelmina the Grim! [-187]	-	-
