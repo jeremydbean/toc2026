@@ -56981,3 +56981,23 @@
 1798889902	moved	-	0	0	-	2483	component	80	a glass encased wing of a fairy	86414	0	1717	wyvern.are	9947	valhalla.are
 1798889906	cmd	Astarti	55	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798889907	cmd	Astarti	55	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798889909	cmd	Astarti	55	40192	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1798889911	cmd	Astarti	55	40193	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
+1798889912	cmd	Astarti	55	40193	dungeon.are	standing	100	0	-	kill	foe	The lost soul dodges your attack. // Your stab maims the lost soul! [-33] // The lost soul parries your attack.	-	-
+1798889915	cmd	Astarti	55	40193	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle wounds the lost soul. [-20]	-	+
+1798889918	cmd	Astarti	55	40193	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the lost soul. // Your tentacle hits the lost soul. [-9]	-	+
+1798889920	cmd	Astarti	55	40193	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798889921	cmd	Astarti	55	40193	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798889924	cmd	Astarti	55	40193	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798889924	cmd	Astarti	55	40193	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-149]	-	-
+1798889927	cmd	Astarti	55	40193	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-146]	-	-
+1798889931	cmd	Astarti	55	40193	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-177]	-	-
+1798889934	cmd	Astarti	55	40193	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere === OBLITERATES === the lost soul! [-122]	-	-
+1798889937	cmd	Astarti	55	40193	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the lost soul! [-111]	-	-
+1798889941	got	Astarti	55	40193	dungeon.are	39830	a Sound cape	armor	55	14872110	autoloot	corpse of the lost soul
+1798889941	coin	Astarti	55	40193	dungeon.are	+2	loot	autoloot	corpse of the lost soul	4569519907
+1798889941	coin	Astarti	55	40193	dungeon.are	+106	loot	cast	corpse of the lost soul	4569520013
+1798889941	cmd	Astarti	55	40193	dungeon.are	fighting	94	2	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the lost soul and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the lost soul! [-191]	-	+
+1798889944	cmd	Astarti	55	40193	dungeon.are	standing	94	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (8/20 cleared), 150 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798889944	cmd	Astarti	55	40193	dungeon.are	standing	94	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798889944	cmd	Astarti	55	40194	dungeon.are	standing	94	0	-	north		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
