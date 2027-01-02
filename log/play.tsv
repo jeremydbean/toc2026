@@ -57690,3 +57690,17 @@
 1798892924	moved	-	0	0	-	2630	herb	35	a sprig of angelica	86412	0	28032	pyramid.are	4628	dresden_xmas.are
 1798892981	moved	-	0	0	-	2631	component	57	a trolls fingernail	86414	0	25012	mountain.are	12005	froboz.are
 1798893040	moved	-	0	0	-	2632	herb	41	a sprig of mistletoe	86431	0	11027	ancala.are	6402	sea.are
+1798893098	cmd	Astarti	55	40237	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798893099	cmd	Astarti	55	40237	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798893101	cmd	Astarti	55	40238	dungeon.are	standing	100	0	-	north		A gallery of frozen light //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1798893103	cmd	Astarti	55	40238	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Night Gaunt. // Your tentacle ^^^ DESTROYS ^^^ A Night Gaunt! [-92]	-	+
+1798893105	cmd	Astarti	55	40238	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798893106	cmd	Astarti	55	40238	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere === OBLITERATES === A Night Gaunt! [-146]	-	-
+1798893109	cmd	Astarti	55	40238	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Night Gaunt! [-159]	-	-
+1798893112	cmd	Astarti	55	40238	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere === OBLITERATES === A Night Gaunt! [-133]	-	-
+1798893115	cmd	Astarti	55	40238	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< A Night Gaunt! [-221]	-	-
+1798893118	cmd	Astarti	55	40238	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Night Gaunt! [-186]	-	-
+1798893122	cmd	Astarti	55	40238	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Night Gaunt! [-98]	-	-
+1798893125	coin	Astarti	55	40238	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	4627663529
+1798893125	coin	Astarti	55	40238	dungeon.are	+110	loot	cast	corpse of A Night Gaunt	4627663639
+1798893125	cmd	Astarti	55	40238	dungeon.are	fighting	98	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Night Gaunt! [-161]	-	+
