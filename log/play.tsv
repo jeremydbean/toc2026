@@ -55796,3 +55796,13 @@
 1798883273	cmd	Astarti	54	40093	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ the kraken! [-104]	-	-
 1798883276	cmd	Astarti	54	40093	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the kraken! [-165]	-	-
 1798883279	cmd	Astarti	54	40093	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the kraken! [-154]	-	-
+1798883282	cmd	Astarti	54	40093	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< the kraken! [-230]	-	-
+1798883286	coin	Astarti	54	40093	dungeon.are	+2	loot	autoloot	corpse of the kraken	4555740886
+1798883286	coin	Astarti	54	40093	dungeon.are	+106	loot	cast	corpse of the kraken	4555740992
+1798883286	cmd	Astarti	54	40093	dungeon.are	fighting	92	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere === OBLITERATES === the kraken! [-124]	-	+
+1798883289	cmd	Astarti	54	40093	dungeon.are	standing	92	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (12/18 cleared), 58 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 8110 experience, 65 quest points.	-	+
+1798883289	cmd	Astarti	54	40093	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798883289	cmd	Astarti	54	40094	dungeon.are	standing	92	0	-	south		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1798883290	cmd	Astarti	54	40094	dungeon.are	standing	92	0	-	kill	foe	A giant crab dodges your attack. // A giant crab parries your attack. // A giant crab parries your attack.	-	-
+1798883293	cmd	Astarti	54	40094	dungeon.are	fighting	92	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798883293	cmd	Astarti	54	40094	dungeon.are	fighting	92	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits a giant crab. [-9] // Your grasping hands scratches a giant crab. [-4]	-	+
