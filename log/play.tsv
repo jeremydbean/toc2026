@@ -52397,3 +52397,11 @@
 1798864281	cmd	Astarti	54	40193	dungeon.are	standing	15	0	-	west		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1798864282	cmd	Astarti	54	40192	dungeon.are	standing	15	0	-	west		A Healing Room //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  This is a healing room.	-	+
 1798864283	cmd	Astarti	54	40192	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
+1798864489	cmd	Astarti	54	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798864490	cmd	Astarti	54	40192	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798864495	cmd	Astarti	54	40192	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798864500	cmd	Astarti	54	40192	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798864500	cmd	Astarti	54	40193	dungeon.are	standing	100	0	-	east		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798864501	cmd	Astarti	54	40194	dungeon.are	standing	100	0	-	east		A half-sunken colonnade //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798864503	cmd	Astarti	54	40195	dungeon.are	standing	100	0	-	east		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.	-	+
+1798864504	cmd	Astarti	54	40196	dungeon.are	standing	100	0	-	south		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
