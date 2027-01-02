@@ -53273,3 +53273,38 @@
 1798868639	cmd	Astarti	54	40242	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-61]	-	+
 1798868642	cmd	Astarti	54	40242	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle MUTILATES a giant crab! [-37]	-	+
 1798868645	cmd	Astarti	54	40242	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle DISMEMBERS a giant crab! [-47]	-	+
+1798868648	got	Astarti	54	40242	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a giant crab
+1798868648	coin	Astarti	54	40242	dungeon.are	+2	loot	autoloot	corpse of a giant crab	4325061019
+1798868648	coin	Astarti	54	40242	dungeon.are	+106	loot	cast	corpse of a giant crab	4325061125
+1798868648	cmd	Astarti	54	40242	dungeon.are	fighting	85	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-70]	-	+
+1798868651	cmd	Astarti	54	40242	dungeon.are	standing	85	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (21/22 cleared), 95 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 6060 experience, 38 quest points.	-	+
+1798868651	cmd	Astarti	54	40242	dungeon.are	standing	85	0	-	cast	'sanctuary'	You lost your concentration.	-	-
+1798868654	cmd	Astarti	54	40242	dungeon.are	standing	85	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798868655	cmd	Astarti	54	40242	dungeon.are	standing	85	0	-	unlock	east	*Click*	-	-
+1798868655	cmd	Astarti	54	40242	dungeon.are	standing	85	0	-	open	east	Ok.	-	-
+1798868655	cmd	Astarti	54	40244	dungeon.are	standing	85	0	-	east		A sealed tide vault //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.  An iron-bound chest sits on a dry	-	+
+1798868657	cmd	Astarti	54	40244	dungeon.are	standing	85	0	-	unlock	chest	*Click*	-	-
+1798868657	cmd	Astarti	54	40244	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1798868657	got	Astarti	54	40244	dungeon.are	39827	Battleworn gauntlets	armor	54	14601708	get	an iron-bound chest
+1798868657	coin	Astarti	54	40244	dungeon.are	+43800000	loot	get	an iron-bound chest	4368861125
+1798868657	cmd	Astarti	54	40244	dungeon.are	standing	85	0	-	get	all chest	You get Battleworn gauntlets from an iron-bound chest. // Not an upgrade: -3% toughness over Champion's gloves of the Oak. // You get 4380 gold coins from an iron-bound chest.	-	-
+1798868658	cmd	Astarti	54	40242	dungeon.are	standing	85	0	-	west		A dripping grotto //   The air is damp and heavy, and every sound echoes.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798868660	cmd	Astarti	54	40243	dungeon.are	standing	85	0	-	south		A stair going down //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  Worn steps	-	+
+1798868661	cmd	Astarti	54	40243	dungeon.are	standing	85	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes Wulfgar the Vigilant and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< Wulfgar the Vigilant! [-203]	-	-
+1798868664	cmd	Astarti	54	40243	dungeon.are	fighting	85	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Wulfgar the Vigilant and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< Wulfgar the Vigilant! [-203]	-	-
+1798868667	cmd	Astarti	54	40243	dungeon.are	fighting	85	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798868667	cmd	Astarti	54	40243	dungeon.are	fighting	79	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands maims Wulfgar the Vigilant! [-33] // Your grasping hands scratches Wulfgar the Vigilant. [-4]	-	+
+1798868671	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798868671	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798868671	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798868672	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits Wulfgar the Vigilant. [-11] // Your grasping hands wounds Wulfgar the Vigilant. [-18]	-	+
+1798868675	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches Wulfgar the Vigilant. [-1] // Your grasping hands wounds Wulfgar the Vigilant. [-20]	-	+
+1798868678	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes Wulfgar the Vigilant. [-5] // Your grasping hands DISMEMBERS Wulfgar the Vigilant! [-47]	-	+
+1798868681	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches Wulfgar the Vigilant. [-4] // Your grasping hands scratches Wulfgar the Vigilant. [-1]	-	+
+1798868685	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls Wulfgar the Vigilant. [-23] // Your grasping hands hits Wulfgar the Vigilant. [-12]	-	+
+1798868688	cmd	Astarti	54	40243	dungeon.are	fighting	74	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits Wulfgar the Vigilant. [-9] // Your grasping hands mauls Wulfgar the Vigilant. [-23]	-	+
+1798868691	cmd	Astarti	54	40243	dungeon.are	fighting	67	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes Wulfgar the Vigilant. [-6] // Your grasping hands MUTILATES Wulfgar the Vigilant! [-38]	-	+
+1798868695	cmd	Astarti	54	40243	dungeon.are	fighting	54	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls Wulfgar the Vigilant. [-23] // Your grasping hands DISMEMBERS Wulfgar the Vigilant! [-48]	-	+
+1798868698	cmd	Astarti	54	40243	dungeon.are	fighting	54	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes Wulfgar the Vigilant. [-6] // Your grasping hands MANGLES Wulfgar the Vigilant! [-53]	-	+
+1798868701	cmd	Astarti	54	40243	dungeon.are	fighting	54	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds Wulfgar the Vigilant. [-20] // Your grasping hands hits Wulfgar the Vigilant. [-9]	-	+
+1798868704	cmd	Astarti	54	40243	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
