@@ -51011,3 +51011,35 @@
 1798857741	cmd	Astarti	54	40092	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
 1798858282	cmd	Astarti	54	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798858283	cmd	Astarti	54	40092	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798858285	cmd	Astarti	54	40093	dungeon.are	standing	100	0	-	east		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798858286	cmd	Astarti	54	40094	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798858287	cmd	Astarti	54	40095	dungeon.are	standing	100	0	-	east		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798858289	cmd	Astarti	54	40096	dungeon.are	standing	100	0	-	east		A rigged corridor //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.  Tripwires are	-	+
+1798858290	cmd	Astarti	54	40097	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A hall of dice tables	-	+
+1798858291	cmd	Astarti	54	40108	dungeon.are	standing	99	0	-	north		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798858293	cmd	Astarti	54	40108	dungeon.are	standing	99	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle DISMEMBERS The Captain! [-47]	-	+
+1798858296	cmd	Astarti	54	40108	dungeon.are	fighting	99	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle mauls The Captain. [-22]	-	+
+1798858298	cmd	Astarti	54	40108	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle DISEMBOWELS The Captain! [-41]	-	+
+1798858301	cmd	Astarti	54	40108	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle MASSACRES The Captain! [-52]	-	+
+1798858304	coin	Astarti	54	40108	dungeon.are	+2	loot	autoloot	corpse of The Captain	4270432020
+1798858304	coin	Astarti	54	40108	dungeon.are	+102	loot	cast	corpse of The Captain	4270432122
+1798858304	cmd	Astarti	54	40108	dungeon.are	fighting	97	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle *** DEVASTATES *** The Captain! [-65]	-	+
+1798858307	cmd	Astarti	54	40108	dungeon.are	standing	97	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 53 (15/17 cleared), 74 min left. // Below waits Ironjaw Brask the Ransom-Taker: Stoneskin. // This run: +0.4 levels (cap 0), 8351 experience, 65 quest points.	-	+
+1798858307	cmd	Astarti	54	40109	dungeon.are	standing	97	0	-	west		A watch post //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798858309	cmd	Astarti	54	40109	dungeon.are	standing	97	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Captain. // Your tentacle mauls the Captain. [-21]	-	+
+1798858311	cmd	Astarti	54	40109	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Captain. // Your tentacle maims the Captain! [-34]	-	+
+1798858314	got	Astarti	54	40109	dungeon.are	39833	an Arcane band of Branani	armor	54	29203416	autoloot	corpse of the Captain
+1798858314	got	Astarti	54	40109	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of the Captain
+1798858314	coin	Astarti	54	40109	dungeon.are	+2	loot	autoloot	corpse of the Captain	4270432124
+1798858314	coin	Astarti	54	40109	dungeon.are	+98	loot	cast	corpse of the Captain	4270432222
+1798858314	cmd	Astarti	54	40109	dungeon.are	fighting	97	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Captain. // Your tentacle *** DEVASTATES *** the Captain! [-74]	-	+
+1798858317	cmd	Astarti	54	40109	dungeon.are	standing	97	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 53 (16/17 cleared), 74 min left. // Below waits Ironjaw Brask the Ransom-Taker: Stoneskin. // This run: +0.4 levels (cap 0), 8451 experience, 65 quest points.	-	+
+1798858317	cmd	Astarti	54	40109	dungeon.are	standing	97	0	-	wear	'arcane band branani'	You wear an Arcane band of Branani on your right finger.	-	-
+1798858318	cmd	Astarti	54	40109	dungeon.are	standing	97	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798858318	cmd	Astarti	54	40108	dungeon.are	standing	97	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798858319	cmd	Astarti	54	40100	dungeon.are	standing	97	0	-	east		A storeroom of plunder //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.	-	+
+1798858320	cmd	Astarti	54	40101	dungeon.are	standing	97	0	-	north		A fortified gate //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798858322	cmd	Astarti	54	40101	dungeon.are	standing	97	0	-	kill	foe	Your crush misses Xerxa the Bone Warden. [-0] // Xerxa the Bone Warden parries your attack. // Your crush misses Xerxa the Bone Warden. [-0]	-	-
+1798858324	cmd	Astarti	54	40101	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798858325	cmd	Astarti	54	40101	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798858325	cmd	Astarti	54	40101	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
