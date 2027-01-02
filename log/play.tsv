@@ -50401,3 +50401,44 @@
 1798855042	cmd	Astarti	53	40063	dungeon.are	standing	54	0	-	north		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1798855044	cmd	Astarti	53	40062	dungeon.are	standing	54	0	-	east		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
 1798855045	cmd	Astarti	53	40062	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1798855446	cmd	Astarti	53	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798855447	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798855452	cmd	Astarti	53	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798855452	cmd	Astarti	53	40063	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798855454	cmd	Astarti	53	40064	dungeon.are	standing	100	0	-	south		A kennel of iron cages //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798855455	cmd	Astarti	53	40065	dungeon.are	standing	100	0	-	south		A torchlit tunnel //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798855456	cmd	Astarti	53	40066	dungeon.are	standing	100	0	-	east		A rigged corridor //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.  Tripwires	-	+
+1798855457	cmd	Astarti	53	40067	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A drinking den //   A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798855459	cmd	Astarti	53	40068	dungeon.are	standing	100	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798855460	cmd	Astarti	53	40069	dungeon.are	standing	100	0	-	east		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798855461	cmd	Astarti	53	40070	dungeon.are	standing	100	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798855463	cmd	Astarti	53	40071	dungeon.are	standing	100	0	-	east		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798855464	cmd	Astarti	53	40072	dungeon.are	standing	100	0	-	north		A watch post //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798855465	cmd	Astarti	53	40073	dungeon.are	standing	100	0	-	west		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798855467	cmd	Astarti	53	40074	dungeon.are	standing	100	0	-	north		A rough-cut stair landing //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798855468	cmd	Astarti	53	40075	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798855470	cmd	Astarti	53	40076	dungeon.are	standing	100	0	-	north		A hall of dice tables //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798855471	cmd	Astarti	53	40085	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798855472	cmd	Astarti	53	40085	dungeon.are	standing	100	0	-	kill	foe	Your crush misses The Captain. [-0] // The Captain parries your attack. // Your crush misses The Captain. [-0]	-	-
+1798855475	cmd	Astarti	53	40085	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle wounds The Captain. [-17]	-	+
+1798855478	cmd	Astarti	53	40085	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle *** DEMOLISHES *** The Captain! [-58]	-	+
+1798855481	cmd	Astarti	53	40085	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle *** DEVASTATES *** The Captain! [-74]	-	+
+1798855484	cmd	Astarti	53	40085	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle DISMEMBERS The Captain! [-48]	-	+
+1798855487	got	Astarti	53	40085	dungeon.are	39830	a Cracked cloak	armor	53	14331306	autoloot	corpse of The Captain
+1798855487	got	Astarti	53	40085	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of The Captain
+1798855487	coin	Astarti	53	40085	dungeon.are	+2	loot	autoloot	corpse of The Captain	4227440230
+1798855487	coin	Astarti	53	40085	dungeon.are	+104	loot	cast	corpse of The Captain	4227440334
+1798855487	cmd	Astarti	53	40085	dungeon.are	fighting	97	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Captain. // Your tentacle devastates The Captain! [-32]	-	+
+1798855490	cmd	Astarti	53	40085	dungeon.are	standing	97	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 53 (22/24 cleared), 121 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 6116 experience, 38 quest points.	-	+
+1798855490	cmd	Astarti	53	40085	dungeon.are	standing	97	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798855491	cmd	Astarti	53	40084	dungeon.are	standing	97	0	-	north		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798855492	cmd	Astarti	53	40083	dungeon.are	standing	97	0	-	north		A barracks of filthy cots //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798855493	cmd	Astarti	53	40082	dungeon.are	standing	97	0	-	east		A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798855495	cmd	Astarti	53	40082	dungeon.are	standing	97	0	-	cast	'moonbeam' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798855495	cmd	Astarti	53	40082	dungeon.are	standing	97	0	-	kill	foe	Your crush misses An Assassin. [-0] // An Assassin dodges your attack. // An Assassin parries your attack.	-	-
+1798855498	cmd	Astarti	53	40082	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798855498	cmd	Astarti	53	40082	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798855498	cmd	Astarti	53	40082	dungeon.are	fighting	97	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798855499	cmd	Astarti	53	40082	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** An Assassin! [-57]	-	-
+1798855502	cmd	Astarti	53	40082	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind maims An Assassin! [-35]	-	-
+1798855505	cmd	Astarti	53	40082	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind maims An Assassin! [-33]	-	-
