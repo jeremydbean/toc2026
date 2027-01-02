@@ -55766,3 +55766,22 @@
 1798882798	cmd	Astarti	54	40100	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'		-	-
 1798882802	cmd	Astarti	54	40100	dungeon.are	fighting	55	0	fight	cast	'vampiric touch'	You touch the undead captain and devour his life force. // Your touch DISEMBOWELS the undead captain! [-42]	-	-
 1798882805	cmd	Astarti	54	40100	dungeon.are	fighting	57	0	fight	cast	'vampiric touch'	You touch the undead captain and devour his life force. // Your touch maims the undead captain! [-35]	-	-
+1798882808	cmd	Astarti	54	40100	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'	You touch the undead captain and devour his life force. // Your touch DISMEMBERS the undead captain! [-48]	-	-
+1798882811	cmd	Astarti	54	40100	dungeon.are	fighting	60	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle *** DEVASTATES *** the undead captain! [-74]	-	+
+1798882815	coin	Astarti	54	40100	dungeon.are	+2	loot	autoloot	corpse of the undead captain	4555740672
+1798882815	coin	Astarti	54	40100	dungeon.are	+108	loot	cast	corpse of the undead captain	4555740780
+1798882815	cmd	Astarti	54	40100	dungeon.are	fighting	57	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle *** DEMOLISHES *** the undead captain! [-60]	-	+
+1798882818	cmd	Astarti	54	40100	dungeon.are	standing	57	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (10/18 cleared), 66 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 7876 experience, 65 quest points.	-	+
+1798882818	cmd	Astarti	54	40095	dungeon.are	standing	57	0	-	south		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  The water here is // very still and very black.	-	+
+1798882819	cmd	Astarti	54	40095	dungeon.are	standing	57	0	-	kill	foe	A lacedon parries your attack. // Your stab wounds a lacedon. [-20] // Your stab injures a lacedon. [-13]	-	-
+1798882822	cmd	Astarti	54	40095	dungeon.are	fighting	57	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle scratches a lacedon. [-3]	-	+
+1798882825	cmd	Astarti	54	40095	dungeon.are	fighting	56	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798882825	cmd	Astarti	54	40095	dungeon.are	fighting	56	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle *** DEMOLISHES *** a lacedon! [-58]	-	+
+1798882829	cmd	Astarti	54	40095	dungeon.are	fighting	55	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle ^^^ DESTROYS ^^^ a lacedon! [-88]	-	+
+1798882832	coin	Astarti	54	40095	dungeon.are	+2	loot	autoloot	corpse of a lacedon	4555740782
+1798882832	coin	Astarti	54	40095	dungeon.are	+102	loot	cast	corpse of a lacedon	4555740884
+1798882832	cmd	Astarti	54	40095	dungeon.are	fighting	52	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle injures a lacedon. [-14]	-	+
+1798882835	cmd	Astarti	54	40095	dungeon.are	standing	52	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (11/18 cleared), 65 min left. // Below waits Oszrel Voice of the Deep Tide: Fire Enchanted. // This run: +0.3 levels (cap 0), 7976 experience, 65 quest points.	-	+
+1798882835	cmd	Astarti	54	40096	dungeon.are	standing	52	0	-	east		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The walls are // crusted with barnacles and pale coral.	-	+
+1798882836	cmd	Astarti	54	40091	dungeon.are	standing	52	0	-	south		A Healing Room //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.  This is a healing room.  Nothing is placed to	-	+
+1798882838	cmd	Astarti	54	40091	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
