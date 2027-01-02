@@ -54191,3 +54191,29 @@
 1798875479	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	9000	walkto
 1798875484	coin	Astarti	54	4208	dresden_xmas.are	-750000	spent	heal	-	4468111634
 1798875484	cmd	Astarti	54	4208	dresden_xmas.are	standing	61	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798875489	cmd	Astarti	54	4207	dresden_xmas.are	standing	61	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798875490	cmd	Astarti	54	4202	dresden_xmas.are	standing	61	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798875491	cmd	Astarti	54	4201	dresden_xmas.are	standing	61	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798875493	cmd	Astarti	54	2427	dresden_xmas.are	standing	61	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798875494	cmd	Astarti	54	2404	dresden_xmas.are	standing	61	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798875496	cmd	Astarti	54	2401	dresden_xmas.are	standing	61	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798875497	cmd	Astarti	54	4649	dresden_xmas.are	standing	61	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798875499	area	Astarti	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798875499	cmd	Astarti	54	39800	dungeon.are	standing	61	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798875500	cmd	Astarti	54	40013	dungeon.are	standing	61	0	-	dungeon	return	You step back through your portal. // A flooded corridor //   A broken statue lies on its side, half sunk in silt.  Somewhere the tide	-	+
+1798875503	cmd	Astarti	54	40013	dungeon.are	standing	61	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798875505	cmd	Astarti	54	40012	dungeon.are	standing	61	0	-	west		You choke and gag on noxious fumes that fill the air. // A drowned chapel //   The water here is very still and very black.  Cold water swirls about	-	+
+1798875506	cmd	Astarti	54	40012	dungeon.are	standing	61	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes the undead captain and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the undead captain! [-199]	-	-
+1798875509	cmd	Astarti	54	40012	dungeon.are	fighting	61	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the undead captain! [-59]	-	-
+1798875512	cmd	Astarti	54	40012	dungeon.are	fighting	61	0	fight	cast	'dust devil'	Your shrieking wind maims the undead captain! [-35]	-	-
+1798875515	cmd	Astarti	54	40012	dungeon.are	fighting	61	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES the undead captain! [-51]	-	-
+1798875518	cmd	Astarti	54	40012	dungeon.are	fighting	59	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the undead captain! [-43]	-	-
+1798875521	cmd	Astarti	54	40012	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the undead captain! [-43]	-	-
+1798875524	cmd	Astarti	54	40012	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind ^^^ DESTROYS ^^^ the undead captain! [-83]	-	-
+1798875528	cmd	Astarti	54	40012	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the undead captain! [-56]	-	-
+1798875531	cmd	Astarti	54	40012	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the undead captain! [-69]	-	-
+1798875535	cmd	Astarti	54	40012	dungeon.are	fighting	56	0	fight	cast	'dust devil'	Your shrieking wind wounds the undead captain. [-19]	-	-
+1798875538	cmd	Astarti	54	40012	dungeon.are	fighting	54	0	fight	cast	'dust devil'	Your shrieking wind hits the undead captain. [-10]	-	-
+1798875541	cmd	Astarti	54	40012	dungeon.are	fighting	52	0	fight	time		It is 6 o'clock am, Day of Thunder, 17th the Month of the Dragon. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Sat Jan  2 07:39:01 2027	-	+
+1798875541	cmd	Astarti	54	40012	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind wounds the undead captain. [-17]	-	-
+1798875544	cmd	Astarti	54	40012	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind devastates the undead captain! [-30]	-	-
