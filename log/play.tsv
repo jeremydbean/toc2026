@@ -53375,3 +53375,25 @@
 1798869063	cmd	Astarti	54	40238	dungeon.are	standing	98	0	-	east		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
 1798869064	cmd	Astarti	54	40239	dungeon.are	standing	98	0	-	east		A flooded passage //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
 1798869065	cmd	Astarti	54	40240	dungeon.are	standing	98	0	-	north		A narrow water tunnel //   The water here is very still and very black.  Strands of black weed hang // from the ceiling, dripping.	-	+
+1798869066	cmd	Astarti	54	40241	dungeon.are	standing	98	0	-	north		A barnacled stair landing //   The water here is very still and very black.  Strands of black weed hang // from the ceiling, dripping.	-	+
+1798869068	cmd	Astarti	54	40241	dungeon.are	standing	98	0	-	unlock	west	*Click*	-	-
+1798869068	cmd	Astarti	54	40241	dungeon.are	standing	98	0	-	open	west	Ok.	-	-
+1798869068	cmd	Astarti	54	40245	dungeon.are	standing	98	0	-	west		A sealed tide vault //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  An iron-bound chest sits on a dry	-	+
+1798869069	cmd	Astarti	54	40245	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1798869070	cmd	Astarti	54	40245	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1798869070	got	Astarti	54	40245	dungeon.are	39828	Plain armguards	armor	54	14601708	get	an iron-bound chest
+1798869070	coin	Astarti	54	40245	dungeon.are	+43800000	loot	get	an iron-bound chest	4412661125
+1798869070	cmd	Astarti	54	40245	dungeon.are	standing	98	0	-	get	all chest	You get Plain armguards from an iron-bound chest. // Not an upgrade: -3% toughness over vambraces of the Oak. // You get 4380 gold coins from an iron-bound chest.	-	-
+1798869071	cmd	Astarti	54	40241	dungeon.are	standing	98	0	-	east		A barnacled stair landing //   The water here is very still and very black.  Strands of black weed hang // from the ceiling, dripping.	-	+
+1798869073	cmd	Astarti	54	40242	dungeon.are	standing	98	0	-	east		A dripping grotto //   The air is damp and heavy, and every sound echoes.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798869074	cmd	Astarti	54	40242	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798869076	cmd	Astarti	54	40243	dungeon.are	standing	98	0	-	south		A stair going down //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  Worn steps	-	+
+1798869078	cmd	Astarti	54	40243	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle hits Wulfgar the Vigilant. [-10]	-	+
+1798869081	cmd	Astarti	54	40243	dungeon.are	fighting	96	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle grazes Wulfgar the Vigilant. [-5]	-	+
+1798869084	cmd	Astarti	54	40243	dungeon.are	fighting	96	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle ^^^ DESTROYS ^^^ Wulfgar the Vigilant! [-81]	-	+
+1798869087	cmd	Astarti	54	40243	dungeon.are	fighting	96	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle hits Wulfgar the Vigilant. [-9]	-	+
+1798869090	cmd	Astarti	54	40243	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle scratches Wulfgar the Vigilant. [-3]	-	+
+1798869094	cmd	Astarti	54	40243	dungeon.are	fighting	91	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle ^^^ DESTROYS ^^^ Wulfgar the Vigilant! [-91]	-	+
+1798869096	moved	-	0	0	-	2048	herb	49	a pomegranate	86459	0	17785	landoz.are	1031	uargo.are
+1798869097	cmd	Astarti	54	40243	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle scratches Wulfgar the Vigilant. [-1]	-	+
+1798869100	cmd	Astarti	54	40243	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Wulfgar the Vigilant. // Your tentacle wounds Wulfgar the Vigilant. [-20]	-	+
