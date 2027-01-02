@@ -49647,3 +49647,28 @@
 1798852496	cmd	Astarti	53	40063	dungeon.are	fighting	88	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits The Captain. [-11] // Your grasping hands injures The Captain. [-14]	-	+
 1798852499	cmd	Astarti	53	40063	dungeon.are	fighting	88	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits The Captain. [-11] // Your grasping hands scratches The Captain. [-2]	-	+
 1798852503	cmd	Astarti	53	40063	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind MANGLES The Captain! [-53]	-	-
+1798852506	cmd	Astarti	53	40063	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The Captain! [-72]	-	-
+1798852509	cmd	Astarti	53	40063	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind hits The Captain. [-9]	-	-
+1798852512	cmd	Astarti	53	40063	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch The Captain and devour his life force. // Your touch wounds The Captain. [-20]	-	-
+1798852516	cmd	Astarti	53	40063	dungeon.are	fighting	86	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds The Captain. [-20] // Your grasping hands hits The Captain. [-12]	-	+
+1798852519	cmd	Astarti	53	40063	dungeon.are	fighting	85	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls The Captain. [-21] // Your grasping hands scratches The Captain. [-3]	-	+
+1798852522	cmd	Astarti	53	40063	dungeon.are	fighting	84	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls The Captain. [-24] // Your grasping hands hits The Captain. [-10]	-	+
+1798852525	cmd	Astarti	53	40063	dungeon.are	fighting	82	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds The Captain. [-18] // Your grasping hands scratches The Captain. [-1]	-	+
+1798852529	cmd	Astarti	53	40063	dungeon.are	fighting	82	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits The Captain. [-12] // Your grasping hands hits The Captain. [-11]	-	+
+1798852532	cmd	Astarti	53	40063	dungeon.are	fighting	80	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures The Captain. [-14] // Your grasping hands wounds The Captain. [-20]	-	+
+1798852535	cmd	Astarti	53	40063	dungeon.are	fighting	80	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls The Captain. [-22] // Your grasping hands devastates The Captain! [-31]	-	+
+1798852538	got	Astarti	53	40063	dungeon.are	39832	a Cracked cuff	armor	53	14331306	autoloot	corpse of The Captain
+1798852538	coin	Astarti	53	40063	dungeon.are	+2	loot	autoloot	corpse of The Captain	4149650230
+1798852538	coin	Astarti	53	40063	dungeon.are	+102	loot	cast	corpse of The Captain	4149650332
+1798852538	cmd	Astarti	53	40063	dungeon.are	fighting	80	2	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates The Captain! [-25] // The Captain is DEAD!!	-	+
+1798852541	cmd	Astarti	53	40063	dungeon.are	standing	80	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 53 (2/24 cleared), 170 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4026 experience, 38 quest points.	-	+
+1798852541	cmd	Astarti	53	40063	dungeon.are	standing	80	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798852542	cmd	Astarti	53	40064	dungeon.are	standing	80	0	-	south		A kennel of iron cages //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798852543	cmd	Astarti	53	40065	dungeon.are	standing	80	0	-	south		A torchlit tunnel //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798852544	cmd	Astarti	53	40065	dungeon.are	standing	70	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798852545	cmd	Astarti	53	40065	dungeon.are	standing	70	0	-	kill	foe	Your crush misses The angry pirate. [-0] // The angry pirate parries your attack. // Your crush misses The angry pirate. [-0]	-	-
+1798852547	cmd	Astarti	53	40065	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind wounds The angry pirate. [-20]	-	-
+1798852550	cmd	Astarti	53	40065	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch The angry pirate and devour his life force. // Your touch DISEMBOWELS The angry pirate! [-42]	-	-
+1798852553	item	Astarti	53	40065	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798852553	cmd	Astarti	53	40065	dungeon.are	fighting	70	0	fight	cast	'vampiric touch'	You touch The angry pirate and devour his life force. // Your touch mauls The angry pirate. [-23]	-	-
+1798852556	cmd	Astarti	53	40065	dungeon.are	fighting	71	0	fight	cast	'cause serious'	Your spell mauls The angry pirate. [-21]	-	-
