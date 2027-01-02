@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798899440
+LogO 1798899495
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 397139
+Plyd 397194
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,8 +100,8 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1781 1000 55
-MeleeRatio 1054 882
+SkillDamage 1841 1000 55
+MeleeRatio 1022 884
 Scro 22
 Room 39800
 Dungeon 275 1798900209 20820 402 455
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 9
 DMastery forge 1
 DMastery crypt 5
-HMV  727 1159 2272 4344 592 816
-NewGold 67
+HMV  409 1159 1323 4344 618 816
+NewGold 3041
 NewPlat 4813
-NewCopp 1663
+NewCopp 1887
 NewSilv 27
 BankCP 0
 IntTime 1798846174
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4164
+AchKills 4166
 AchQuests 0
 AchDeaths 20
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 902794149 1098047782 1103516333 1255184829 1424
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7509 7512 7514-7519 7521-7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 18009 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500-7502 7504-7505 7508 7510 7515 18007 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798899440
+LastOut  1798899495
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798828893
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4696
-Exp  170545
+Exp  170823
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -371,12 +371,12 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'bless'  52  55  -6  24          0          0
-AffD 'bless'  53  55   6  18          0          0
-AffD 'haste'  54  59   4   2    2097152          0
-AffD 'armor'  52   5 -20  17          0          0
-AffD 'sanctuary'  48  59   0   0        128          0
-AffD 'shield'  54  43 -20  17          0          0
+AffD 'bless'  51  54  -6  24          0          0
+AffD 'bless'  53  54   6  18          0          0
+AffD 'haste'  54  58   4   2    2097152          0
+AffD 'armor'  52   4 -20  17          0          0
+AffD 'sanctuary'  48  58   0   0        128          0
+AffD 'shield'  54  42 -20  17          0          0
 End
 
 #O
@@ -1070,6 +1070,43 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sound helm common provenance~ a Sound helm, item level 55.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 1 of Halls of the Long Winter (run 275), 2027-01-02; serial 1798899424000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name ironband armband rare~
+ShD  Ironband, an armband~
+Desc Ironband, an armband lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 59488440
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 303 -1 1 0 0 0
+Affect -1 55 -1 2 5 0 0
+Affect -1 55 -1 2 4 0 0
+ExDe ironband armband rare provenance~ Ironband, an armband, item level 55.
+Quality: rare; made for a necromancer.
+Found by Astarti on floor 2 of Halls of the Long Winter (run 275), 2027-01-02; serial 1798899481000.
 ~
 End
 
