@@ -57041,3 +57041,26 @@
 1798889999	cmd	Astarti	55	40195	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'	You touch the lost soul and devour his life force. // Your touch MANGLES the lost soul! [-55]	-	-
 1798890002	cmd	Astarti	55	40195	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'		-	-
 1798890005	cmd	Astarti	55	40195	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch the lost soul and devour his life force. // Your touch hits the lost soul. [-10]	-	-
+1798890008	cmd	Astarti	55	40195	dungeon.are	fighting	80	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures the lost soul. [-14] // Your grasping hands scratches the lost soul. [-1]	-	+
+1798890011	cmd	Astarti	55	40195	dungeon.are	fighting	78	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the lost soul. [-19] // Your grasping hands DISMEMBERS the lost soul! [-47]	-	+
+1798890014	cmd	Astarti	55	40195	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the lost soul! [-25] // Your grasping hands grazes the lost soul. [-8]	-	+
+1798890018	cmd	Astarti	55	40195	dungeon.are	fighting	75	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the lost soul. [-17] // Your grasping hands scratches the lost soul. [-4]	-	+
+1798890021	cmd	Astarti	55	40195	dungeon.are	fighting	73	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the lost soul. [-7] // Your grasping hands hits the lost soul. [-9]	-	+
+1798890024	cmd	Astarti	55	40195	dungeon.are	fighting	71	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the lost soul. [-9] // Your grasping hands hits the lost soul. [-9]	-	+
+1798890027	cmd	Astarti	55	40195	dungeon.are	fighting	71	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the lost soul. [-7] // Your grasping hands wounds the lost soul. [-20]	-	+
+1798890030	cmd	Astarti	55	40195	dungeon.are	fighting	69	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands MUTILATES the lost soul! [-38] // Your grasping hands wounds the lost soul. [-19]	-	+
+1798890033	cmd	Astarti	55	40195	dungeon.are	fighting	68	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the lost soul! [-28] // Your grasping hands injures the lost soul. [-14]	-	+
+1798890037	coin	Astarti	55	40195	dungeon.are	+2	loot	autoloot	corpse of the lost soul	4613320227
+1798890037	coin	Astarti	55	40195	dungeon.are	+102	loot	cast	corpse of the lost soul	4613320329
+1798890037	cmd	Astarti	55	40195	dungeon.are	fighting	64	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISEMBOWELS the lost soul! [-44] // Your grasping hands hits the lost soul. [-9]	-	+
+1798890040	cmd	Astarti	55	40195	dungeon.are	standing	64	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (11/20 cleared), 148 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798890040	cmd	Astarti	55	40195	dungeon.are	standing	64	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798890040	cmd	Astarti	55	40196	dungeon.are	standing	64	0	-	north		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.  The stones here	-	+
+1798890042	cmd	Astarti	55	40196	dungeon.are	standing	64	0	-	kill	foe	The guardian demon parries your attack. // Your stab grazes the guardian demon. [-6] // Your stab grazes the guardian demon. [-5]	-	-
+1798890044	cmd	Astarti	55	40196	dungeon.are	fighting	62	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798890045	cmd	Astarti	55	40196	dungeon.are	fighting	62	0	fight	cast	'vampiric touch'		-	-
+1798890046	moved	-	0	0	-	2489	component	71	a goblin's finger	86418	0	2046	catacomb.are	2225	draconia.are
+1798890046	moved	-	0	0	-	2490	herb	50	a head of cabbage	86418	0	3820	ratslair.are	18223	gelidia.are
+1798890046	moved	-	0	0	-	2491	herb	39	a chervil leaf	86418	0	29057	korzath1.are	936	olympus.are
+1798890048	cmd	Astarti	55	40196	dungeon.are	fighting	60	0	fight	cast	'cause light'	Your spell grazes the guardian demon. [-6]	-	-
+1798890051	cmd	Astarti	55	40196	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell injures the guardian demon. [-14]	-	-
