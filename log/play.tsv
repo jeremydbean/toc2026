@@ -50637,3 +50637,26 @@
 1798856264	cmd	Astarti	53	40092	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
 1798856548	cmd	Astarti	53	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798856549	cmd	Astarti	53	40092	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798856551	cmd	Astarti	53	40093	dungeon.are	standing	100	0	-	east		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798856552	cmd	Astarti	53	40094	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798856553	cmd	Astarti	53	40094	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Journeyman Assassin. // Your tentacle *** DEVASTATES *** A Journeyman Assassin! [-61]	-	+
+1798856556	cmd	Astarti	53	40094	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Journeyman Assassin. // Your tentacle MANGLES A Journeyman Assassin! [-55]	-	+
+1798856559	cmd	Astarti	53	40094	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Journeyman Assassin and they jiggle and shake. // Your shock sphere === OBLITERATES === A Journeyman Assassin! [-133]	-	-
+1798856562	cmd	Astarti	53	40094	dungeon.are	fighting	94	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798856562	cmd	Astarti	53	40094	dungeon.are	fighting	94	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798856562	cmd	Astarti	53	40094	dungeon.are	fighting	94	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798856563	cmd	Astarti	53	40094	dungeon.are	fighting	94	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798856563	cmd	Astarti	53	40094	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** A Journeyman Assassin! [-61]	-	-
+1798856566	cmd	Astarti	53	40094	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Journeyman Assassin. // Your tentacle *** DEMOLISHES *** A Journeyman Assassin! [-57]	-	+
+1798856570	level	Astarti	54	40094	dungeon.are	53	54	Necro	2	147056	-1	cast
+1798856570	got	Astarti	54	40094	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Journeyman Assassin
+1798856570	coin	Astarti	54	40094	dungeon.are	+2	loot	autoloot	corpse of A Journeyman Assassin	4227440650
+1798856570	coin	Astarti	54	40094	dungeon.are	+106	loot	cast	corpse of A Journeyman Assassin	4227440756
+1798856570	cmd	Astarti	54	40094	dungeon.are	fighting	94	37	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing A Journeyman Assassin. // Your tentacle maims A Journeyman Assassin! [-35]	-	+
+1798856573	cmd	Astarti	54	40094	dungeon.are	standing	93	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 53 (2/17 cleared), 103 min left. // Below waits Ironjaw Brask the Ransom-Taker: Stoneskin. // This run: +0.3 levels (cap 0), 6799 experience, 65 quest points.	-	+
+1798856573	cmd	Astarti	54	40094	dungeon.are	standing	93	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798856573	cmd	Astarti	54	40094	dungeon.are	standing	93	0	-	practice		animate parts       75%  armor               81%  blindness           75%   // cancellation        75%  cause light         94%  cause serious       99%   // chill touch        100%  cone of cold         1%  create skeleton     75%  	-	+
+1798856574	got	Astarti	54	40094	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798856574	cmd	Astarti	54	40094	dungeon.are	standing	93	0	-	get	key	You get a tarnished vault key.	-	-
+1798856574	cmd	Astarti	54	40095	dungeon.are	standing	93	0	-	east		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798856575	cmd	Astarti	54	40095	dungeon.are	standing	93	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An Assassin. // Your tentacle DISMEMBERS An Assassin! [-46]	-	+
