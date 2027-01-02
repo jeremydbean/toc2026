@@ -54274,3 +54274,39 @@
 1798875659	cmd	Astarti	54	40001	dungeon.are	standing	68	0	-	north		A Healing Room //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.  This is a healing room.  Nothing is	-	+
 1798875659	cmd	Astarti	54	40009	dungeon.are	standing	68	0	-	west		A weed-choked corridor //   The air is damp and heavy, and every sound echoes.  The floor is slick // with green slime.	-	+
 1798875661	cmd	Astarti	54	40009	dungeon.are	standing	68	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle MASSACRES a giant eel! [-49]	-	+
+1798875664	cmd	Astarti	54	40009	dungeon.are	fighting	68	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle ^^^ DESTROYS ^^^ a giant eel! [-81]	-	+
+1798875666	cmd	Astarti	54	40009	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle ^^^ DESTROYS ^^^ a giant eel! [-87]	-	+
+1798875669	cmd	Astarti	54	40009	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle *** DEVASTATES *** a giant eel! [-62]	-	+
+1798875672	got	Astarti	54	40009	dungeon.are	39833	a Plain ring	armor	54	14601708	autoloot	corpse of a giant eel
+1798875672	got	Astarti	54	40009	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a giant eel
+1798875672	coin	Astarti	54	40009	dungeon.are	+2	loot	autoloot	corpse of a giant eel	4468111956
+1798875672	coin	Astarti	54	40009	dungeon.are	+104	loot	cast	corpse of a giant eel	4468112060
+1798875672	cmd	Astarti	54	40009	dungeon.are	fighting	66	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle DISMEMBERS a giant eel! [-47]	-	+
+1798875675	cmd	Astarti	54	40009	dungeon.are	standing	66	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (9/17 cleared), 185 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 1158 experience, 0 quest points.	-	+
+1798875675	cmd	Astarti	54	40020	dungeon.are	standing	66	0	-	west		A narrow water tunnel //   The floor is slick with green slime.  Strands of black weed hang from the // ceiling, dripping.	-	+
+1798875676	cmd	Astarti	54	40020	dungeon.are	standing	66	0	-	west		Alas, you cannot go that way.	-	-
+1798875677	cmd	Astarti	54	40020	dungeon.are	standing	66	0	-	kill	foe	Your stab misses a giant crab. [-0] // A giant crab parries your attack. // A giant crab dodges your attack.	-	-
+1798875679	cmd	Astarti	54	40020	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798875682	cmd	Astarti	54	40020	dungeon.are	fighting	66	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798875683	cmd	Astarti	54	40020	dungeon.are	fighting	66	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle scratches a giant crab. [-1]	-	+
+1798875686	cmd	Astarti	54	40020	dungeon.are	fighting	65	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle MUTILATES a giant crab! [-37]	-	+
+1798875689	cmd	Astarti	54	40020	dungeon.are	fighting	65	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle wounds a giant crab. [-20]	-	+
+1798875693	coin	Astarti	54	40020	dungeon.are	+2	loot	autoloot	corpse of a giant crab	4468112062
+1798875693	coin	Astarti	54	40020	dungeon.are	+102	loot	cast	corpse of a giant crab	4468112164
+1798875693	cmd	Astarti	54	40020	dungeon.are	fighting	65	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle MANGLES a giant crab! [-56]	-	+
+1798875696	cmd	Astarti	54	40020	dungeon.are	standing	65	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (10/17 cleared), 184 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1258 experience, 0 quest points.	-	+
+1798875696	cmd	Astarti	54	40017	dungeon.are	standing	65	0	-	north		A flooded corridor //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.  The water here hides sudden drops and sharp	-	+
+1798875696	cmd	Astarti	54	40017	dungeon.are	standing	65	0	-	kill	foe	A giant crab parries your attack. // Your stab misses a giant crab. [-0] // A giant crab parries your attack.	-	-
+1798875699	cmd	Astarti	54	40017	dungeon.are	fighting	65	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle DISEMBOWELS a giant crab! [-42]	-	+
+1798875702	cmd	Astarti	54	40017	dungeon.are	fighting	64	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-65]	-	+
+1798875704	cmd	Astarti	54	40017	dungeon.are	fighting	63	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEMOLISHES *** a giant crab! [-58]	-	+
+1798875707	coin	Astarti	54	40017	dungeon.are	+2	loot	autoloot	corpse of a giant crab	4468112166
+1798875707	coin	Astarti	54	40017	dungeon.are	+102	loot	cast	corpse of a giant crab	4468112268
+1798875707	cmd	Astarti	54	40017	dungeon.are	fighting	63	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle ^^^ DESTROYS ^^^ a giant crab! [-99]	-	+
+1798875710	cmd	Astarti	54	40017	dungeon.are	standing	63	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (11/17 cleared), 184 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1358 experience, 0 quest points.	-	+
+1798875710	cmd	Astarti	54	40008	dungeon.are	standing	63	0	-	east		You choke and gag on noxious fumes that fill the air. // A temple hall knee-deep in water //   The water here is very still and very black.  Somewhere the tide booms	-	+
+1798875711	cmd	Astarti	54	40008	dungeon.are	standing	53	0	-	east		The carnivorous whale lunges into your path before you can get away! // The carnivorous whale's bite mauls you. [-22]	-	-
+1798875711	cmd	Astarti	54	40008	dungeon.are	fighting	51	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798875711	cmd	Astarti	54	40008	dungeon.are	fighting	51	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates the carnivorous whale! [-29] // Your grasping hands wounds the carnivorous whale. [-19]	-	+
+1798875715	cmd	Astarti	54	40008	dungeon.are	fighting	50	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the carnivorous whale. [-2] // Your grasping hands maims the carnivorous whale! [-34]	-	+
+1798875718	cmd	Astarti	54	40008	dungeon.are	fighting	50	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands mauls the carnivorous whale. [-21] // Your grasping hands grazes the carnivorous whale. [-6]	-	+
