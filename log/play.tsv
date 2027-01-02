@@ -51409,3 +51409,33 @@
 1798860176	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=17 mobs_fought=3 secs=900
 1798860596	cmd	Astarti	54	40180	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798860597	cmd	Astarti	54	40180	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798860603	cmd	Astarti	54	40180	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798860603	cmd	Astarti	54	40175	dungeon.are	standing	100	0	-	south		A flooded passage //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1798860605	cmd	Astarti	54	40160	dungeon.are	standing	100	0	-	west		The foot of the flooded stair //   The walls are crusted with barnacles and pale coral.  Cold water swirls // about your knees, smelling of salt and rot.  The stair you came down has	-	+
+1798860606	cmd	Astarti	54	40171	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798860607	cmd	Astarti	54	40171	dungeon.are	standing	100	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes the carnivorous whale and they jiggle and shake. // Your shock sphere === OBLITERATES === the carnivorous whale! [-146]	-	-
+1798860610	cmd	Astarti	54	40171	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the carnivorous whale and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< the carnivorous whale! [-203]	-	-
+1798860613	cmd	Astarti	54	40171	dungeon.are	fighting	95	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798860613	cmd	Astarti	54	40171	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures the carnivorous whale. [-14] // Your grasping hands mauls the carnivorous whale. [-23]	-	+
+1798860616	cmd	Astarti	54	40171	dungeon.are	fighting	93	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798860616	cmd	Astarti	54	40171	dungeon.are	fighting	93	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798860616	cmd	Astarti	54	40171	dungeon.are	fighting	93	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798860617	cmd	Astarti	54	40171	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind wounds the carnivorous whale. [-20]	-	-
+1798860620	cmd	Astarti	54	40171	dungeon.are	fighting	91	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands DISMEMBERS the carnivorous whale! [-45] // Your grasping hands injures the carnivorous whale. [-13]	-	+
+1798860623	cmd	Astarti	54	40171	dungeon.are	fighting	89	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the carnivorous whale. [-12] // Your grasping hands hits the carnivorous whale. [-10]	-	+
+1798860626	cmd	Astarti	54	40171	dungeon.are	fighting	86	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the carnivorous whale. [-1] // Your grasping hands maims the carnivorous whale! [-34]	-	+
+1798860629	cmd	Astarti	54	40171	dungeon.are	fighting	84	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the carnivorous whale. [-9] // Your grasping hands maims the carnivorous whale! [-34]	-	+
+1798860632	cmd	Astarti	54	40171	dungeon.are	fighting	81	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the carnivorous whale. [-6] // Your grasping hands hits the carnivorous whale. [-9]	-	+
+1798860636	cmd	Astarti	54	40171	dungeon.are	fighting	81	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the carnivorous whale! [-25] // Your grasping hands injures the carnivorous whale. [-13]	-	+
+1798860639	cmd	Astarti	54	40171	dungeon.are	fighting	80	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the carnivorous whale. [-4] // Your grasping hands scratches the carnivorous whale. [-1]	-	+
+1798860642	cmd	Astarti	54	40171	dungeon.are	fighting	77	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the carnivorous whale. [-9] // Your grasping hands grazes the carnivorous whale. [-8]	-	+
+1798860645	cmd	Astarti	54	40171	dungeon.are	fighting	76	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands scratches the carnivorous whale. [-4] // Your grasping hands mauls the carnivorous whale. [-21]	-	+
+1798860648	coin	Astarti	54	40171	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	4313408161
+1798860648	coin	Astarti	54	40171	dungeon.are	+108	loot	cast	corpse of the carnivorous whale	4313408269
+1798860648	cmd	Astarti	54	40171	dungeon.are	fighting	74	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the carnivorous whale. [-10] // Your grasping hands grazes the carnivorous whale. [-6]	-	+
+1798860651	cmd	Astarti	54	40171	dungeon.are	standing	74	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (4/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 460 experience, 0 quest points.	-	+
+1798860651	cmd	Astarti	54	40171	dungeon.are	standing	74	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798860652	cmd	Astarti	54	40170	dungeon.are	standing	74	0	-	east		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798860652	cmd	Astarti	54	40170	dungeon.are	standing	74	0	-	east		A koalinth lunges into your path before you can get away! // You dodge a koalinth's attack.	-	-
+1798860653	cmd	Astarti	54	40170	dungeon.are	fighting	74	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a koalinth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a koalinth! [-85]	-	-
+1798860656	cmd	Astarti	54	40170	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind MANGLES a koalinth! [-56]	-	-
