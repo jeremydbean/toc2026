@@ -57396,3 +57396,15 @@
 1798891258	cmd	Astarti	55	40210	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Night Gaunt! [-98]	-	-
 1798891261	cmd	Astarti	55	40210	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere === OBLITERATES === A Night Gaunt! [-140]	-	-
 1798891264	cmd	Astarti	55	40210	dungeon.are	fighting	89	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ A Night Gaunt! [-105]	-	-
+1798891267	coin	Astarti	55	40210	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	4624280055
+1798891267	coin	Astarti	55	40210	dungeon.are	+102	loot	cast	corpse of A Night Gaunt	4624280157
+1798891267	cmd	Astarti	55	40210	dungeon.are	fighting	86	2	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes A Night Gaunt and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> A Night Gaunt! [-191]	-	+
+1798891267	moved	-	0	0	-	2534	component	87	a vial of grey ooze	86461	0	941	olympus.are	3625	dkforest.are
+1798891267	moved	-	0	0	-	2535	herb	44	a sprig of aconite	86461	0	3634	dkforest.are	15042	campus.are
+1798891270	cmd	Astarti	55	40210	dungeon.are	standing	87	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 54 (18/20 cleared), 128 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798891270	cmd	Astarti	55	40210	dungeon.are	standing	87	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798891273	cmd	Astarti	55	40210	dungeon.are	standing	87	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798891274	cmd	Astarti	55	40197	dungeon.are	standing	87	0	-	north		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+
+1798891275	cmd	Astarti	55	40198	dungeon.are	standing	87	0	-	east		A pocket of whispering dark //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798891276	cmd	Astarti	55	40199	dungeon.are	standing	87	0	-	east		A stair of floating stones //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.  Stepping	-	+
+1798891278	cmd	Astarti	55	40199	dungeon.are	standing	87	0	-	kill	foe	Zuriel the Hollow-Eyed dodges your attack. // Zuriel the Hollow-Eyed parries your attack. // Your stab misses Zuriel the Hollow-Eyed. [-0]	-	-
