@@ -53247,3 +53247,29 @@
 1798868452	cmd	Astarti	54	40223	dungeon.are	standing	28	0	-	east		A Healing Room //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  This is a	-	+
 1798868454	cmd	Astarti	54	40223	dungeon.are	standing	28	0	-	sleep		You go to sleep.	-	-
 1798868596	cmd	Astarti	54	40223	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798868597	cmd	Astarti	54	40223	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798868604	cmd	Astarti	54	40223	dungeon.are	standing	100	0	-	cast	'sanctuary'	You lost your concentration.	-	-
+1798868607	cmd	Astarti	54	40223	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798868607	cmd	Astarti	54	40224	dungeon.are	standing	100	0	-	west		A weed-choked corridor //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798868608	cmd	Astarti	54	40225	dungeon.are	standing	100	0	-	north		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1798868609	cmd	Astarti	54	40226	dungeon.are	standing	100	0	-	north		A flooded corridor //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  The water	-	+
+1798868611	cmd	Astarti	54	40227	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  A broken	-	+
+1798868612	cmd	Astarti	54	40230	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798868614	cmd	Astarti	54	40231	dungeon.are	standing	100	0	-	west		A temple hall knee-deep in water //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1798868615	cmd	Astarti	54	40232	dungeon.are	standing	100	0	-	south		A flooded corridor //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.  The water here hides sudden drops	-	+
+1798868617	cmd	Astarti	54	40233	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-9] // A half-sunken colonnade	-	+
+1798868618	cmd	Astarti	54	40234	dungeon.are	standing	98	0	-	north		A barnacled stair landing //   Shells crunch underfoot among the bones of drowned things.  The water // here is very still and very black.	-	+
+1798868620	cmd	Astarti	54	40235	dungeon.are	standing	98	0	-	north		A barnacled stair landing //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1798868621	cmd	Astarti	54	40236	dungeon.are	standing	98	0	-	north		A half-sunken colonnade //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798868622	cmd	Astarti	54	40237	dungeon.are	standing	98	0	-	north		A collapsed sea cave //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  A faint draught stirs along	-	+
+1798868624	cmd	Astarti	54	40238	dungeon.are	standing	98	0	-	east		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798868625	cmd	Astarti	54	40239	dungeon.are	standing	98	0	-	east		A flooded passage //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
+1798868626	cmd	Astarti	54	40240	dungeon.are	standing	98	0	-	north		A narrow water tunnel //   The water here is very still and very black.  Strands of black weed hang // from the ceiling, dripping.	-	+
+1798868628	cmd	Astarti	54	40241	dungeon.are	standing	98	0	-	north		A barnacled stair landing //   The water here is very still and very black.  Strands of black weed hang // from the ceiling, dripping.	-	+
+1798868629	cmd	Astarti	54	40242	dungeon.are	standing	98	0	-	east		A dripping grotto //   The air is damp and heavy, and every sound echoes.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798868631	cmd	Astarti	54	40242	dungeon.are	standing	98	0	-	kill	foe	A giant crab parries your attack. // A giant crab parries your attack.	-	-
+1798868633	cmd	Astarti	54	40242	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle ^^^ DESTROYS ^^^ a giant crab! [-85]	-	+
+1798868636	cmd	Astarti	54	40242	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle decimates a giant crab! [-26]	-	+
+1798868639	cmd	Astarti	54	40242	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-61]	-	+
+1798868642	cmd	Astarti	54	40242	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle MUTILATES a giant crab! [-37]	-	+
+1798868645	cmd	Astarti	54	40242	dungeon.are	fighting	88	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle DISMEMBERS a giant crab! [-47]	-	+
