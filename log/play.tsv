@@ -58983,3 +58983,6 @@
 1798898823	cmd	Astarti	55	40260	dungeon.are	standing	81	1	-	get	all corpse	You get a loaf of hearth bread from corpse of Astarti. // You get a loaf of hearth bread from corpse of Astarti. // You get Plain gauntlets from corpse of Astarti.	-	+
 1798898824	cmd	Astarti	55	40260	dungeon.are	standing	81	0	-	wear	all	You wear Sturdy gauntlets on your hands. // You wear a Sturdy amulet around your neck. // You wear a Plain band on your left finger.	-	+
 1798898824	cmd	Astarti	55	40260	dungeon.are	standing	81	2	-	wear	upgrade	You stop using Sound sabatons. // You wear Keen boots on your feet. // You stop using a Lucky shield.	-	+
+1798898826	item	Astarti	55	40260	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=66 cond=100 inside=0	dungeon
+1798898826	cmd	Astarti	55	39800	dungeon.are	standing	72	30	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798898832	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	recite	sight 'nightward shield'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +25 mana. // Nightward, a shield	-	+
