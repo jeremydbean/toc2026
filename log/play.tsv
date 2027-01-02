@@ -58764,3 +58764,5 @@
 1798897947	cmd	Astarti	55	40252	dungeon.are	standing	1	0	-	sleep		You go to sleep.	-	-
 1798897976	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=2 spotted=0 picked=0 passed=0 cleared=2 rare=0 mobs_seen=20 mobs_fought=17 secs=900
 1798898014	moved	-	0	0	-	2795	component	60	a rakshasa's claw	86402	0	5689	tarin.are	4056	moria.are
+1798898203	cmd	Astarti	55	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798898204	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
