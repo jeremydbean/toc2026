@@ -49615,3 +49615,28 @@
 1798852443	cmd	Astarti	53	40046	dungeon.are	standing	96	0	-	north		You choke and gag on noxious fumes that fill the air. // A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798852444	cmd	Astarti	53	40049	dungeon.are	standing	96	0	-	west		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.  A narrow	-	+
 1798852445	cmd	Astarti	53	40060	dungeon.are	standing	96	0	-	down		Found for you: a belt of Branani. // Not an upgrade: -2% toughness over a Superior girdle of the Oak. // Found for you: a Fine helm.	-	+
+1798852446	cmd	Astarti	53	40060	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798852448	cmd	Astarti	53	40061	dungeon.are	standing	96	0	-	west		A forgotten shrine //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798852449	cmd	Astarti	53	40061	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798852451	cmd	Astarti	53	40061	dungeon.are	standing	96	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the warrior-woman. // Your tentacle *** DEMOLISHES *** the warrior-woman! [-60]	-	+
+1798852454	cmd	Astarti	53	40061	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the warrior-woman. // Your tentacle decimates the warrior-woman! [-27]	-	+
+1798852457	cmd	Astarti	53	40061	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the warrior-woman. // Your tentacle hits the warrior-woman. [-12]	-	+
+1798852459	cmd	Astarti	53	40061	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the warrior-woman. // Your tentacle *** DEMOLISHES *** the warrior-woman! [-60]	-	+
+1798852462	got	Astarti	53	40061	dungeon.are	39820	a flail of Elestair	weapon	53	28662612	autoloot	corpse of the warrior-woman
+1798852462	got	Astarti	53	40061	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of the warrior-woman
+1798852462	coin	Astarti	53	40061	dungeon.are	+2	loot	autoloot	corpse of the warrior-woman	4149650124
+1798852462	coin	Astarti	53	40061	dungeon.are	+104	loot	cast	corpse of the warrior-woman	4149650228
+1798852462	cmd	Astarti	53	40061	dungeon.are	fighting	92	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the warrior-woman. // Your tentacle wounds the warrior-woman. [-17]	-	+
+1798852465	cmd	Astarti	53	40061	dungeon.are	standing	92	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 53 (1/24 cleared), 171 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3926 experience, 38 quest points.	-	+
+1798852466	cmd	Astarti	53	40061	dungeon.are	standing	92	0	-	wear	'flail elestair'	You wield a flail of Elestair. // You fumble and almost drop a flail of Elestair.	-	-
+1798852466	cmd	Astarti	53	40061	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798852466	cmd	Astarti	53	40062	dungeon.are	standing	92	0	-	north		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
+1798852467	cmd	Astarti	53	40062	dungeon.are	standing	92	0	-	fill	skin spring	Your container is full.	-	-
+1798852468	cmd	Astarti	53	40063	dungeon.are	standing	92	0	-	west		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798852470	cmd	Astarti	53	40063	dungeon.are	standing	92	0	-	cast	'moonbeam' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798852470	cmd	Astarti	53	40063	dungeon.are	standing	92	0	-	kill	foe	The Captain dodges your attack. // The Captain dodges your attack. // The Captain parries your attack.	-	-
+1798852473	cmd	Astarti	53	40063	dungeon.are	fighting	92	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798852473	cmd	Astarti	53	40063	dungeon.are	fighting	91	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798852473	cmd	Astarti	53	40063	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES The Captain! [-50]	-	-
+1798852476	cmd	Astarti	53	40063	dungeon.are	fighting	91	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates The Captain! [-30] // Your grasping hands decimates The Captain! [-27]	-	+
+1798852480	cmd	Astarti	53	40063	dungeon.are	fighting	89	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands devastates The Captain! [-29] // Your grasping hands injures The Captain. [-16]	-	+
