@@ -58986,3 +58986,55 @@
 1798898826	item	Astarti	55	40260	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=66 cond=100 inside=0	dungeon
 1798898826	cmd	Astarti	55	39800	dungeon.are	standing	72	30	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798898832	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	recite	sight 'nightward shield'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +25 mana. // Nightward, a shield	-	+
+1798898841	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'sturdy gauntlets'	A) Sturdy gauntlets -- Common, item level 55 // B) Irongrip gloves -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798898842	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'plain band'	A) a Plain band -- Common, item level 55 // B) an Arcane band of Branani -- Magic, item level 54 (worn) //                        A            B	-	+
+1798898842	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'sound sabatons'	A) Sound sabatons -- Common, item level 55 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798898842	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'stout boots sage'	A) Stout boots of the Sage -- Magic, item level 55 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798898843	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'lucky shield'	A) a Lucky shield -- Magic, item level 55 // B) Nightward, a shield -- Rare, item level 55 (worn) //                        A            B	-	+
+1798898844	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'sturdy leggings'	A) Sturdy leggings -- Common, item level 55 // B) Champion's greaves of Devota -- Magic, item level 53 (worn) //                        A            B	-	+
+1798898846	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'cloak ox'	A) a cloak of the Ox -- Magic, item level 55 // B) a Champion's mantle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798898848	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 55 // B) a Stout coif of Branani -- Magic, item level 53 (worn) //                        A            B	-	+
+1798898849	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'grimcharm torc'	A) Grimcharm, a torc -- Rare, item level 55 (+1 hidden) // B) a Sturdy amulet -- Common, item level 55 (worn) //                        A            B	-	+
+1798898851	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'torc elestair'	A) a torc of Elestair -- Magic, item level 54 // B) a Sturdy amulet -- Common, item level 55 (worn) //                        A            B	-	+
+1798898853	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'runegrip gloves'	A) Runegrip gloves -- Rare, item level 54 (+1 hidden) // B) Irongrip gloves -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798898854	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'stout buckler owl'	A) a Stout buckler of the Owl -- Magic, item level 53 // B) Nightward, a shield -- Rare, item level 55 (worn) //                        A            B	-	+
+1798898856	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'stormband bracer'	A) Stormband, a bracer -- Rare, item level 53 (+1 hidden) // B) Ashband, a bracer -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798898858	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'sturdy tower shield'	A) a Sturdy tower shield -- Common, item level 55 // B) Nightward, a shield -- Rare, item level 55 (worn) //                        A            B	-	+
+1798898860	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'rusted shield'	A) a Rusted shield -- Junk, item level 55 // B) Nightward, a shield -- Rare, item level 55 (worn) //                        A            B	-	+
+1798898861	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'rusted hauberk'	A) a Rusted hauberk -- Junk, item level 55 // B) an Arcane hauberk -- Magic, item level 53 (worn) //                        A            B	-	+
+1798898863	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 55 // B) Irongrip gloves -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798898865	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'sound cuff'	A) a Sound cuff -- Common, item level 55 // B) Ashband, a bracer -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1798898866	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	compare	'plain vambraces'	A) Plain vambraces -- Common, item level 55 // B) vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798898868	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	wear	upgrade	You stop using a Sturdy amulet. // You wear a torc of Elestair around your neck. // You stop using a torc of Elestair.	-	+
+1798898868	item	Astarti	55	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39833	a Plain band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39826	Sound sabatons	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39826	Stout boots of the Sage	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39829	a Lucky shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39825	Sturdy leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39830	a cloak of the Ox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39824	a Fine coif	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39834	a torc of Elestair	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39829	a Stout buckler of the Owl	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39829	a Sturdy tower shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39829	a Rusted shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39823	a Rusted hauberk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39827	Plain gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39832	a Sound cuff	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	item	Astarti	55	39800	dungeon.are	39828	Plain vambraces	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798898868	coin	Astarti	55	39800	dungeon.are	+14464170	other	salvage	-	4820570957
+1798898868	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 14p 46g 41s 70c.	-	-
+1798898869	coin	Astarti	55	39800	dungeon.are	-6887700	spent	combine	-	4813683257
+1798898869	item	Astarti	55	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798898869	item	Astarti	55	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798898869	item	Astarti	55	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798898869	got	Astarti	55	39800	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	combine	-
+1798898869	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	combine	all amethyst	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless amethysts into a perfect amethyst	-	-
+1798898870	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	remove	'ashband bracer'	You stop using Ashband, a bracer.	-	-
+1798898870	item	Astarti	55	39800	dungeon.are	39957	a brilliant gloomstone	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798898870	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	socket	'brilliant gloomstone' 'ashband bracer'	Mirabel sets a brilliant gloomstone with a few quick turns of her pliers. // Ashband, a bracer has 1 socket: //   1) a brilliant gloomstone	-	-
+1798898871	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	wear	'ashband bracer'	You wear Ashband, a bracer around your right wrist.	-	-
+1798898872	cmd	Astarti	55	39800	dungeon.are	standing	73	3	-	remort		(withheld)	-	-
+1798898876	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=1 secs=900
+1798898878	cmd	Astarti	55	39800	dungeon.are	standing	73	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798898878	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	938	walkto
