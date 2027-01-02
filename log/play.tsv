@@ -57366,3 +57366,5 @@
 1798890881	cmd	Astarti	55	40190	dungeon.are	standing	19	0	-	west		The edge of the rift //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.  The way	-	+
 1798890882	cmd	Astarti	55	40191	dungeon.are	standing	19	0	-	west		A Healing Room //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.  This is a healing room.  Nothing	-	+
 1798890883	cmd	Astarti	55	40191	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
+1798890986	item	Astarti	55	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798890986	moved	-	0	0	-	2525	herb	46	a juniper berry	86424	0	2206	draconia.are	13053	lakes.are
