@@ -51536,3 +51536,31 @@
 1798860877	cmd	Astarti	54	40180	dungeon.are	standing	18	0	-	north		A Healing Room //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.  This is a healing room.  Nothing is placed to	-	+
 1798860878	cmd	Astarti	54	40180	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798861076	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=6 secs=900
+1798861342	cmd	Astarti	54	40180	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798861343	cmd	Astarti	54	40180	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798861348	cmd	Astarti	54	40180	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798861348	cmd	Astarti	54	40175	dungeon.are	standing	100	0	-	south		A flooded passage //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1798861349	cmd	Astarti	54	40160	dungeon.are	standing	100	0	-	west		The foot of the flooded stair //   The walls are crusted with barnacles and pale coral.  Cold water swirls // about your knees, smelling of salt and rot.  The stair you came down has	-	+
+1798861351	cmd	Astarti	54	40171	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798861352	cmd	Astarti	54	40183	dungeon.are	standing	100	0	-	south		A half-sunken colonnade //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
+1798861353	cmd	Astarti	54	40171	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798861355	cmd	Astarti	54	40170	dungeon.are	standing	100	0	-	east		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798861356	cmd	Astarti	54	40169	dungeon.are	standing	100	0	-	east		A dripping grotto //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The water here is very still and very black.	-	+
+1798861357	cmd	Astarti	54	40168	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   A broken statue lies on its side, half sunk in silt.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798861358	cmd	Astarti	54	40173	dungeon.are	standing	100	0	-	east		A dripping grotto //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798861360	cmd	Astarti	54	40173	dungeon.are	standing	100	0	-	kill	foe	A lacedon parries your attack. // Your crush misses a lacedon. [-0] // Your crush misses a lacedon. [-0]	-	-
+1798861362	cmd	Astarti	54	40173	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle wounds a lacedon. [-17]	-	+
+1798861365	cmd	Astarti	54	40173	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle wounds a lacedon. [-20]	-	+
+1798861368	cmd	Astarti	54	40173	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle devastates a lacedon! [-31]	-	+
+1798861371	cmd	Astarti	54	40173	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle grazes a lacedon. [-8]	-	+
+1798861374	coin	Astarti	54	40173	dungeon.are	+2	loot	autoloot	corpse of a lacedon	4313408587
+1798861374	coin	Astarti	54	40173	dungeon.are	+108	loot	cast	corpse of a lacedon	4313408695
+1798861374	cmd	Astarti	54	40173	dungeon.are	fighting	98	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a lacedon! [-216]	-	+
+1798861377	cmd	Astarti	54	40173	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (8/21 cleared), 216 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 924 experience, 0 quest points.	-	+
+1798861378	cmd	Astarti	54	40173	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798861378	cmd	Astarti	54	40179	dungeon.are	standing	98	0	-	north		A flooded passage //   The walls are crusted with barnacles and pale coral.  The water here is // very still and very black.	-	+
+1798861379	cmd	Astarti	54	40179	dungeon.are	standing	98	0	-	kill	foe	The carnivorous whale dodges your attack. // The carnivorous whale dodges your attack. // Your crush misses the carnivorous whale. [-0]	-	-
+1798861382	cmd	Astarti	54	40179	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the carnivorous whale. // Your tentacle *** DEVASTATES *** the carnivorous whale! [-73]	-	+
+1798861385	cmd	Astarti	54	40179	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798861385	cmd	Astarti	54	40179	dungeon.are	fighting	98	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798861385	cmd	Astarti	54	40179	dungeon.are	fighting	98	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
