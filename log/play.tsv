@@ -51954,3 +51954,16 @@
 1798862822	cmd	Astarti	54	40201	dungeon.are	standing	90	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (11/20 cleared), 192 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
 1798862822	cmd	Astarti	54	40201	dungeon.are	standing	90	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798862822	cmd	Astarti	54	40202	dungeon.are	standing	90	0	-	west		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
+1798862829	cmd	Astarti	54	40202	dungeon.are	standing	80	0	-	cast	'vortex' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798862830	cmd	Astarti	54	40202	dungeon.are	standing	80	0	-	kill	foe	Your crush misses a giant crab. [-0] // Your crush misses a giant crab. [-0]	-	-
+1798862832	cmd	Astarti	54	40202	dungeon.are	fighting	80	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798862833	cmd	Astarti	54	40202	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'		-	-
+1798862836	cmd	Astarti	54	40202	dungeon.are	fighting	77	0	fight	cast	'cause serious'	Your spell maims a giant crab! [-35]	-	-
+1798862839	cmd	Astarti	54	40202	dungeon.are	fighting	77	0	fight	cast	'cause serious'	Your spell scratches a giant crab. [-4]	-	-
+1798862842	cmd	Astarti	54	40202	dungeon.are	fighting	76	0	fight	cast	'chill touch'	A giant crab turns blue and shivers. // Your chilling touch scratches a giant crab. [-4]	-	-
+1798862845	cmd	Astarti	54	40202	dungeon.are	fighting	76	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain decimates a giant crab! [-27]	-	-
+1798862849	cmd	Astarti	54	40202	dungeon.are	fighting	75	0	fight	cast	'energy drain'		-	-
+1798862852	cmd	Astarti	54	40202	dungeon.are	fighting	72	0	fight	cast	'cause light'	Your spell hits a giant crab. [-10]	-	-
+1798862855	cmd	Astarti	54	40202	dungeon.are	fighting	71	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds a giant crab. [-19] // Your grasping hands hits a giant crab. [-12]	-	+
+1798862858	cmd	Astarti	54	40202	dungeon.are	fighting	70	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes a giant crab. [-7] // Your grasping hands scratches a giant crab. [-2]	-	+
+1798862861	cmd	Astarti	54	40202	dungeon.are	fighting	68	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures a giant crab. [-14] // Your grasping hands mauls a giant crab. [-24]	-	+
