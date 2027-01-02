@@ -55352,3 +55352,39 @@
 1798880092	cmd	Astarti	54	40080	dungeon.are	standing	52	0	-	south		A flooded passage //   A tide line runs along the wall well above your head.  The water here is // very still and very black.	-	+
 1798880093	cmd	Astarti	54	40080	dungeon.are	standing	52	0	-	north		A lacedon lunges into your path before you can get away! // A lacedon's claw devastates you! [-32]	-	-
 1798880094	cmd	Astarti	54	40080	dungeon.are	fighting	50	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle *** DEVASTATES *** a lacedon! [-80]	-	+
+1798880097	cmd	Astarti	54	40080	dungeon.are	fighting	50	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798880100	cmd	Astarti	54	40080	dungeon.are	fighting	47	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a lacedon! [-115]	-	-
+1798880103	cmd	Astarti	54	40080	dungeon.are	fighting	47	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle scratches a lacedon. [-2]	-	+
+1798880106	cmd	Astarti	54	40080	dungeon.are	fighting	44	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle MUTILATES a lacedon! [-40]	-	+
+1798880109	cmd	Astarti	54	40080	dungeon.are	fighting	44	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle scratches a lacedon. [-1]	-	+
+1798880112	coin	Astarti	54	40080	dungeon.are	+2	loot	autoloot	corpse of a lacedon	4511939384
+1798880112	coin	Astarti	54	40080	dungeon.are	+104	loot	cast	corpse of a lacedon	4511939488
+1798880112	cmd	Astarti	54	40080	dungeon.are	fighting	43	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle DISEMBOWELS a lacedon! [-43]	-	+
+1798880115	cmd	Astarti	54	40080	dungeon.are	standing	43	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 54 (19/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 6157 experience, 38 quest points.	-	+
+1798880115	cmd	Astarti	54	40079	dungeon.are	standing	43	0	-	south		A flooded passage //   Small things dart away through the water at your feet.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798880115	cmd	Astarti	54	40078	dungeon.are	standing	43	0	-	south		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798880116	cmd	Astarti	54	40077	dungeon.are	standing	43	0	-	west		A narrow water tunnel //   The walls are crusted with barnacles and pale coral.  The water here is // very still and very black.	-	+
+1798880117	cmd	Astarti	54	40076	dungeon.are	standing	43	0	-	north		A flooded corridor //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.  The water here hides sudden	-	+
+1798880119	cmd	Astarti	54	40075	dungeon.are	standing	43	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A pool-filled chamber	-	+
+1798880120	cmd	Astarti	54	40074	dungeon.are	standing	42	0	-	north		A dripping grotto //   The walls are crusted with barnacles and pale coral.  A tide line runs // along the wall well above your head.	-	+
+1798880121	cmd	Astarti	54	40073	dungeon.are	standing	42	0	-	north		A collapsed sea cave //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.	-	+
+1798880123	cmd	Astarti	54	40072	dungeon.are	standing	42	0	-	north		A half-sunken colonnade //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1798880124	cmd	Astarti	54	40071	dungeon.are	standing	42	0	-	east		A weed-choked corridor //   A broken statue lies on its side, half sunk in silt.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1798880125	cmd	Astarti	54	40070	dungeon.are	standing	42	0	-	east		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
+1798880126	cmd	Astarti	54	40069	dungeon.are	standing	42	0	-	south		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1798880128	cmd	Astarti	54	40068	dungeon.are	standing	42	0	-	south		A temple hall knee-deep in water //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798880129	cmd	Astarti	54	40068	dungeon.are	standing	42	0	-	north		The kraken lunges into your path before you can get away! // You dodge the kraken's attack.	-	-
+1798880129	cmd	Astarti	54	40068	dungeon.are	fighting	42	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle mauls the kraken. [-24]	-	+
+1798880132	cmd	Astarti	54	40068	dungeon.are	fighting	39	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle DISEMBOWELS the kraken! [-41]	-	+
+1798880135	got	Astarti	54	40068	dungeon.are	39936	a radiant topaz	treasure	36	3857112	autoloot	corpse of the kraken
+1798880135	coin	Astarti	54	40068	dungeon.are	+2	loot	autoloot	corpse of the kraken	4511939490
+1798880135	coin	Astarti	54	40068	dungeon.are	+108	loot	cast	corpse of the kraken	4511939598
+1798880135	cmd	Astarti	54	40068	dungeon.are	fighting	39	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle MUTILATES the kraken! [-38]	-	+
+1798880138	cmd	Astarti	54	40068	dungeon.are	standing	39	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 54 (20/21 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 6289 experience, 38 quest points.	-	+
+1798880138	cmd	Astarti	54	40067	dungeon.are	standing	39	0	-	south		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
+1798880139	cmd	Astarti	54	40066	dungeon.are	standing	39	0	-	south		A drowned chapel //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798880140	cmd	Astarti	54	40065	dungeon.are	standing	39	0	-	south		A flooded corridor //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.  The water here hides sudden	-	+
+1798880141	cmd	Astarti	54	40064	dungeon.are	standing	39	0	-	east		You choke and gag on noxious fumes that fill the air. // A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  The air is	-	+
+1798880142	cmd	Astarti	54	40063	dungeon.are	standing	41	0	-	east		A narrow water tunnel //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798880144	cmd	Astarti	54	40062	dungeon.are	standing	41	0	-	east		A Healing Room //   The water here is very still and very black.  A tide line runs along the // wall well above your head.  This is a healing room.  Nothing is placed to	-	+
+1798880145	cmd	Astarti	54	40062	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
