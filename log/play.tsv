@@ -52693,3 +52693,34 @@
 1798865585	cmd	Astarti	54	40224	dungeon.are	standing	41	0	-	south		A weed-choked corridor //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
 1798865586	cmd	Astarti	54	40223	dungeon.are	standing	41	0	-	east		A Healing Room //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  This is a	-	+
 1798865587	cmd	Astarti	54	40223	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
+1798866117	cmd	Astarti	54	40223	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798866118	cmd	Astarti	54	40223	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798866123	cmd	Astarti	54	40223	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798866123	cmd	Astarti	54	40224	dungeon.are	standing	100	0	-	west		A weed-choked corridor //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798866125	cmd	Astarti	54	40225	dungeon.are	standing	100	0	-	north		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1798866126	cmd	Astarti	54	40226	dungeon.are	standing	100	0	-	north		A flooded corridor //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  The water	-	+
+1798866127	cmd	Astarti	54	40227	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  A broken	-	+
+1798866128	cmd	Astarti	54	40230	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798866130	cmd	Astarti	54	40231	dungeon.are	standing	100	0	-	west		A temple hall knee-deep in water //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1798866131	cmd	Astarti	54	40231	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle MASSACRES the undead captain! [-51]	-	+
+1798866134	cmd	Astarti	54	40231	dungeon.are	fighting	97	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798866134	cmd	Astarti	54	40231	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle mauls the undead captain. [-23]	-	+
+1798866137	cmd	Astarti	54	40231	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle decimates the undead captain! [-26]	-	+
+1798866140	cmd	Astarti	54	40231	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle mauls the undead captain. [-24]	-	+
+1798866144	cmd	Astarti	54	40231	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle injures the undead captain. [-16]	-	+
+1798866147	coin	Astarti	54	40231	dungeon.are	+2	loot	autoloot	corpse of the undead captain	4313411889
+1798866147	coin	Astarti	54	40231	dungeon.are	+102	loot	cast	corpse of the undead captain	4313411991
+1798866147	cmd	Astarti	54	40231	dungeon.are	fighting	94	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the undead captain. // Your tentacle scratches the undead captain. [-4]	-	+
+1798866150	cmd	Astarti	54	40231	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (9/22 cleared), 136 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4774 experience, 38 quest points.	-	+
+1798866150	cmd	Astarti	54	40232	dungeon.are	standing	94	0	-	south		A flooded corridor //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.  The water here hides sudden drops	-	+
+1798866150	cmd	Astarti	54	40232	dungeon.are	standing	93	0	-	south		Alas, you cannot go that way.	-	-
+1798866152	cmd	Astarti	54	40232	dungeon.are	standing	93	0	-	kill	foe	A giant squid dodges your attack. // Your crush misses a giant squid. [-0] // Your crush misses a giant squid. [-0]	-	-
+1798866154	cmd	Astarti	54	40232	dungeon.are	fighting	93	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798866155	cmd	Astarti	54	40232	dungeon.are	fighting	93	0	fight	cast	'cause serious'	Your spell decimates a giant squid! [-28]	-	-
+1798866158	cmd	Astarti	54	40232	dungeon.are	fighting	93	0	fight	cast	'cause serious'	Your spell injures a giant squid. [-14]	-	-
+1798866161	cmd	Astarti	54	40232	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell scratches a giant squid. [-2]	-	-
+1798866164	cmd	Astarti	54	40232	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell scratches a giant squid. [-3]	-	-
+1798866168	cmd	Astarti	54	40232	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch scratches a giant squid. [-2]	-	-
+1798866171	cmd	Astarti	54	40232	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell grazes a giant squid. [-6]	-	-
+1798866174	cmd	Astarti	54	40232	dungeon.are	fighting	92	0	fight	cast	'cause light'	Your spell wounds a giant squid. [-20]	-	-
+1798866177	cmd	Astarti	54	40232	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell MUTILATES a giant squid! [-38]	-	-
