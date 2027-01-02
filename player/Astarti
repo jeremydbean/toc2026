@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798888240
+LogO 1798888291
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 385939
+Plyd 385990
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,8 +100,8 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1546 1000 54
-MeleeRatio 1181 826
+SkillDamage 1523 1000 54
+MeleeRatio 1170 827
 Scro 22
 Room 39800
 Dungeon 274 1798885712 20820 337 455
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 9
 DMastery forge 1
 DMastery crypt 5
-HMV  1093 1180 3728 4271 808 808
+HMV  713 1180 3426 4271 808 808
 NewGold 51
 NewPlat 4569
-NewCopp 2171
+NewCopp 2277
 NewSilv 71
 BankCP 0
 IntTime 1798846174
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4095
+AchKills 4096
 AchQuests 0
 AchDeaths 18
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 902794149 1098047782 1103516333 1255184829 1424
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2433-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7509 7512 7514-7519 7521-7522 7528 7530 7533-7534 7545 7580-7581 7586 7597-7599 18009 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4444-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500-7502 7504-7505 7508 7510 7515 18007 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798888240
+LastOut  1798888291
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798828893
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4631
-Exp  171470
+Exp  171570
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -371,10 +371,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'haste'  54  59   4   2    2097152          0
-AffD 'sanctuary'  54  59   0   0        128          0
-AffD 'armor'  51  12 -20  17          0          0
-AffD 'shield'  49  29 -20  17          0          0
+AffD 'haste'  54  58   4   2    2097152          0
+AffD 'sanctuary'  53  58   0   0        128          0
+AffD 'armor'  51  11 -20  17          0          0
+AffD 'shield'  48  28 -20  17          0          0
 End
 
 #O
@@ -1117,6 +1117,27 @@ Val  12 12 12 12 0
 ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 54.
 Quality: junk; made for a necromancer.
 Found by Astarti on floor 2 of The Unlit Expanse (run 274), 2027-01-02; serial 1798888233000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cuff devota magic~
+ShD  a cuff of Devota~
+Desc A cuff of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 54 -1 25 12 0 0
+Affect -1 54 -1 1 4 0 0
+ExDe cuff devota magic provenance~ a cuff of Devota, item level 54.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 2 of The Unlit Expanse (run 274), 2027-01-02; serial 1798888261000.
 ~
 End
 
