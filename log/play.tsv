@@ -58746,3 +58746,19 @@
 1798897922	refused	Astarti	55	40260	dungeon.are	mortal	0	0	-	kill	foe	You are hurt far too bad for that.	refusal:position	-
 1798897922	death	Astarti	55	40260	dungeon.are	mob 39810 the guardian demon	killer_lvl=51 last=30 smash hp_before=-10 from=39810 age=0s big=33 smash from=39810 age=1s max_hp=1157 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=89 burst_secs=3 cause=(violence)
 1798897922	area	Astarti	55	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	760	death
+1798897926	cmd	Astarti	55	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798897927	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897927	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897930	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897930	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897933	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897934	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897937	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897937	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798897940	cmd	Astarti	55	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798897940	area	Astarti	55	40250	dungeon.are	dresden_xmas.are	dungeon.are	18	dungeon
+1798897940	cmd	Astarti	55	40250	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint,	-	+
+1798897945	cmd	Astarti	55	40251	dungeon.are	standing	0	0	-	east		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798897945	moved	-	0	0	-	2794	component	70	a dragon tooth	86457	0	9918	valhalla.are	9323	galaxy.are
+1798897946	cmd	Astarti	55	40252	dungeon.are	standing	1	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
+1798897947	cmd	Astarti	55	40252	dungeon.are	standing	1	0	-	sleep		You go to sleep.	-	-
