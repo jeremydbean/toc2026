@@ -49244,3 +49244,34 @@
 1798849842	cmd	Astarti	53	40038	dungeon.are	standing	19	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1798849844	cmd	Astarti	53	40037	dungeon.are	standing	19	0	-	north		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
 1798849845	cmd	Astarti	53	40037	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
+1798850245	cmd	Astarti	53	40037	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798850246	cmd	Astarti	53	40037	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798850248	cmd	Astarti	53	40032	dungeon.are	standing	100	0	-	west		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798850250	cmd	Astarti	53	40031	dungeon.are	standing	100	0	-	north		A forgotten shrine //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.  A shrine of	-	+
+1798850251	cmd	Astarti	53	40031	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798850253	cmd	Astarti	53	40031	dungeon.are	standing	100	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle maims The angry pirate! [-35]	-	+
+1798850255	cmd	Astarti	53	40031	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle injures The angry pirate. [-13]	-	+
+1798850258	cmd	Astarti	53	40031	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The angry pirate and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> The angry pirate! [-196]	-	-
+1798850261	cmd	Astarti	53	40031	dungeon.are	fighting	89	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798850262	cmd	Astarti	53	40031	dungeon.are	fighting	89	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798850262	cmd	Astarti	53	40031	dungeon.are	fighting	89	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798850262	cmd	Astarti	53	40031	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle decimates The angry pirate! [-27]	-	+
+1798850266	cmd	Astarti	53	40031	dungeon.are	fighting	89	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle wounds The angry pirate. [-18]	-	+
+1798850269	got	Astarti	53	40031	dungeon.are	39825	Champion's greaves of Devota	armor	53	28662612	autoloot	corpse of The angry pirate
+1798850269	got	Astarti	53	40031	dungeon.are	39953	a clear gloomstone	treasure	18	367488	autoloot	corpse of The angry pirate
+1798850269	got	Astarti	53	40031	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of The angry pirate
+1798850269	coin	Astarti	53	40031	dungeon.are	+14330000	loot	autoloot	corpse of The angry pirate	4106658544
+1798850269	coin	Astarti	53	40031	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	4106658546
+1798850269	coin	Astarti	53	40031	dungeon.are	+104	loot	cast	corpse of The angry pirate	4106658650
+1798850269	cmd	Astarti	53	40031	dungeon.are	fighting	87	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle MANGLES The angry pirate! [-55]	-	+
+1798850272	cmd	Astarti	53	40031	dungeon.are	standing	87	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 53 (4/18 cleared), 208 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798850272	cmd	Astarti	53	40031	dungeon.are	standing	87	0	-	wear	'champions greaves devota'	You wear Champion's greaves of Devota on your legs.	-	-
+1798850272	cmd	Astarti	53	40033	dungeon.are	standing	87	0	-	north		A kennel of iron cages //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798850272	cmd	Astarti	53	40033	dungeon.are	standing	87	0	-	north		Alas, you cannot go that way.	-	-
+1798850274	cmd	Astarti	53	40033	dungeon.are	standing	87	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Captain. // Your tentacle hits the Captain. [-12]	-	+
+1798850276	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=6 secs=900
+1798850276	cmd	Astarti	53	40033	dungeon.are	fighting	84	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Captain. // Your tentacle *** DEMOLISHES *** the Captain! [-57]	-	+
+1798850279	coin	Astarti	53	40033	dungeon.are	+14330000	loot	autoloot	corpse of the Captain	4120988650
+1798850279	coin	Astarti	53	40033	dungeon.are	+2	loot	autoloot	corpse of the Captain	4120988652
+1798850279	coin	Astarti	53	40033	dungeon.are	+98	loot	cast	corpse of the Captain	4120988750
+1798850279	cmd	Astarti	53	40033	dungeon.are	fighting	84	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Captain. // Your tentacle MASSACRES the Captain! [-49]	-	+
