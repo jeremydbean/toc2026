@@ -54571,3 +54571,21 @@
 1798876904	cmd	Astarti	54	40036	dungeon.are	standing	33	0	-	east		A barnacled stair landing //   Small things dart away through the water at your feet.  Strands of black // weed hang from the ceiling, dripping.	-	+
 1798876905	cmd	Astarti	54	40035	dungeon.are	standing	33	0	-	south		A Healing Room //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.  This is a healing room.  Nothing	-	+
 1798876907	cmd	Astarti	54	40035	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
+1798877194	cmd	Astarti	54	40035	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798877195	cmd	Astarti	54	40035	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798877197	cmd	Astarti	54	40034	dungeon.are	standing	98	0	-	west		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798877198	cmd	Astarti	54	40034	dungeon.are	standing	98	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle decimates the kraken! [-26]	-	+
+1798877201	cmd	Astarti	54	40034	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle *** DEVASTATES *** the kraken! [-65]	-	+
+1798877204	cmd	Astarti	54	40034	dungeon.are	fighting	94	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere === OBLITERATES === the kraken! [-124]	-	-
+1798877207	cmd	Astarti	54	40034	dungeon.are	fighting	94	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle ^^^ DESTROYS ^^^ the kraken! [-88]	-	+
+1798877209	cmd	Astarti	54	40034	dungeon.are	fighting	93	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle devastates the kraken! [-29]	-	+
+1798877212	coin	Astarti	54	40034	dungeon.are	+2	loot	autoloot	corpse of the kraken	4468113212
+1798877212	coin	Astarti	54	40034	dungeon.are	+102	loot	cast	corpse of the kraken	4468113314
+1798877212	cmd	Astarti	54	40034	dungeon.are	fighting	93	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle grazes the kraken. [-7]	-	+
+1798877215	cmd	Astarti	54	40034	dungeon.are	standing	93	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 54 (5/20 cleared), 159 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2593 experience, 16 quest points.	-	+
+1798877216	cmd	Astarti	54	40033	dungeon.are	standing	93	0	-	south		A flooded corridor //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.  The water here hides sudden drops and sharp stones;	-	+
+1798877216	cmd	Astarti	54	40033	dungeon.are	standing	92	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a koalinth. // Your tentacle mauls a koalinth. [-23]	-	+
+1798877219	cmd	Astarti	54	40033	dungeon.are	fighting	90	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798877219	cmd	Astarti	54	40033	dungeon.are	fighting	90	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a koalinth and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< a koalinth! [-202]	-	-
+1798877222	cmd	Astarti	54	40033	dungeon.are	fighting	90	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a koalinth and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a koalinth! [-193]	-	-
+1798877225	cmd	Astarti	54	40033	dungeon.are	fighting	88	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a koalinth and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a koalinth! [-164]	-	-
