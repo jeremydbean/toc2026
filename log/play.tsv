@@ -59063,3 +59063,12 @@
 1798898935	area	Astarti	55	2431	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
 1798898944	cmd	Astarti	55	4652	dresden_xmas.are	standing	75	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 17 training sessions and 13 practices (GAIN CONVERT: 10 practices for one 	-	+
 1798898945	cmd	Astarti	55	4652	dresden_xmas.are	standing	75	0	-	practice		soul exchange       75%  heroism             75%   // You have 13 practice sessions left.	-	-
+1798898948	cmd	Astarti	55	4652	dresden_xmas.are	standing	75	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798898960	area	Astarti	55	300	plains.are	dresden_xmas.are	plains.are	25	walkto
+1798898961	area	Astarti	55	61	connect.are	plains.are	connect.are	1	walkto
+1798898962	area	Astarti	55	7500	astral.are	connect.are	astral.are	1	walkto
+1798898968	area	Astarti	55	4207	dresden_xmas.are	astral.are	dresden_xmas.are	6	recall
+1798898968	cmd	Astarti	55	4207	dresden_xmas.are	standing	75	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798898972	cmd	Astarti	55	4202	dresden_xmas.are	standing	76	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798898973	cmd	Astarti	55	4201	dresden_xmas.are	standing	76	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798898975	cmd	Astarti	55	2427	dresden_xmas.are	standing	76	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
