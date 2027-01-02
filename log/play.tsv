@@ -50270,3 +50270,22 @@
 1798854741	item	Astarti	53	40077	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798854743	cmd	Astarti	53	40077	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind maims The swashbuckler! [-34]	-	-
 1798854746	cmd	Astarti	53	40077	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind grazes The swashbuckler. [-6]	-	-
+1798854749	cmd	Astarti	53	40077	dungeon.are	fighting	71	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The swashbuckler! [-66]	-	-
+1798854753	cmd	Astarti	53	40077	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The swashbuckler! [-70]	-	-
+1798854756	cmd	Astarti	53	40077	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** The swashbuckler! [-58]	-	-
+1798854759	cmd	Astarti	53	40077	dungeon.are	fighting	67	0	fight	time		It is 3 o'clock am, Day of Thunder, 3rd the Month of the Dragon. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Sat Jan  2 01:52:39 2027	-	+
+1798854759	got	Astarti	53	40077	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The swashbuckler
+1798854759	coin	Astarti	53	40077	dungeon.are	+2	loot	autoloot	corpse of The swashbuckler	4227439820
+1798854759	coin	Astarti	53	40077	dungeon.are	+100	loot	cast	corpse of The swashbuckler	4227439920
+1798854759	cmd	Astarti	53	40077	dungeon.are	fighting	67	1	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The swashbuckler! [-76] // The swashbuckler is DEAD!! // You receive 100 experience points.	-	+
+1798854762	cmd	Astarti	53	40077	dungeon.are	standing	67	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 53 (18/24 cleared), 133 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5716 experience, 38 quest points.	-	+
+1798854762	cmd	Astarti	53	40077	dungeon.are	standing	67	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798854763	cmd	Astarti	53	40078	dungeon.are	standing	67	0	-	east		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798854764	cmd	Astarti	53	40078	dungeon.are	standing	67	0	-	kill	foe	Your crush misses The Master Assassin. [-0] // The Master Assassin dodges your attack. // The Master Assassin parries your attack.	-	-
+1798854767	cmd	Astarti	53	40078	dungeon.are	fighting	64	0	fight	cast	'chill touch'	Your chilling touch mauls The Master Assassin. [-21]	-	-
+1798854770	cmd	Astarti	53	40078	dungeon.are	fighting	64	0	fight	cast	'chill touch'	The Master Assassin turns blue and shivers. // Your chilling touch grazes The Master Assassin. [-5]	-	-
+1798854773	cmd	Astarti	53	40078	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Your chilling touch hits The Master Assassin. [-9]	-	-
+1798854776	cmd	Astarti	53	40078	dungeon.are	fighting	62	0	fight	cast	'chill touch'	The Master Assassin turns blue and shivers. // Your chilling touch grazes The Master Assassin. [-8]	-	-
+1798854776	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=4 secs=900
+1798854779	cmd	Astarti	53	40078	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The Master Assassin turns blue and shivers. // Your chilling touch decimates The Master Assassin! [-27]	-	-
+1798854782	cmd	Astarti	53	40078	dungeon.are	fighting	58	0	fight	cast	'chill touch'	The Master Assassin turns blue and shivers. // Your chilling touch mauls The Master Assassin. [-22]	-	-
