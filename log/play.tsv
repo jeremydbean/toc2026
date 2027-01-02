@@ -58545,3 +58545,13 @@
 1798897599	moved	-	0	0	-	2785	component	55	a unicorn horn	86411	0	5609	tarin.are	13489	hell.are
 1798897601	cmd	Astarti	55	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798897603	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798897609	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798897609	cmd	Astarti	55	40253	dungeon.are	standing	100	0	-	south		A chamber with no walls //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798897611	cmd	Astarti	55	40254	dungeon.are	standing	100	0	-	south		A hall of upside-down pillars //   Gravity leans a little to one side, then rights itself.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1798897612	cmd	Astarti	55	40254	dungeon.are	standing	100	0	-	kill	foe	Your punch misses the guardian demon. [-0] // Your punch misses the guardian demon. [-0]	-	-
+1798897615	cmd	Astarti	55	40254	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798897615	cmd	Astarti	55	40254	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798897615	cmd	Astarti	55	40254	dungeon.are	fighting	97	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798897616	cmd	Astarti	55	40254	dungeon.are	fighting	97	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures the guardian demon. [-15] // Your grasping hands hits the guardian demon. [-12]	-	+
+1798897619	cmd	Astarti	55	40254	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the guardian demon. [-11] // Your grasping hands *** DEMOLISHES *** the guardian demon! [-58]	-	+
+1798897622	cmd	Astarti	55	40254	dungeon.are	fighting	94	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes the guardian demon. [-8] // Your grasping hands hits the guardian demon. [-10]	-	+
