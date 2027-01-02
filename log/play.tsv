@@ -58311,3 +58311,19 @@
 1798895834	cmd	Astarti	55	40251	dungeon.are	standing	56	0	-	dungeon		The Unlit Expanse, floor 4 of 4 at level 55 (1/23 cleared), 52 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Xoth Hunger at the Edge: Fire Enchanted.	-	+
 1798895834	cmd	Astarti	55	40251	dungeon.are	standing	56	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands hits the lost soul. [-9] // Your grasping hands scratches the lost soul. [-4]	-	+
 1798895837	cmd	Astarti	55	40251	dungeon.are	fighting	56	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates the lost soul! [-27] // Your grasping hands hits the lost soul. [-10]	-	+
+1798895839	cmd	Astarti	55	40251	dungeon.are	fighting	57	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the lost soul! [-46]	-	-
+1798895842	cmd	Astarti	55	40251	dungeon.are	fighting	57	0	fight	cast	'vampiric touch'	You touch the lost soul and devour his life force. // Your touch wounds the lost soul. [-17]	-	-
+1798895845	cmd	Astarti	55	40251	dungeon.are	fighting	54	0	fight	cast	'cause serious'	Your spell mauls the lost soul. [-22]	-	-
+1798895848	cmd	Astarti	55	40251	dungeon.are	fighting	54	0	fight	cast	'chill touch'	Your chilling touch hits the lost soul. [-10]	-	-
+1798895851	cmd	Astarti	55	40251	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind hits the lost soul. [-10]	-	-
+1798895854	cmd	Astarti	55	40251	dungeon.are	fighting	52	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798895857	cmd	Astarti	55	40251	dungeon.are	fighting	50	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798895860	cmd	Astarti	55	40251	dungeon.are	fighting	50	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798895863	cmd	Astarti	55	40251	dungeon.are	fighting	49	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain decimates the lost soul! [-28]	-	-
+1798895866	skill	Astarti	55	40251	dungeon.are	energy drain	78	79	success	cast
+1798895866	cmd	Astarti	55	40251	dungeon.are	fighting	51	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain decimates the lost soul! [-25] // You have become better at energy drain!	-	-
+1798895869	cmd	Astarti	55	40251	dungeon.are	fighting	50	0	fight	cast	'energy drain'		-	-
+1798895872	cmd	Astarti	55	40251	dungeon.are	fighting	48	0	fight	cast	'energy drain'		-	-
+1798895876	cmd	Astarti	55	40251	dungeon.are	fighting	48	0	fight	cast	'dust devil'	Your shrieking wind wounds the lost soul. [-18]	-	-
+1798895879	skill	Astarti	55	40251	dungeon.are	cause light	95	96	success	cast
+1798895879	cmd	Astarti	55	40251	dungeon.are	fighting	46	0	fight	cast	'cause light'	Your spell wounds the lost soul. [-18] // You have become better at cause light!	-	-
