@@ -51898,3 +51898,13 @@
 1798862645	cmd	Astarti	54	40198	dungeon.are	standing	63	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (8/20 cleared), 195 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
 1798862645	cmd	Astarti	54	40198	dungeon.are	standing	63	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798862645	cmd	Astarti	54	40199	dungeon.are	standing	63	0	-	south		A flooded passage //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
+1798862646	cmd	Astarti	54	40199	dungeon.are	standing	63	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle *** DEVASTATES *** the kraken! [-65]	-	+
+1798862649	cmd	Astarti	54	40199	dungeon.are	fighting	61	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle DISEMBOWELS the kraken! [-41]	-	+
+1798862652	cmd	Astarti	54	40199	dungeon.are	fighting	61	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798862652	cmd	Astarti	54	40199	dungeon.are	fighting	61	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798862653	cmd	Astarti	54	40199	dungeon.are	fighting	61	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle ^^^ DESTROYS ^^^ the kraken! [-81]	-	+
+1798862656	cmd	Astarti	54	40199	dungeon.are	fighting	61	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle wounds the kraken. [-20]	-	+
+1798862659	coin	Astarti	54	40199	dungeon.are	+2	loot	autoloot	corpse of the kraken	4313409761
+1798862659	coin	Astarti	54	40199	dungeon.are	+108	loot	cast	corpse of the kraken	4313409869
+1798862659	cmd	Astarti	54	40199	dungeon.are	fighting	62	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle *** DEVASTATES *** the kraken! [-62]	-	+
+1798862662	cmd	Astarti	54	40199	dungeon.are	standing	62	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (9/20 cleared), 195 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
