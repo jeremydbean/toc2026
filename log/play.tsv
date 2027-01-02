@@ -58823,3 +58823,13 @@
 1798898310	cmd	Astarti	55	40252	dungeon.are	standing	45	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
 1798898311	cmd	Astarti	55	40252	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
 1798898506	cmd	Astarti	55	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798898507	cmd	Astarti	55	40252	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798898509	cmd	Astarti	55	40251	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798898510	cmd	Astarti	55	40250	dungeon.are	standing	100	0	-	west		The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The way you came is	-	+
+1798898512	cmd	Astarti	55	40265	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1798898513	cmd	Astarti	55	40264	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1798898514	cmd	Astarti	55	40263	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1798898516	cmd	Astarti	55	40263	dungeon.are	fighting	100	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the guardian demon. [-12] // Your grasping hands scratches the guardian demon. [-4]	-	+
+1798898519	cmd	Astarti	55	40263	dungeon.are	fighting	96	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798898519	cmd	Astarti	55	40263	dungeon.are	fighting	96	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures the guardian demon. [-16] // Your grasping hands grazes the guardian demon. [-6]	-	+
+1798898523	cmd	Astarti	55	40263	dungeon.are	fighting	96	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands wounds the guardian demon. [-19] // Your grasping hands mauls the guardian demon. [-24]	-	+
