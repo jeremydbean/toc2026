@@ -53614,3 +53614,52 @@
 1798871214	cmd	Astarti	54	40260	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
 1798871511	cmd	Astarti	54	40260	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798871512	cmd	Astarti	54	40260	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798871517	cmd	Astarti	54	40260	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798871517	cmd	Astarti	54	40250	dungeon.are	standing	100	0	-	south		The foot of the flooded stair //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  The stair	-	+
+1798871518	cmd	Astarti	54	40256	dungeon.are	standing	100	0	-	south		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798871520	cmd	Astarti	54	40256	dungeon.are	standing	100	0	-	kill	foe	Your crush misses a giant eel. [-0] // A giant eel dodges your attack. // Your crush misses a giant eel. [-0]	-	-
+1798871522	cmd	Astarti	54	40256	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle MUTILATES a giant eel! [-38]	-	+
+1798871525	cmd	Astarti	54	40256	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle hits a giant eel. [-10]	-	+
+1798871528	cmd	Astarti	54	40256	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle *** DEVASTATES *** a giant eel! [-69]	-	+
+1798871531	cmd	Astarti	54	40256	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle hits a giant eel. [-12]	-	+
+1798871534	got	Astarti	54	40256	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a giant eel
+1798871534	coin	Astarti	54	40256	dungeon.are	+2	loot	autoloot	corpse of a giant eel	4412662187
+1798871534	coin	Astarti	54	40256	dungeon.are	+102	loot	cast	corpse of a giant eel	4412662289
+1798871534	cmd	Astarti	54	40256	dungeon.are	fighting	100	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant eel. // Your tentacle DISMEMBERS a giant eel! [-47]	-	+
+1798871537	cmd	Astarti	54	40256	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 54 (10/18 cleared), 47 min left. // Below waits Nereth the Drowned Prophet: Vampiric. // This run: +0.3 levels (cap 0), 7545 experience, 65 quest points.	-	+
+1798871538	cmd	Astarti	54	40259	dungeon.are	standing	100	0	-	east		A coral-crusted gallery //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798871539	cmd	Astarti	54	40259	dungeon.are	standing	100	0	-	kill	foe	A giant crab parries your attack. // A giant crab dodges your attack. // A giant crab parries your attack.	-	-
+1798871542	cmd	Astarti	54	40259	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle DISMEMBERS a giant crab! [-46]	-	+
+1798871545	cmd	Astarti	54	40259	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798871545	cmd	Astarti	54	40259	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle grazes a giant crab. [-7]	-	+
+1798871548	cmd	Astarti	54	40259	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle *** DEVASTATES *** a giant crab! [-64]	-	+
+1798871551	got	Astarti	54	40259	dungeon.are	39834	a Sound amulet	armor	54	14601708	autoloot	corpse of a giant crab
+1798871551	coin	Astarti	54	40259	dungeon.are	+2	loot	autoloot	corpse of a giant crab	4412662291
+1798871551	coin	Astarti	54	40259	dungeon.are	+100	loot	cast	corpse of a giant crab	4412662391
+1798871551	cmd	Astarti	54	40259	dungeon.are	fighting	100	1	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a giant crab. // Your tentacle grazes a giant crab. [-7]	-	+
+1798871554	cmd	Astarti	54	40259	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 54 (11/18 cleared), 46 min left. // Below waits Nereth the Drowned Prophet: Vampiric. // This run: +0.3 levels (cap 0), 7645 experience, 65 quest points.	-	+
+1798871554	cmd	Astarti	54	40259	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798871554	cmd	Astarti	54	40259	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1798871555	cmd	Astarti	54	40259	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1798871555	cmd	Astarti	54	40269	dungeon.are	standing	100	0	-	east		A sealed tide vault //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.  An iron-bound chest sits on a dry ledge above	-	+
+1798871556	cmd	Astarti	54	40269	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798871557	cmd	Astarti	54	40269	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798871557	got	Astarti	54	40269	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	get	an iron-bound chest
+1798871557	got	Astarti	54	40269	dungeon.are	39833	a Sound ring	armor	54	14601708	get	an iron-bound chest
+1798871557	coin	Astarti	54	40269	dungeon.are	+43800000	loot	get	an iron-bound chest	4456462391
+1798871557	cmd	Astarti	54	40269	dungeon.are	standing	100	0	-	get	all chest	You get a flawless amethyst from an iron-bound chest. // You get a Sound ring from an iron-bound chest. // About the same as an Arcane band of Branani.	-	+
+1798871558	cmd	Astarti	54	40259	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798871559	cmd	Astarti	54	40256	dungeon.are	standing	100	0	-	west		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798871561	cmd	Astarti	54	40257	dungeon.are	standing	100	0	-	west		A narrow water tunnel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Small things dart away through the water at your feet.	-	+
+1798871562	cmd	Astarti	54	40257	dungeon.are	standing	100	0	-	kill	foe	A morkoth parries your attack. // A morkoth dodges your attack. // A morkoth dodges your attack.	-	-
+1798871565	cmd	Astarti	54	40257	dungeon.are	fighting	100	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798871565	cmd	Astarti	54	40257	dungeon.are	fighting	100	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a morkoth! [-119]	-	-
+1798871569	cmd	Astarti	54	40257	dungeon.are	fighting	99	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere === OBLITERATES === a morkoth! [-122]	-	-
+1798871572	cmd	Astarti	54	40257	dungeon.are	fighting	99	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a morkoth! [-113]	-	-
+1798871575	cmd	Astarti	54	40257	dungeon.are	fighting	99	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ a morkoth! [-86]	-	-
+1798871578	cmd	Astarti	54	40257	dungeon.are	fighting	98	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a morkoth! [-160]	-	-
+1798871582	cmd	Astarti	54	40257	dungeon.are	fighting	96	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> a morkoth! [-156]	-	-
+1798871585	got	Astarti	54	40257	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a morkoth
+1798871585	coin	Astarti	54	40257	dungeon.are	+2	loot	autoloot	corpse of a morkoth	4456462393
+1798871585	coin	Astarti	54	40257	dungeon.are	+100	loot	cast	corpse of a morkoth	4456462493
+1798871585	cmd	Astarti	54	40257	dungeon.are	fighting	97	2	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a morkoth and they jiggle and shake. // Your shock sphere === OBLITERATES === a morkoth! [-134]	-	+
