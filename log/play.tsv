@@ -50858,3 +50858,16 @@
 1798857398	cmd	Astarti	54	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798857399	skill	Astarti	54	40092	dungeon.are	armor	81	82	success	cast
 1798857399	cmd	Astarti	54	40092	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor. // You have become better at armor!	-	-
+1798857404	cmd	Astarti	54	40092	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798857404	cmd	Astarti	54	40103	dungeon.are	standing	100	0	-	south		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798857406	cmd	Astarti	54	40103	dungeon.are	standing	100	0	-	kill	foe	The bucaneer parries your attack. // The bucaneer parries your attack. // The bucaneer dodges your attack.	-	-
+1798857408	cmd	Astarti	54	40103	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle MUTILATES The bucaneer! [-39]	-	+
+1798857411	cmd	Astarti	54	40103	dungeon.are	fighting	98	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798857411	cmd	Astarti	54	40103	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle scratches The bucaneer. [-4]	-	+
+1798857415	cmd	Astarti	54	40103	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle mauls The bucaneer. [-23]	-	+
+1798857418	cmd	Astarti	54	40103	dungeon.are	fighting	98	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle DISMEMBERS The bucaneer! [-47]	-	+
+1798857421	coin	Astarti	54	40103	dungeon.are	+2	loot	autoloot	corpse of The bucaneer	4270431492
+1798857421	coin	Astarti	54	40103	dungeon.are	+106	loot	cast	corpse of The bucaneer	4270431598
+1798857421	cmd	Astarti	54	40103	dungeon.are	fighting	98	2	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle *** DEVASTATES *** The bucaneer! [-79]	-	+
+1798857424	cmd	Astarti	54	40103	dungeon.are	standing	98	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 53 (10/17 cleared), 89 min left. // Below waits Ironjaw Brask the Ransom-Taker: Stoneskin. // This run: +0.4 levels (cap 0), 7767 experience, 65 quest points.	-	+
+1798857424	cmd	Astarti	54	40104	dungeon.are	standing	98	0	-	west		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
