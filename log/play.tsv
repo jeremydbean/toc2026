@@ -58385,3 +58385,12 @@
 1798897021	cmd	Astarti	55	40251	dungeon.are	standing	91	0	-	south		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1798897023	cmd	Astarti	55	40252	dungeon.are	standing	91	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
 1798897024	cmd	Astarti	55	40252	dungeon.are	standing	91	0	-	fill	skin spring	Your container is full.	-	-
+1798897025	cmd	Astarti	55	40252	dungeon.are	standing	91	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798897027	cmd	Astarti	55	40253	dungeon.are	standing	91	0	-	south		A chamber with no walls //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798897029	cmd	Astarti	55	40253	dungeon.are	standing	91	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes Quillon the Ashen and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ Quillon the Ashen! [-117]	-	-
+1798897031	cmd	Astarti	55	40253	dungeon.are	fighting	85	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes Quillon the Ashen and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< Quillon the Ashen! [-225]	-	-
+1798897034	cmd	Astarti	55	40253	dungeon.are	fighting	81	0	fight	cast	'dust devil'	Your shrieking wind injures Quillon the Ashen. [-13]	-	-
+1798897037	cmd	Astarti	55	40253	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'		-	-
+1798897040	cmd	Astarti	55	40253	dungeon.are	fighting	71	0	fight	cast	'cause serious'	Your spell scratches Quillon the Ashen. [-4]	-	-
+1798897043	cmd	Astarti	55	40253	dungeon.are	fighting	68	0	fight	cast	'chill touch'	Quillon the Ashen turns blue and shivers. // Your chilling touch injures Quillon the Ashen. [-16]	-	-
+1798897046	cmd	Astarti	55	40253	dungeon.are	fighting	69	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain scratches Quillon the Ashen. [-3]	-	-
