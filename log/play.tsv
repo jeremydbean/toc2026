@@ -52035,3 +52035,22 @@
 1798863008	cmd	Astarti	54	40193	dungeon.are	standing	43	0	-	west		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1798863010	cmd	Astarti	54	40192	dungeon.are	standing	43	0	-	west		A Healing Room //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  This is a healing room.	-	+
 1798863011	cmd	Astarti	54	40192	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
+1798863154	cmd	Astarti	54	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798863155	cmd	Astarti	54	40192	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798863157	cmd	Astarti	54	40193	dungeon.are	standing	100	0	-	east		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798863159	cmd	Astarti	54	40194	dungeon.are	standing	100	0	-	east		A half-sunken colonnade //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798863160	cmd	Astarti	54	40195	dungeon.are	standing	100	0	-	east		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.	-	+
+1798863161	cmd	Astarti	54	40196	dungeon.are	standing	100	0	-	south		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798863162	cmd	Astarti	54	40197	dungeon.are	standing	100	0	-	east		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  Small things // dart away through the water at your feet.	-	+
+1798863164	cmd	Astarti	54	40198	dungeon.are	standing	100	0	-	south		A dripping grotto //   A broken statue lies on its side, half sunk in silt.  The walls are // crusted with barnacles and pale coral.	-	+
+1798863165	cmd	Astarti	54	40199	dungeon.are	standing	100	0	-	south		A flooded passage //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
+1798863167	cmd	Astarti	54	40200	dungeon.are	standing	100	0	-	south		A pool-filled chamber //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1798863168	cmd	Astarti	54	40201	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798863169	cmd	Astarti	54	40202	dungeon.are	standing	100	0	-	west		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
+1798863171	cmd	Astarti	54	40203	dungeon.are	standing	100	0	-	north		A tidal cistern //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.	-	+
+1798863172	cmd	Astarti	54	40204	dungeon.are	standing	100	0	-	north		A coral-crusted gallery //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1798863173	cmd	Astarti	54	40204	dungeon.are	standing	100	0	-	kill	foe	Your crush misses the kraken. [-0] // The kraken parries your attack.	-	-
+1798863176	cmd	Astarti	54	40204	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle *** DEMOLISHES *** the kraken! [-60]	-	+
+1798863179	cmd	Astarti	54	40204	dungeon.are	fighting	100	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle MUTILATES the kraken! [-39]	-	+
+1798863182	cmd	Astarti	54	40204	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle wounds the kraken. [-20]	-	+
+1798863184	cmd	Astarti	54	40204	dungeon.are	fighting	97	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the kraken. // Your tentacle scratches the kraken. [-3]	-	+
