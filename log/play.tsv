@@ -53997,3 +53997,21 @@
 1798873676	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1798874576	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1798875026	cmd	Astarti	54	40000	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798875027	cmd	Astarti	54	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798875032	cmd	Astarti	54	40000	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798875036	cmd	Astarti	54	40000	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798875037	cmd	Astarti	54	40016	dungeon.are	standing	100	0	-	east		A temple hall knee-deep in water //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Strands of black weed hang from the ceiling, dripping.	-	+
+1798875038	cmd	Astarti	54	40016	dungeon.are	standing	100	0	-	cast	'shock sphere' foe	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the kraken! [-152]	-	-
+1798875041	cmd	Astarti	54	40016	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798875041	cmd	Astarti	54	40016	dungeon.are	fighting	99	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the kraken! [-165]	-	-
+1798875044	cmd	Astarti	54	40016	dungeon.are	fighting	99	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< the kraken! [-234]	-	-
+1798875048	cmd	Astarti	54	40016	dungeon.are	fighting	97	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere >>> ANNIHILATES <<< the kraken! [-204]	-	-
+1798875051	cmd	Astarti	54	40016	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere === OBLITERATES === the kraken! [-121]	-	-
+1798875054	cmd	Astarti	54	40016	dungeon.are	fighting	93	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere === OBLITERATES === the kraken! [-132]	-	-
+1798875058	cmd	Astarti	54	40016	dungeon.are	fighting	91	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the kraken! [-176]	-	-
+1798875061	coin	Astarti	54	40016	dungeon.are	+2	loot	autoloot	corpse of the kraken	4466106020
+1798875061	coin	Astarti	54	40016	dungeon.are	+104	loot	cast	corpse of the kraken	4466106124
+1798875061	cmd	Astarti	54	40016	dungeon.are	fighting	89	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the kraken and they jiggle and shake. // Your shock sphere === OBLITERATES === the kraken! [-146]	-	+
+1798875064	cmd	Astarti	54	40016	dungeon.are	standing	89	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (1/17 cleared), 195 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 118 experience, 0 quest points.	-	+
+1798875064	cmd	Astarti	54	40016	dungeon.are	standing	89	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798875064	cmd	Astarti	54	40010	dungeon.are	standing	89	0	-	north		A narrow water tunnel //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.	-	+
