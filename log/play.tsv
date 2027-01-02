@@ -51244,3 +51244,41 @@
 1798859762	item	Astarti	54	40102	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798859762	cmd	Astarti	54	39800	dungeon.are	standing	82	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1798859762	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798859767	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'fine ring'	A) a Fine ring -- Common, item level 54 // B) a Sound signet -- Common, item level 53 (worn) //                        A            B	-	+
+1798859769	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'sturdy sabatons'	A) Sturdy sabatons -- Common, item level 54 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859770	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'sound robe'	A) a Sound robe -- Common, item level 54 // B) an Arcane hauberk -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859772	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'warding kite shield fox'	A) a Warding kite shield of the Fox -- Magic, item level 54 // B) a Stout buckler of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859774	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'stout greaves ox'	A) Stout greaves of the Ox -- Magic, item level 54 // B) Champion's greaves of Devota -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859776	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'sound band'	A) a Sound band -- Common, item level 54 // B) a Sound signet -- Common, item level 53 (worn) //                        A            B	-	+
+1798859777	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'sound boots'	A) Sound boots -- Common, item level 54 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859779	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'lucky circlet owl'	A) a Lucky circlet of the Owl -- Magic, item level 53 // B) a Stout coif of Branani -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859780	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 53 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859782	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'cracked cloak'	A) a Cracked cloak -- Junk, item level 53 // B) a Champion's mantle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859784	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'arcane sandals'	A) Arcane sandals -- Magic, item level 53 // B) Keen boots -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859785	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 53 // B) a Stout buckler of the Owl -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859787	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'fine helm'	A) a Fine helm -- Common, item level 53 // B) a Stout coif of Branani -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859789	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	compare	'cracked cape'	A) a Cracked cape -- Junk, item level 53 // B) a Champion's mantle of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1798859790	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798859791	item	Astarti	54	39800	dungeon.are	39833	a Fine ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39823	a Sound robe	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39829	a Warding kite shield of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39825	Stout greaves of the Ox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39833	a Sound band	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39826	Sound boots	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39824	a Lucky circlet of the Owl	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39826	Sound sandals	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39830	a Cracked cloak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39826	Arcane sandals	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39829	a Plain tower shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39824	a Fine helm	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	item	Astarti	54	39800	dungeon.are	39830	a Cracked cape	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	got	Astarti	54	39800	dungeon.are	39953	a clear gloomstone	treasure	18	367488	salvage	-
+1798859791	item	Astarti	54	39800	dungeon.are	39832	a Lucky bracer of the Owl	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798859791	coin	Astarti	54	39800	dungeon.are	+13775400	other	salvage	-	4284207837
+1798859791	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a clear gloomstone. // 15 pieces: 13p 77g 54s.	-	-
+1798859791	cmd	Astarti	54	39800	dungeon.are	standing	82	0	-	remove	'champions mantle oak'	You stop using a Champion's mantle of the Oak.	-	-
+1798859791	item	Astarti	54	39800	dungeon.are	39956	a radiant gloomstone	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798859791	cmd	Astarti	54	39800	dungeon.are	standing	85	0	-	socket	'radiant gloomstone' 'champions mantle oak'	Mirabel sets a radiant gloomstone with a few quick turns of her pliers. // A Champion's mantle of the Oak has 1 socket: //   1) a radiant gloomstone	-	-
+1798859791	cmd	Astarti	54	39800	dungeon.are	standing	85	0	-	wear	'champions mantle oak'	You wear a Champion's mantle of the Oak about your body.	-	-
+1798859792	cmd	Astarti	54	39800	dungeon.are	standing	82	3	-	remort		(withheld)	-	-
