@@ -52991,3 +52991,7 @@
 1798867094	cmd	Astarti	54	40223	dungeon.are	standing	18	0	-	east		A Healing Room //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  This is a	-	+
 1798867095	cmd	Astarti	54	40223	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798867376	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1798867572	cmd	Astarti	54	40223	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798867573	cmd	Astarti	54	40223	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798867576	cmd	Astarti	54	40224	dungeon.are	standing	100	0	-	west		A weed-choked corridor //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798867577	cmd	Astarti	54	40225	dungeon.are	standing	100	0	-	north		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
