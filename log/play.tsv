@@ -53971,3 +53971,25 @@
 1798872328	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'sturdy robe'	A) a Sturdy robe -- Common, item level 54 // B) an Arcane hauberk -- Magic, item level 53 (worn) //                        A            B	-	+
 1798872330	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	compare	'flail elestair'	A) a flail of Elestair -- Magic, item level 53 // B) Gravebite of the Wastes -- Epic, item level 54 (worn) (+1 hidden) //                        A            B	-	+
 1798872332	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798872332	item	Astarti	54	39800	dungeon.are	39824	a Sturdy circlet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39833	a signet of Breas	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39833	a Sound ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39834	a Sound amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39831	a Fine belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39833	a Sturdy ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39833	a Moth-eaten ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39828	Plain armguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39823	a Sturdy robe	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	item	Astarti	54	39800	dungeon.are	39820	a flail of Elestair	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798872332	coin	Astarti	54	39800	dungeon.are	+9642780	other	salvage	-	4466106018
+1798872332	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 9p 64g 27s 80c.	-	-
+1798872332	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	remove	'gravebite wastes'	You stop using Gravebite of the Wastes.	-	-
+1798872332	item	Astarti	54	39800	dungeon.are	39966	a radiant diamond	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798872332	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	socket	'radiant diamond' 'gravebite wastes'	Mirabel sets a radiant diamond with a few quick turns of her pliers. // Gravebite of the Wastes has 1 socket: //   1) a radiant diamond	-	-
+1798872333	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	wear	'gravebite wastes'	You wield Gravebite of the Wastes. // Gravebite of the Wastes feels like a part of you!	-	-
+1798872334	cmd	Astarti	54	39800	dungeon.are	standing	30	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1338 (59 of the 300 a day allows earned today).  Bount	-	+
+1798872335	cmd	Astarti	54	40000	dungeon.are	standing	30	9	-	dungeon	start	Found for you: a Rusted jerkin. // Not an upgrade: -1% toughness over an Arcane hauberk. // Hollis Vane unlocks the grille.  "Tidecaller's Grotto," he says.	-	+
+1798872338	cmd	Astarti	54	40000	dungeon.are	standing	30	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798872340	cmd	Astarti	54	40000	dungeon.are	standing	30	0	-	sleep		You go to sleep.	-	-
